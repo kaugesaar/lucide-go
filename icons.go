@@ -8,7 +8,6 @@ func init() {
 	registerIcon("a-arrow-down", AArrowDown)
 	registerIcon("a-arrow-up", AArrowUp)
 	registerIcon("a-large-small", ALargeSmall)
-	registerIcon("accessibility", Accessibility)
 	registerIcon("activity", Activity)
 	registerIcon("ad", Ad)
 	registerIcon("air-vent", AirVent)
@@ -57,8 +56,10 @@ func init() {
 	registerIcon("app-window-mac", AppWindowMac)
 	registerIcon("app-window-mac-minus", AppWindowMacMinus)
 	registerIcon("app-window-mac-plus", AppWindowMacPlus)
+	registerIcon("app-window-mac-x", AppWindowMacX)
 	registerIcon("app-window-minus", AppWindowMinus)
 	registerIcon("app-window-plus", AppWindowPlus)
+	registerIcon("app-window-x", AppWindowX)
 	registerIcon("apple", Apple)
 	registerIcon("archive", Archive)
 	registerIcon("archive-arrow-down", ArchiveArrowDown)
@@ -221,7 +222,6 @@ func init() {
 	registerIcon("between-vertical-end", BetweenVerticalEnd)
 	registerIcon("between-vertical-start", BetweenVerticalStart)
 	registerIcon("biceps-flexed", BicepsFlexed)
-	registerIcon("bike", Bike)
 	registerIcon("binary", Binary)
 	registerIcon("binoculars", Binoculars)
 	registerIcon("biohazard", Biohazard)
@@ -319,6 +319,8 @@ func init() {
 	registerIcon("bug", Bug)
 	registerIcon("bug-off", BugOff)
 	registerIcon("bug-play", BugPlay)
+	registerIcon("bug-stop", BugStop)
+	registerIcon("bug-x", BugX)
 	registerIcon("building", Building)
 	registerIcon("building-complex", BuildingComplex)
 	registerIcon("building-2", Building2)
@@ -570,6 +572,7 @@ func init() {
 	registerIcon("circle-letter-x", CircleLetterX)
 	registerIcon("circle-letter-y", CircleLetterY)
 	registerIcon("circle-letter-z", CircleLetterZ)
+	registerIcon("circle-list", CircleList)
 	registerIcon("circle-minus", CircleMinus)
 	registerIcon("minus-circle", MinusCircle)
 	registerIcon("circle-off", CircleOff)
@@ -774,6 +777,7 @@ func init() {
 	registerIcon("disc-2", Disc2)
 	registerIcon("disc-3", Disc3)
 	registerIcon("disc-album", DiscAlbum)
+	registerIcon("display-port", DisplayPort)
 	registerIcon("divide", Divide)
 	registerIcon("dna", Dna)
 	registerIcon("dna-off", DnaOff)
@@ -1093,6 +1097,9 @@ func init() {
 	registerIcon("grid-3-x-3", Grid3X3)
 	registerIcon("grid-3x3-off", Grid3x3Off)
 	registerIcon("grid-3-x-3-off", Grid3X3Off)
+	registerIcon("grid-lines", GridLines)
+	registerIcon("grid-lines-horizontal", GridLinesHorizontal)
+	registerIcon("grid-lines-vertical", GridLinesVertical)
 	registerIcon("grip", Grip)
 	registerIcon("grip-horizontal", GripHorizontal)
 	registerIcon("grip-vertical", GripVertical)
@@ -1118,6 +1125,7 @@ func init() {
 	registerIcon("hand-truck", HandTruck)
 	registerIcon("handbag", Handbag)
 	registerIcon("handle-bottom-right", HandleBottomRight)
+	registerIcon("hands-folded", HandsFolded)
 	registerIcon("handshake", Handshake)
 	registerIcon("hard-drive", HardDrive)
 	registerIcon("hard-drive-download", HardDriveDownload)
@@ -1168,6 +1176,7 @@ func init() {
 	registerIcon("house-heart", HouseHeart)
 	registerIcon("house-plug", HousePlug)
 	registerIcon("house-plus", HousePlus)
+	registerIcon("house-plus-center", HousePlusCenter)
 	registerIcon("house-wifi", HouseWifi)
 	registerIcon("houses", Houses)
 	registerIcon("ice-cream-bowl", IceCreamBowl)
@@ -1297,8 +1306,16 @@ func init() {
 	registerIcon("line-squiggle", LineSquiggle)
 	registerIcon("line-style", LineStyle)
 	registerIcon("link", Link)
+	registerIcon("link-broken", LinkBroken)
+	registerIcon("unlink", Unlink)
+	registerIcon("link-horizontal", LinkHorizontal)
 	registerIcon("link-2", Link2)
+	registerIcon("link-horizontal-broken", LinkHorizontalBroken)
+	registerIcon("unlink-2", Unlink2)
+	registerIcon("link-horizontal-off", LinkHorizontalOff)
 	registerIcon("link-2-off", Link2Off)
+	registerIcon("link-interlocked", LinkInterlocked)
+	registerIcon("link-off", LinkOff)
 	registerIcon("list", List)
 	registerIcon("list-check", ListCheck)
 	registerIcon("list-checks", ListChecks)
@@ -1514,9 +1531,11 @@ func init() {
 	registerIcon("move-up-right", MoveUpRight)
 	registerIcon("move-vertical", MoveVertical)
 	registerIcon("navigation", Navigation)
-	registerIcon("navigation-2", Navigation2)
-	registerIcon("navigation-2-off", Navigation2Off)
 	registerIcon("navigation-off", NavigationOff)
+	registerIcon("navigation-vertical", NavigationVertical)
+	registerIcon("navigation-2", Navigation2)
+	registerIcon("navigation-vertical-off", NavigationVerticalOff)
+	registerIcon("navigation-2-off", Navigation2Off)
 	registerIcon("nepali-rupee", NepaliRupee)
 	registerIcon("network", Network)
 	registerIcon("newspaper", Newspaper)
@@ -1619,7 +1638,23 @@ func init() {
 	registerIcon("pentagon", Pentagon)
 	registerIcon("percent", Percent)
 	registerIcon("perfume-bottle", PerfumeBottle)
+	registerIcon("person", Person)
+	registerIcon("person-arms-spread", PersonArmsSpread)
 	registerIcon("person-standing", PersonStanding)
+	registerIcon("person-cycling", PersonCycling)
+	registerIcon("bike", Bike)
+	registerIcon("person-ellipse", PersonEllipse)
+	registerIcon("person-height", PersonHeight)
+	registerIcon("person-running", PersonRunning)
+	registerIcon("person-sitting", PersonSitting)
+	registerIcon("person-swimming", PersonSwimming)
+	registerIcon("person-walking", PersonWalking)
+	registerIcon("person-walking-cane", PersonWalkingCane)
+	registerIcon("person-walking-stick", PersonWalkingStick)
+	registerIcon("person-wheelchair", PersonWheelchair)
+	registerIcon("person-wheelchair-mobility", PersonWheelchairMobility)
+	registerIcon("accessibility", Accessibility)
+	registerIcon("persons-holding-hands", PersonsHoldingHands)
 	registerIcon("phi", Phi)
 	registerIcon("philippine-peso", PhilippinePeso)
 	registerIcon("phone", Phone)
@@ -1713,6 +1748,7 @@ func init() {
 	registerIcon("rectangle-landscape-play", RectangleLandscapePlay)
 	registerIcon("rectangle-horizontal-plus", RectangleHorizontalPlus)
 	registerIcon("rectangle-vertical", RectangleVertical)
+	registerIcon("rectangle-vertical-arrow-down", RectangleVerticalArrowDown)
 	registerIcon("recycle", Recycle)
 	registerIcon("redo", Redo)
 	registerIcon("redo-2", Redo2)
@@ -1812,6 +1848,7 @@ func init() {
 	registerIcon("search-exclamation-point", SearchExclamationPoint)
 	registerIcon("search-alert", SearchAlert)
 	registerIcon("search-slash", SearchSlash)
+	registerIcon("search-sparkles", SearchSparkles)
 	registerIcon("search-x", SearchX)
 	registerIcon("section", Section)
 	registerIcon("send", Send)
@@ -1972,7 +2009,11 @@ func init() {
 	registerIcon("flip-horizontal", FlipHorizontal)
 	registerIcon("square-centerline-dashed-horizontal", SquareCenterlineDashedHorizontal)
 	registerIcon("square-axis-horizontal", SquareAxisHorizontal)
+	registerIcon("square-split-vertical", SquareSplitVertical)
+	registerIcon("split-square-vertical", SplitSquareVertical)
 	registerIcon("square-axis-vertical", SquareAxisVertical)
+	registerIcon("square-split-horizontal", SquareSplitHorizontal)
+	registerIcon("split-square-horizontal", SplitSquareHorizontal)
 	registerIcon("square-bookmark", SquareBookmark)
 	registerIcon("album", Album)
 	registerIcon("square-bottom-dashed-scissors", SquareBottomDashedScissors)
@@ -2062,6 +2103,7 @@ func init() {
 	registerIcon("square-letter-z", SquareLetterZ)
 	registerIcon("square-library", SquareLibrary)
 	registerIcon("library-square", LibrarySquare)
+	registerIcon("square-list", SquareList)
 	registerIcon("square-menu", SquareMenu)
 	registerIcon("menu-square", MenuSquare)
 	registerIcon("square-minus", SquareMinus)
@@ -2103,10 +2145,6 @@ func init() {
 	registerIcon("square-slash", SquareSlash)
 	registerIcon("slash-square", SlashSquare)
 	registerIcon("square-sparkles", SquareSparkles)
-	registerIcon("square-split-horizontal", SquareSplitHorizontal)
-	registerIcon("split-square-horizontal", SplitSquareHorizontal)
-	registerIcon("square-split-vertical", SquareSplitVertical)
-	registerIcon("split-square-vertical", SplitSquareVertical)
 	registerIcon("square-square", SquareSquare)
 	registerIcon("square-stack", SquareStack)
 	registerIcon("square-star", SquareStar)
@@ -2324,8 +2362,6 @@ func init() {
 	registerIcon("ungroup", Ungroup)
 	registerIcon("university", University)
 	registerIcon("school-2", School2)
-	registerIcon("unlink", Unlink)
-	registerIcon("unlink-2", Unlink2)
 	registerIcon("unplug", Unplug)
 	registerIcon("upload", Upload)
 	registerIcon("usb", Usb)
@@ -2359,6 +2395,7 @@ func init() {
 	registerIcon("user-round-search", UserRoundSearch)
 	registerIcon("user-round-shield", UserRoundShield)
 	registerIcon("user-round-star", UserRoundStar)
+	registerIcon("user-round-stethoscope", UserRoundStethoscope)
 	registerIcon("user-round-x", UserRoundX)
 	registerIcon("user-x-2", UserX2)
 	registerIcon("user-search", UserSearch)
@@ -2538,30 +2575,6 @@ func ALargeSmall(opts ...Options) template.HTML {
 		}
 	}
 	return buildSVG(`<path d="m15 16 2.536-7.328a1.02 1.02 1 0 1 1.928 0L22 16" /> <path d="M15.697 14h5.606" /> <path d="m2 16 4.039-9.69a.5.5 0 0 1 .923 0L11 16" /> <path d="M3.304 13h6.392" />`, opt)
-}
-
-// Accessibility renders the "accessibility" icon.
-//
-// Usage in templates:
-//
-//	{{ lucide "accessibility" }}
-//
-// Direct usage in Go:
-//
-//	lucide.Accessibility()
-//	lucide.Accessibility(lucide.Options{Size: 32, Class: "my-icon"})
-func Accessibility(opts ...Options) template.HTML {
-	opt := Options{Size: 24, StrokeWidth: 2}
-	if len(opts) > 0 {
-		opt = opts[0]
-		if opt.Size == 0 {
-			opt.Size = 24
-		}
-		if opt.StrokeWidth == 0 {
-			opt.StrokeWidth = 2
-		}
-	}
-	return buildSVG(`<circle cx="16" cy="4" r="1" /> <path d="m18 19 1-7-6 1" /> <path d="m5 8 3-3 5.5 3-2.36 3.5" /> <path d="M4.24 14.5a5 5 0 0 0 6.88 6" /> <path d="M13.76 17.5a5 5 0 0 0-6.88-6" />`, opt)
 }
 
 // Activity renders the "activity" icon.
@@ -3623,7 +3636,7 @@ func AppWindow(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<rect x="2" y="4" width="20" height="16" rx="2" /> <path d="M10 4v4" /> <path d="M2 8h20" /> <path d="M6 4v4" />`, opt)
+	return buildSVG(`<rect x="2" y="4" width="20" height="16" rx="2" /> <path d="M14 4v4" /> <path d="M18 4v4" /> <path d="M2 8h20" />`, opt)
 }
 
 // AppWindowMac renders the "app-window-mac" icon.
@@ -3698,6 +3711,30 @@ func AppWindowMacPlus(opts ...Options) template.HTML {
 	return buildSVG(`<path d="M10 8h.01" /> <path d="M16 17h6" /> <path d="M19 14v6" /> <path d="M22 11V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9" /> <path d="M6 8h.01" />`, opt)
 }
 
+// AppWindowMacX renders the "app-window-mac-x" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "app-window-mac-x" }}
+//
+// Direct usage in Go:
+//
+//	lucide.AppWindowMacX()
+//	lucide.AppWindowMacX(lucide.Options{Size: 32, Class: "my-icon"})
+func AppWindowMacX(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M10 8h.01" /> <path d="M12.5 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4.5" /> <path d="m16.5 14.5 5 5" /> <path d="m21.5 14.5-5 5" /> <path d="M6 8h.01" />`, opt)
+}
+
 // AppWindowMinus renders the "app-window-minus" icon.
 //
 // Usage in templates:
@@ -3719,7 +3756,7 @@ func AppWindowMinus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 4v4" /> <path d="M13.354 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7" /> <path d="M16 17h6" /> <path d="M22 8H2" /> <path d="M6 8V4" />`, opt)
+	return buildSVG(`<path d="M13.354 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7" /> <path d="M14 4v4" /> <path d="M16 17h6" /> <path d="M18 4v4" /> <path d="M22 8H2" />`, opt)
 }
 
 // AppWindowPlus renders the "app-window-plus" icon.
@@ -3743,7 +3780,31 @@ func AppWindowPlus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14 4v4" /> <path d="M16 17h6" /> <path d="M18 4v4" /> <path d="M19 14v6" /> <path d="M2 8h20" /> <path d="M22 11V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h9" />`, opt)
+	return buildSVG(`<path d="M14 4v4" /> <path d="M16 17h6" /> <path d="M18 4v4" /> <path d="M19 14v6" /> <path d="M2 8h20" /> <path d="M22 11V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9" />`, opt)
+}
+
+// AppWindowX renders the "app-window-x" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "app-window-x" }}
+//
+// Direct usage in Go:
+//
+//	lucide.AppWindowX()
+//	lucide.AppWindowX(lucide.Options{Size: 32, Class: "my-icon"})
+func AppWindowX(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M12.5 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4.5" /> <path d="M14 4v4" /> <path d="m16.5 14.5 5 5" /> <path d="M18 4v4" /> <path d="M2 8h20" /> <path d="m21.5 14.5-5 5" />`, opt)
 }
 
 // Apple renders the "apple" icon.
@@ -3767,7 +3828,7 @@ func Apple(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 6.528V3a1 1 0 0 1 1-1h0" /> <path d="M18.237 21A15 15 0 0 0 22 11a6 6 0 0 0-10-4.472A6 6 0 0 0 2 11a15.1 15.1 0 0 0 3.763 10 3 3 0 0 0 3.648.648 5.5 5.5 0 0 1 5.178 0A3 3 0 0 0 18.237 21" />`, opt)
+	return buildSVG(`<path d="M12 6.528V3a1 1 0 0 1 1-1" /> <path d="M18.237 21A15 15 0 0 0 22 11a6 6 0 0 0-10-4.472A6 6 0 0 0 2 11a15.1 15.1 0 0 0 3.763 10 3 3 0 0 0 3.648.648 5.5 5.5 0 0 1 5.178 0A3 3 0 0 0 18.237 21" />`, opt)
 }
 
 // Archive renders the "archive" icon.
@@ -3815,7 +3876,7 @@ func ArchiveArrowDown(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 13v8" /> <path d="M20 8v11a2 2 0 01-2 2h-.343" /> <path d="M4 8v11a2 2 0 002 2h.343" /> <path d="m9 18 3 3 3-3" /> <rect x="2" y="3" width="20" height="5" rx="1" />`, opt)
+	return buildSVG(`<path d="M12 13v8" /> <path d="M20 8v11a2 2 0 0 1-2 2h-.343" /> <path d="M4 8v11a2 2 0 0 0 2 2h.343" /> <path d="m9 18 3 3 3-3" /> <rect x="2" y="3" width="20" height="5" rx="1" />`, opt)
 }
 
 // ArchiveArrowUp renders the "archive-arrow-up" icon.
@@ -3839,7 +3900,7 @@ func ArchiveArrowUp(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 13v8" /> <path d="M20 8v11a2 2 0 01-2 2h-2" /> <path d="M4 8v11a2 2 0 002 2h2" /> <path d="m9 16 3-3 3 3" /> <rect x="2" y="3" width="20" height="5" rx="1" />`, opt)
+	return buildSVG(`<path d="M12 13v8" /> <path d="M20 8v11a2 2 0 0 1-2 2h-2" /> <path d="M4 8v11a2 2 0 0 0 2 2h2" /> <path d="m9 16 3-3 3 3" /> <rect x="2" y="3" width="20" height="5" rx="1" />`, opt)
 }
 
 // ArchiveRestore is an alias for ArchiveArrowUp.
@@ -5453,7 +5514,7 @@ func Atom(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<circle cx="12" cy="12" r="1" /> <path d="M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5Z" /> <path d="M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5Z" />`, opt)
+	return buildSVG(`<circle cx="12" cy="12" r="1" /> <path d="M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5" /> <path d="M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5" />`, opt)
 }
 
 // AudioLines renders the "audio-lines" icon.
@@ -5573,7 +5634,7 @@ func Avocado(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M13.465 3.464a5 5 0 017.07 0 5 5 0 010 7.072c-1.204 1.203-2.38 2.89-2.614 4.577A8 8 0 118.886 6.08c1.687-.235 3.375-1.41 4.579-2.615" /> <circle cx="10" cy="14" r="3" />`, opt)
+	return buildSVG(`<path d="M13.465 3.464a5 5 0 0 1 7.07 0 5 5 0 0 1 0 7.072c-1.204 1.203-2.38 2.89-2.614 4.577A8 8 0 1 1 8.886 6.08c1.687-.235 3.375-1.41 4.579-2.615" /> <circle cx="10" cy="14" r="3" />`, opt)
 }
 
 // Award renders the "award" icon.
@@ -5687,7 +5748,7 @@ func AzerbaijaniManat(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 4v16" /> <path d="M18 20v-8a6 6 0 00-12 0v8" />`, opt)
+	return buildSVG(`<path d="M12 4v16" /> <path d="M18 20v-8a6 6 0 0 0-12 0v8" />`, opt)
 }
 
 // Baby renders the "baby" icon.
@@ -5783,7 +5844,7 @@ func Badge(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />`, opt)
+	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" />`, opt)
 }
 
 // BadgeCent renders the "badge-cent" icon.
@@ -5807,7 +5868,7 @@ func BadgeCent(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="M12 7v10" /> <path d="M15.4 10a4 4 0 1 0 0 4" />`, opt)
+	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /> <path d="M12 7v10" /> <path d="M15.4 10a4 4 0 1 0 0 4" />`, opt)
 }
 
 // BadgeCheck renders the "badge-check" icon.
@@ -5831,7 +5892,7 @@ func BadgeCheck(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="m16 9-5.5 5.5L8 12" />`, opt)
+	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /> <path d="m16 9-5.5 5.5L8 12" />`, opt)
 }
 
 // Verified is an alias for BadgeCheck.
@@ -5873,7 +5934,7 @@ func BadgeDollarSign(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" /> <path d="M12 18V6" />`, opt)
+	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /> <path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" /> <path d="M12 18V6" />`, opt)
 }
 
 // BadgeEuro renders the "badge-euro" icon.
@@ -5897,7 +5958,7 @@ func BadgeEuro(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="M7 12h5" /> <path d="M15 9.4a4 4 0 1 0 0 5.2" />`, opt)
+	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /> <path d="M7 12h5" /> <path d="M15 9.4a4 4 0 1 0 0 5.2" />`, opt)
 }
 
 // BadgeExclamationPoint renders the "badge-exclamation-point" icon.
@@ -5921,7 +5982,7 @@ func BadgeExclamationPoint(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <line x1="12" x2="12" y1="8" y2="12" /> <line x1="12" x2="12.01" y1="16" y2="16" />`, opt)
+	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /> <line x1="12" x2="12" y1="8" y2="12" /> <line x1="12" x2="12.01" y1="16" y2="16" />`, opt)
 }
 
 // BadgeAlert is an alias for BadgeExclamationPoint.
@@ -5959,7 +6020,7 @@ func BadgeIndianRupee(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="M8 8h8" /> <path d="M8 12h8" /> <path d="m13 17-5-1h1a4 4 0 0 0 0-8" />`, opt)
+	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /> <path d="M8 8h8" /> <path d="M8 12h8" /> <path d="m13 17-5-1h1a4 4 0 0 0 0-8" />`, opt)
 }
 
 // BadgeInfo renders the "badge-info" icon.
@@ -5983,7 +6044,7 @@ func BadgeInfo(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <line x1="12" x2="12" y1="16" y2="12" /> <line x1="12" x2="12.01" y1="8" y2="8" />`, opt)
+	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /> <line x1="12" x2="12" y1="16" y2="12" /> <line x1="12" x2="12.01" y1="8" y2="8" />`, opt)
 }
 
 // BadgeJapaneseYen renders the "badge-japanese-yen" icon.
@@ -6007,7 +6068,7 @@ func BadgeJapaneseYen(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="m9 8 3 3v7" /> <path d="m12 11 3-3" /> <path d="M9 12h6" /> <path d="M9 16h6" />`, opt)
+	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /> <path d="m9 8 3 3v7" /> <path d="m12 11 3-3" /> <path d="M9 12h6" /> <path d="M9 16h6" />`, opt)
 }
 
 // BadgeMinus renders the "badge-minus" icon.
@@ -6031,7 +6092,7 @@ func BadgeMinus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <line x1="8" x2="16" y1="12" y2="12" />`, opt)
+	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /> <line x1="8" x2="16" y1="12" y2="12" />`, opt)
 }
 
 // BadgePercent renders the "badge-percent" icon.
@@ -6055,7 +6116,7 @@ func BadgePercent(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="m15 9-6 6" /> <path d="M9 9h.01" /> <path d="M15 15h.01" />`, opt)
+	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /> <path d="m15 9-6 6" /> <path d="M9 9h.01" /> <path d="M15 15h.01" />`, opt)
 }
 
 // BadgePlus renders the "badge-plus" icon.
@@ -6079,7 +6140,7 @@ func BadgePlus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <line x1="12" x2="12" y1="8" y2="16" /> <line x1="8" x2="16" y1="12" y2="12" />`, opt)
+	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /> <line x1="12" x2="12" y1="8" y2="16" /> <line x1="8" x2="16" y1="12" y2="12" />`, opt)
 }
 
 // BadgePoundSterling renders the "badge-pound-sterling" icon.
@@ -6103,7 +6164,7 @@ func BadgePoundSterling(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="M8 12h4" /> <path d="M10 16V9.5a2.5 2.5 0 0 1 5 0" /> <path d="M8 16h7" />`, opt)
+	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /> <path d="M8 12h4" /> <path d="M10 16V9.5a2.5 2.5 0 0 1 5 0" /> <path d="M8 16h7" />`, opt)
 }
 
 // BadgeQuestionMark renders the "badge-question-mark" icon.
@@ -6127,7 +6188,7 @@ func BadgeQuestionMark(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5" /> <path d="M12 17h.01" />`, opt)
+	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /> <path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" /> <path d="M12 17h.01" />`, opt)
 }
 
 // BadgeHelp is an alias for BadgeQuestionMark.
@@ -6169,7 +6230,7 @@ func BadgeRussianRuble(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="M9 16h5" /> <path d="M9 12h5a2 2 0 1 0 0-4h-3v9" />`, opt)
+	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /> <path d="M9 16h5" /> <path d="M9 12h5a2 2 0 1 0 0-4h-3v9" />`, opt)
 }
 
 // BadgeSwissFranc renders the "badge-swiss-franc" icon.
@@ -6193,7 +6254,7 @@ func BadgeSwissFranc(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="M11 17V8h4" /> <path d="M11 12h3" /> <path d="M9 16h4" />`, opt)
+	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /> <path d="M11 17V8h4" /> <path d="M11 12h3" /> <path d="M9 16h4" />`, opt)
 }
 
 // BadgeTurkishLira renders the "badge-turkish-lira" icon.
@@ -6241,7 +6302,7 @@ func BadgeX(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <line x1="15" x2="9" y1="9" y2="15" /> <line x1="9" x2="15" y1="9" y2="15" />`, opt)
+	return buildSVG(`<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /> <line x1="15" x2="9" y1="9" y2="15" /> <line x1="9" x2="15" y1="9" y2="15" />`, opt)
 }
 
 // BaggageClaim renders the "baggage-claim" icon.
@@ -6289,7 +6350,7 @@ func Balcony(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 8v14" /> <path d="M16 15v7" /> <path d="M18 15V8A6 6 0 006 8h12" /> <path d="M20 15v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5" /> <path d="M3 15h18" /> <path d="M6 8v7" /> <path d="M8 15v7" />`, opt)
+	return buildSVG(`<path d="M12 8v14" /> <path d="M16 15v7" /> <path d="M18 15V8A6 6 0 0 0 6 8h12" /> <path d="M20 15v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-5" /> <path d="M3 15h18" /> <path d="M6 8v7" /> <path d="M8 15v7" />`, opt)
 }
 
 // BallWave renders the "ball-wave" icon.
@@ -6385,7 +6446,7 @@ func Banana(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M4 13c3.5-2 8-2 10 2a5.5 5.5 0 0 1 8 5" /> <path d="M5.15 17.89c5.52-1.52 8.65-6.89 7-12C11.55 4 11.5 2 13 2c3.22 0 5 5.5 5 8 0 6.5-4.2 12-10.49 12C5.11 22 2 22 2 20c0-1.5 1.14-1.55 3.15-2.11Z" />`, opt)
+	return buildSVG(`<path d="M4 13c3.5-2 8-2 10 2a5.5 5.5 0 0 1 8 5" /> <path d="M5.15 17.89c5.52-1.52 8.65-6.89 7-12C11.55 4 11.5 2 13 2c3.22 0 5 5.5 5 8 0 6.5-4.2 12-10.49 12C5.11 22 2 22 2 20c0-1.5 1.14-1.55 3.15-2.11" />`, opt)
 }
 
 // Bandage renders the "bandage" icon.
@@ -6601,7 +6662,7 @@ func Barrel(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10.5 2a34.5 34.5 0 000 20" /> <path d="M13.5 2a34.5 34.5 0 010 20" /> <path d="M4.67 17h14.67" /> <path d="M4.67 7h14.67" /> <path d="M6.23 3.06a19 19 0 000 17.88A2 2 0 008 22h8a2 2 0 001.77-1.06 19 19 0 000-17.88A2 2 0 0016 2H8a2 2 0 00-1.77 1.06" />`, opt)
+	return buildSVG(`<path d="M10.5 2a34.5 34.5 0 0 0 0 20" /> <path d="M13.5 2a34.5 34.5 0 0 1 0 20" /> <path d="M4.67 17h14.67" /> <path d="M4.67 7h14.67" /> <path d="M6.23 3.06a19 19 0 0 0 0 17.88A2 2 0 0 0 8 22h8a2 2 0 0 0 1.77-1.06 19 19 0 0 0 0-17.88A2 2 0 0 0 16 2H8a2 2 0 0 0-1.77 1.06" />`, opt)
 }
 
 // Baseball renders the "baseball" icon.
@@ -6625,7 +6686,7 @@ func Baseball(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<circle cx="12" cy="12" r="10" /> <path d="M2 12A10 10 0 0012 2" /> <path d="M22 12a10 10 0 00-10 10" /> <path d="m11.5 8.5-2-2" /> <path d="m14.5 17.5-2-2" /> <path d="m17.5 14.5-2-2" /> <path d="m8.5 11.5-2-2" />`, opt)
+	return buildSVG(`<circle cx="12" cy="12" r="10" /> <path d="M2 12A10 10 0 0 0 12 2" /> <path d="M22 12a10 10 0 0 0-10 10" /> <path d="m11.5 8.5-2-2" /> <path d="m14.5 17.5-2-2" /> <path d="m17.5 14.5-2-2" /> <path d="m8.5 11.5-2-2" />`, opt)
 }
 
 // Baseline renders the "baseline" icon.
@@ -6673,7 +6734,7 @@ func Basketball(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M19 4.9 5 19.1" /> <path d="M2 12A10 10 0 0012 2" /> <path d="M22 12a10 10 0 00-10 10" /> <path d="m5 4.9 14 14.2" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="M19 4.9 5 19.1" /> <path d="M2 12A10 10 0 0 0 12 2" /> <path d="M22 12a10 10 0 0 0-10 10" /> <path d="m5 4.9 14 14.2" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // Bath renders the "bath" icon.
@@ -6721,7 +6782,7 @@ func Battery(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M 22 14 L 22 10" /> <rect x="2" y="6" width="16" height="12" rx="2" />`, opt)
+	return buildSVG(`<path d="M22 14v-4" /> <rect x="2" y="6" width="16" height="12" rx="2" />`, opt)
 }
 
 // BatteryCharging renders the "battery-charging" icon.
@@ -6903,7 +6964,7 @@ func BeachBall(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<circle cx="12" cy="12" r="10" /> <path d="M19.07 4.93A10 4 135 004.93 19.07 10 4 135 0019.07 4.93" />`, opt)
+	return buildSVG(`<circle cx="12" cy="12" r="10" /> <path d="M19.07 4.93A10 4 135 0 0 4.93 19.07 10 4 135 0 0 19.07 4.93" />`, opt)
 }
 
 // Beaker renders the "beaker" icon.
@@ -6951,7 +7012,7 @@ func Bean(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10.165 6.598C9.954 7.478 9.64 8.36 9 9c-.64.64-1.521.954-2.402 1.165A6 6 0 0 0 8 22c7.732 0 14-6.268 14-14a6 6 0 0 0-11.835-1.402Z" /> <path d="M5.341 10.62a4 4 0 1 0 5.279-5.28" />`, opt)
+	return buildSVG(`<path d="M10.165 6.598C9.954 7.478 9.64 8.36 9 9s-1.521.954-2.402 1.165A6 6 0 0 0 8 22c7.732 0 14-6.268 14-14a6 6 0 0 0-11.835-1.402" /> <path d="M5.341 10.62a4 4 0 1 0 5.279-5.28" />`, opt)
 }
 
 // BeanOff renders the "bean-off" icon.
@@ -6975,7 +7036,7 @@ func BeanOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M9 9c-.64.64-1.521.954-2.402 1.165A6 6 0 0 0 8 22a13.96 13.96 0 0 0 9.9-4.1" /> <path d="M10.75 5.093A6 6 0 0 1 22 8c0 2.411-.61 4.68-1.683 6.66" /> <path d="M5.341 10.62a4 4 0 0 0 6.487 1.208M10.62 5.341a4.015 4.015 0 0 1 2.039 2.04" /> <line x1="2" x2="22" y1="2" y2="22" />`, opt)
+	return buildSVG(`<path d="M9 9c-.64.64-1.521.954-2.402 1.165A6 6 0 0 0 8 22a13.96 13.96 0 0 0 9.9-4.1" /> <path d="M10.75 5.093A6 6 0 0 1 22 8c0 2.411-.61 4.68-1.683 6.66" /> <path d="M5.341 10.62a4 4 0 0 0 6.487 1.208M10.62 5.341a4 4 0 0 1 2.039 2.04" /> <line x1="2" x2="22" y1="2" y2="22" />`, opt)
 }
 
 // Bed renders the "bed" icon.
@@ -7119,7 +7180,7 @@ func Beer(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M17 11h1a3 3 0 0 1 0 6h-1" /> <path d="M9 12v6" /> <path d="M13 12v6" /> <path d="M14 7.5c-1 0-1.44.5-3 .5s-2-.5-3-.5-1.72.5-2.5.5a2.5 2.5 0 0 1 0-5c.78 0 1.57.5 2.5.5S9.44 2 11 2s2 1.5 3 1.5 1.72-.5 2.5-.5a2.5 2.5 0 0 1 0 5c-.78 0-1.5-.5-2.5-.5Z" /> <path d="M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8" />`, opt)
+	return buildSVG(`<path d="M17 11h1a3 3 0 0 1 0 6h-1" /> <path d="M9 12v6" /> <path d="M13 12v6" /> <path d="M14 7.5c-1 0-1.44.5-3 .5s-2-.5-3-.5-1.72.5-2.5.5a2.5 2.5 0 0 1 0-5c.78 0 1.57.5 2.5.5S9.44 2 11 2s2 1.5 3 1.5 1.72-.5 2.5-.5a2.5 2.5 0 0 1 0 5c-.78 0-1.5-.5-2.5-.5" /> <path d="M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8" />`, opt)
 }
 
 // BeerOff renders the "beer-off" icon.
@@ -7143,7 +7204,7 @@ func BeerOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M13 13v5" /> <path d="M17 11.47V8" /> <path d="M17 11h1a3 3 0 0 1 2.745 4.211" /> <path d="m2 2 20 20" /> <path d="M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-3" /> <path d="M7.536 7.535C6.766 7.649 6.154 8 5.5 8a2.5 2.5 0 0 1-1.768-4.268" /> <path d="M8.727 3.204C9.306 2.767 9.885 2 11 2c1.56 0 2 1.5 3 1.5s1.72-.5 2.5-.5a1 1 0 1 1 0 5c-.78 0-1.5-.5-2.5-.5a3.149 3.149 0 0 0-.842.12" /> <path d="M9 14.6V18" />`, opt)
+	return buildSVG(`<path d="M13 13v5" /> <path d="M17 11.47V8" /> <path d="M17 11h1a3 3 0 0 1 2.745 4.211" /> <path d="m2 2 20 20" /> <path d="M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-3" /> <path d="M7.536 7.535C6.766 7.649 6.154 8 5.5 8a2.5 2.5 0 0 1-1.768-4.268" /> <path d="M8.727 3.204C9.306 2.767 9.885 2 11 2c1.56 0 2 1.5 3 1.5s1.72-.5 2.5-.5a1 1 0 1 1 0 5c-.78 0-1.5-.5-2.5-.5a3.2 3.2 0 0 0-.842.12" /> <path d="M9 14.6V18" />`, opt)
 }
 
 // BelarusianRuble renders the "belarusian-ruble" icon.
@@ -7167,7 +7228,7 @@ func BelarusianRuble(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3 16 L13 16" /> <path d="M6 12h9a4 4 0 0 1 0 8H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7" />`, opt)
+	return buildSVG(`<path d="M3 16h10" /> <path d="M6 12h9a4 4 0 0 1 0 8H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7" />`, opt)
 }
 
 // Bell renders the "bell" icon.
@@ -7215,7 +7276,7 @@ func BellCheck(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10.268 21a2 2 0 0 0 3.464 0" /> <path d="m15 8 2 2 4-4" /> <path d="M16.8607 4.4824A6 6 0 0 0 6 8C6 12.499 4.589 13.956 3.262 15.326" /> <path d="M3.262 15.326A1 1 0 0 0 4 17H20A1 1 0 0 0 20.74 15.327C20.209 14.779 19.665 14.218 19.203 13.454" />`, opt)
+	return buildSVG(`<path d="M10.268 21a2 2 0 0 0 3.464 0" /> <path d="m15 8 2 2 4-4" /> <path d="M16.86 4.482A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /> <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673c-.531-.548-1.075-1.109-1.537-1.873" />`, opt)
 }
 
 // BellDot renders the "bell-dot" icon.
@@ -7518,30 +7579,6 @@ func BicepsFlexed(opts ...Options) template.HTML {
 	return buildSVG(`<path d="M12.409 13.017A5 5 0 0 1 22 15c0 3.866-4 7-9 7-4.077 0-8.153-.82-10.371-2.462-.426-.316-.631-.832-.62-1.362C2.118 12.723 2.627 2 10 2a3 3 0 0 1 3 3 2 2 0 0 1-2 2c-1.105 0-1.64-.444-2-1" /> <path d="M15 14a5 5 0 0 0-7.584 2" /> <path d="M9.964 6.825C8.019 7.977 9.5 13 8 15" />`, opt)
 }
 
-// Bike renders the "bike" icon.
-//
-// Usage in templates:
-//
-//	{{ lucide "bike" }}
-//
-// Direct usage in Go:
-//
-//	lucide.Bike()
-//	lucide.Bike(lucide.Options{Size: 32, Class: "my-icon"})
-func Bike(opts ...Options) template.HTML {
-	opt := Options{Size: 24, StrokeWidth: 2}
-	if len(opts) > 0 {
-		opt = opts[0]
-		if opt.Size == 0 {
-			opt.Size = 24
-		}
-		if opt.StrokeWidth == 0 {
-			opt.StrokeWidth = 2
-		}
-	}
-	return buildSVG(`<circle cx="18.5" cy="17.5" r="3.5" /> <circle cx="5.5" cy="17.5" r="3.5" /> <circle cx="15" cy="5" r="1" /> <path d="M12 17.5V14l-3-3 4-3 2 3h2" />`, opt)
-}
-
 // Binary renders the "binary" icon.
 //
 // Usage in templates:
@@ -7587,7 +7624,7 @@ func Binoculars(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 10h4" /> <path d="M19 7V4a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3" /> <path d="M20 21a2 2 0 0 0 2-2v-3.851c0-1.39-2-2.962-2-4.829V8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v11a2 2 0 0 0 2 2z" /> <path d="M 22 16 L 2 16" /> <path d="M4 21a2 2 0 0 1-2-2v-3.851c0-1.39 2-2.962 2-4.829V8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v11a2 2 0 0 1-2 2z" /> <path d="M9 7V4a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v3" />`, opt)
+	return buildSVG(`<path d="M10 10h4" /> <path d="M19 7V4a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3" /> <path d="M20 21a2 2 0 0 0 2-2v-3.851c0-1.39-2-2.962-2-4.829V8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v11a2 2 0 0 0 2 2z" /> <path d="M22 16H2" /> <path d="M4 21a2 2 0 0 1-2-2v-3.851c0-1.39 2-2.962 2-4.829V8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v11a2 2 0 0 1-2 2z" /> <path d="M9 7V4a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v3" />`, opt)
 }
 
 // Biohazard renders the "biohazard" icon.
@@ -7611,7 +7648,7 @@ func Biohazard(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<circle cx="12" cy="11.9" r="2" /> <path d="M6.7 3.4c-.9 2.5 0 5.2 2.2 6.7C6.5 9 3.7 9.6 2 11.6" /> <path d="m8.9 10.1 1.4.8" /> <path d="M17.3 3.4c.9 2.5 0 5.2-2.2 6.7 2.4-1.2 5.2-.6 6.9 1.5" /> <path d="m15.1 10.1-1.4.8" /> <path d="M16.7 20.8c-2.6-.4-4.6-2.6-4.7-5.3-.2 2.6-2.1 4.8-4.7 5.2" /> <path d="M12 13.9v1.6" /> <path d="M13.5 5.4c-1-.2-2-.2-3 0" /> <path d="M17 16.4c.7-.7 1.2-1.6 1.5-2.5" /> <path d="M5.5 13.9c.3.9.8 1.8 1.5 2.5" />`, opt)
+	return buildSVG(`<circle cx="12" cy="11.9" r="2" /> <path d="M6.7 3.4c-.9 2.5 0 5.2 2.2 6.7C6.5 9 3.7 9.6 2 11.6" /> <path d="m8.9 10.1 1.4.8" /> <path d="M17.3 3.4c.9 2.5 0 5.2-2.2 6.7 2.4-1.2 5.2-.6 6.9 1.5" /> <path d="m15.1 10.1-1.4.8" /> <path d="M16.7 20.8c-2.6-.4-4.6-2.6-4.7-5.3-.2 2.6-2.1 4.8-4.7 5.2" /> <path d="M12 13.9v1.6" /> <path d="M13.5 5.4q-1.5-.3-3 0" /> <path d="M17 16.4c.7-.7 1.2-1.6 1.5-2.5" /> <path d="M5.5 13.9c.3.9.8 1.8 1.5 2.5" />`, opt)
 }
 
 // Bird renders the "bird" icon.
@@ -7899,7 +7936,7 @@ func Bolt(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" /> <circle cx="12" cy="12" r="4" />`, opt)
+	return buildSVG(`<path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16" /> <circle cx="12" cy="12" r="4" />`, opt)
 }
 
 // Bomb renders the "bomb" icon.
@@ -8067,7 +8104,7 @@ func BookBookmark(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 2v7.751a.25.25 0 00.407.195l2.28-1.834a.5.5 0 01.627 0l2.28 1.834A.25.25 0 0016 9.751V2" /> <path d="M4 19.5v-15A2.5 2.5 0 016.5 2H19a1 1 0 011 1v18a1 1 0 01-1 1H6.5a1 1 0 010-5H20" />`, opt)
+	return buildSVG(`<path d="M10 2v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834A.25.25 0 0 0 16 9.751V2" /> <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" />`, opt)
 }
 
 // BookMarked is an alias for BookBookmark.
@@ -8405,7 +8442,7 @@ func BookOpen(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" />`, opt)
+	return buildSVG(`<path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" />`, opt)
 }
 
 // BookOpenCheck renders the "book-open-check" icon.
@@ -8429,7 +8466,7 @@ func BookOpenCheck(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 5v16" /> <path d="m16 12 2 2 4-4" /> <path d="M22 6V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2h4.001A2 2 0 0022 17v-1.344" />`, opt)
+	return buildSVG(`<path d="M12 5v16" /> <path d="m16 12 2 2 4-4" /> <path d="M22 6V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2h4.001A2 2 0 0 0 22 17v-1.344" />`, opt)
 }
 
 // BookOpenText renders the "book-open-text" icon.
@@ -8453,7 +8490,7 @@ func BookOpenText(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 5v16" /> <path d="M16 13h2" /> <path d="M16 9h2" /> <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" /> <path d="M6 13h2" /> <path d="M6 9h2" />`, opt)
+	return buildSVG(`<path d="M12 5v16" /> <path d="M16 13h2" /> <path d="M16 9h2" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /> <path d="M6 13h2" /> <path d="M6 9h2" />`, opt)
 }
 
 // BookPlus renders the "book-plus" icon.
@@ -9053,7 +9090,7 @@ func BowlChopsticks(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m14 12 4-9" /> <path d="m22 5-4 7" /> <path d="M4 12a1 1 0 00-.99 1.133A9 9 0 0012 21a9 9 0 008.99-7.867A1 1 0 0020 12z" /> <path d="M5 11.95a3.5 3.5 0 115 0" /> <path d="M7 21h10" />`, opt)
+	return buildSVG(`<path d="m14 12 4-9" /> <path d="m22 5-4 7" /> <path d="M4 12a1 1 0 0 0-.99 1.133A9 9 0 0 0 12 21a9 9 0 0 0 8.99-7.867A1 1 0 0 0 20 12z" /> <path d="M5 11.95a3.5 3.5 0 1 1 5 0" /> <path d="M7 21h10" />`, opt)
 }
 
 // Bowling renders the "bowling" icon.
@@ -9077,7 +9114,7 @@ func Bowling(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 14h.01" /> <path d="M11.09 6.07a8 8 0 10.32 15.81" /> <path d="M15 5c0 1.5 1 2 1 4s-2 4-2 7c0 3.057 1.11 4.945 1.633 5.666a.85.85 0 00.696.334h3.257a.85.85 0 00.68-.315C20.812 20.98 22 19.084 22 16c0-3-2-5-2-7s1-2.5 1-4a3 3 0 00-6 0" /> <path d="M16 9h4" /> <path d="M6 13h.01" /> <path d="M9 10h.01" />`, opt)
+	return buildSVG(`<path d="M10 14h.01" /> <path d="M11.09 6.07a8 8 0 1 0 .32 15.81" /> <path d="M15 5c0 1.5 1 2 1 4s-2 4-2 7c0 3.057 1.11 4.945 1.633 5.666a.85.85 0 0 0 .696.334h3.257a.85.85 0 0 0 .68-.315C20.812 20.98 22 19.084 22 16c0-3-2-5-2-7s1-2.5 1-4a3 3 0 0 0-6 0" /> <path d="M16 9h4" /> <path d="M6 13h.01" /> <path d="M9 10h.01" />`, opt)
 }
 
 // Box renders the "box" icon.
@@ -9125,7 +9162,7 @@ func BoxDashed(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 12v3" /> <path d="M12 22v-3" /> <path d="m18.268 18.732 1.732-1a2 2 0 001-1.733V14" /> <path d="M20.7 7 18 8.552" /> <path d="M21 10V8a2 2 0 00-1-1.73l-1.732-1" /> <path d="M3 10V8a2 2 0 011-1.73l1.732-1" /> <path d="M3.3 7 6 8.552" /> <path d="m5.732 18.732-1.732-1A2 2 0 013 16v-2" /> <path d="m9.268 20.732 1.732 1a2 2 0 002-.002l1.732-.998" /> <path d="m9.268 3.27 1.732-1a2 2 0 012 0l1.732 1" /> <path d="m9.468 10.54 2.533 1.462 2.533-1.463" />`, opt)
+	return buildSVG(`<path d="M12 12v3" /> <path d="M12 22v-3" /> <path d="m18.268 18.732 1.732-1a2 2 0 0 0 1-1.733V14" /> <path d="M20.7 7 18 8.552" /> <path d="M21 10V8a2 2 0 0 0-1-1.73l-1.732-1" /> <path d="M3 10V8a2 2 0 0 1 1-1.73l1.732-1" /> <path d="M3.3 7 6 8.552" /> <path d="m5.732 18.732-1.732-1A2 2 0 0 1 3 16v-2" /> <path d="m9.268 20.732 1.732 1a2 2 0 0 0 2-.002l1.732-.998" /> <path d="m9.268 3.27 1.732-1a2 2 0 0 1 2 0l1.732 1" /> <path d="m9.468 10.54 2.533 1.462 2.533-1.463" />`, opt)
 }
 
 // Boxes renders the "boxes" icon.
@@ -9149,7 +9186,7 @@ func Boxes(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z" /> <path d="m7 16.5-4.74-2.85" /> <path d="m7 16.5 5-3" /> <path d="M7 16.5v5.17" /> <path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z" /> <path d="m17 16.5-5-3" /> <path d="m17 16.5 4.74-2.85" /> <path d="M17 16.5v5.17" /> <path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z" /> <path d="M12 8 7.26 5.15" /> <path d="m12 8 4.74-2.85" /> <path d="M12 13.5V8" />`, opt)
+	return buildSVG(`<path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3z" /> <path d="m7 16.5-4.74-2.85" /> <path d="m7 16.5 5-3" /> <path d="M7 16.5v5.17" /> <path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5z" /> <path d="m17 16.5-5-3" /> <path d="m17 16.5 4.74-2.85" /> <path d="M17 16.5v5.17" /> <path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0z" /> <path d="M12 8 7.26 5.15" /> <path d="m12 8 4.74-2.85" /> <path d="M12 13.5V8" />`, opt)
 }
 
 // BoxesLinked renders the "boxes-linked" icon.
@@ -9197,7 +9234,7 @@ func BoxingGlove(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 17h3" /> <path d="M5 7a2 2 0 00-2 2v2.5a5.5 5.5 0 004.1 5.32c.501.132.9.554.9 1.072V20a2 2 0 002 2h7a2 2 0 002-2v-2a1 1 0 01.293-.707C20.293 16.293 21 14 21 12V7a5 5 0 00-5-5h-4a5 5 0 00-5 5z" /> <path d="M7 7v4" />`, opt)
+	return buildSVG(`<path d="M12 17h3" /> <path d="M5 7a2 2 0 0 0-2 2v2.5a5.5 5.5 0 0 0 4.1 5.32c.501.132.9.554.9 1.072V20a2 2 0 0 0 2 2h7a2 2 0 0 0 2-2v-2a1 1 0 0 1 .293-.707C20.293 16.293 21 14 21 12V7a5 5 0 0 0-5-5h-4a5 5 0 0 0-5 5z" /> <path d="M7 7v4" />`, opt)
 }
 
 // Braces renders the "braces" icon.
@@ -9263,7 +9300,7 @@ func BracesSigma(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15 9a1 1 0 00-.999-1H9.499a.5.5 0 00-.416.777l1.774 2.67a1 1 0 010 1.107l-1.774 2.67a.5.5 0 00.416.776h4.602a.9.9 0 00.9-.9" /> <path d="M17 21h1a2 2 0 002-2v-5a2 2 0 012-2 2 2 0 01-2-2V5a2 2 0 00-2-2h-1" /> <path d="M7 3H6a2 2 0 00-2 2v5a2 2 0 01-2 2 2 2 0 012 2v5a2 2 0 002 2h1" />`, opt)
+	return buildSVG(`<path d="M15 9a1 1 0 0 0-.999-1H9.499a.5.5 0 0 0-.416.777l1.774 2.67a1 1 0 0 1 0 1.107l-1.774 2.67a.5.5 0 0 0 .416.776h4.602a.9.9 0 0 0 .9-.9" /> <path d="M17 21h1a2 2 0 0 0 2-2v-5a2 2 0 0 1 2-2 2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1" /> <path d="M7 3H6a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5a2 2 0 0 0 2 2h1" />`, opt)
 }
 
 // Brackets renders the "brackets" icon.
@@ -9311,7 +9348,7 @@ func Brain(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 18V5" /> <path d="M15 13a4.17 4.17 0 01-3-4 4.17 4.17 0 01-3 4" /> <path d="M17.707 6.294A3 3 0 1012 5a3 3 0 10-5.707 1.294" /> <path d="M17.996 5.125a4 4 0 012.526 5.77" /> <path d="M18 18a4 4 0 002-7.465" /> <path d="M19.967 17.482a4 4 0 11-7.967.517 4 4 0 11-7.967-.517" /> <path d="M6 18a4 4 0 01-2-7.465" /> <path d="M6.004 5.125a4 4 0 00-2.526 5.77" />`, opt)
+	return buildSVG(`<path d="M12 18V5" /> <path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4" /> <path d="M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294" /> <path d="M17.996 5.125a4 4 0 0 1 2.526 5.77" /> <path d="M18 18a4 4 0 0 0 2-7.465" /> <path d="M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517" /> <path d="M6 18a4 4 0 0 1-2-7.465" /> <path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" />`, opt)
 }
 
 // BrainCircuit renders the "brain-circuit" icon.
@@ -9335,7 +9372,7 @@ func BrainCircuit(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 13h4" /> <path d="M12 18h6a2 2 0 012 2v1" /> <path d="M12 8h8" /> <path d="M12 9a4.17 4.17 0 01-3 4" /> <path d="M16 8V5a2 2 0 012-2" /> <path d="M6 18a4 4 0 01-2-7.465" /> <path d="M6.004 5.125a4 4 0 00-2.526 5.77" /> <path d="M6.294 6.294A3 3 0 1112 5v13a4 4 0 11-7.967-.518" /> <circle cx="16" cy="13" r="0.5" fill="currentColor" /> <circle cx="18" cy="3" r="0.5" fill="currentColor" /> <circle cx="20" cy="21" r="0.5" fill="currentColor" /> <circle cx="20" cy="8" r="0.5" fill="currentColor" />`, opt)
+	return buildSVG(`<path d="M12 13h4" /> <path d="M12 18h6a2 2 0 0 1 2 2v1" /> <path d="M12 8h8" /> <path d="M12 9a4.17 4.17 0 0 1-3 4" /> <path d="M16 8V5a2 2 0 0 1 2-2" /> <path d="M6 18a4 4 0 0 1-2-7.465" /> <path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" /> <path d="M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518" /> <circle cx="16" cy="13" r=".5" fill="currentColor" /> <circle cx="18" cy="3" r=".5" fill="currentColor" /> <circle cx="20" cy="21" r=".5" fill="currentColor" /> <circle cx="20" cy="8" r=".5" fill="currentColor" />`, opt)
 }
 
 // BrainCog renders the "brain-cog" icon.
@@ -9359,7 +9396,7 @@ func BrainCog(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m10.852 14.772-.383.923" /> <path d="m10.852 9.228-.383-.923" /> <path d="m13.148 14.772.382.924" /> <path d="m13.53 8.305-.382.923" /> <path d="m14.772 10.852.923-.383" /> <path d="m14.772 13.148.923.383" /> <path d="M17.997 5.125a4 4 0 012.526 5.77" /> <path d="M18 18a4 4 0 002-7.464" /> <path d="M4.033 17.483A4 4 0 0011.46 20c.184-.31.896-.31 1.076 0a4 4 0 007.43-2.517" /> <path d="M6 18a4 4 0 01-2-7.464" /> <path d="M6.002 5.125a4 4 0 00-2.525 5.77" /> <path d="M6.293 6.294a3 3 0 01-.287-1.098l-.004-.07a3 3 0 015.968-.543c.05.02.057.01.059 0a3 3 0 015.968.542l-.004.071a3 3 0 01-.287 1.098" /> <path d="m9.228 10.852-.923-.383" /> <path d="m9.228 13.148-.923.383" /> <circle cx="12" cy="12" r="3" />`, opt)
+	return buildSVG(`<path d="m10.852 14.772-.383.923" /> <path d="m10.852 9.228-.383-.923" /> <path d="m13.148 14.772.382.924" /> <path d="m13.53 8.305-.382.923" /> <path d="m14.772 10.852.923-.383" /> <path d="m14.772 13.148.923.383" /> <path d="M17.997 5.125a4 4 0 0 1 2.526 5.77" /> <path d="M18 18a4 4 0 0 0 2-7.464" /> <path d="M4.033 17.483A4 4 0 0 0 11.46 20c.184-.31.896-.31 1.076 0a4 4 0 0 0 7.43-2.517" /> <path d="M6 18a4 4 0 0 1-2-7.464" /> <path d="M6.002 5.125a4 4 0 0 0-2.525 5.77" /> <path d="M6.293 6.294a3 3 0 0 1-.287-1.098l-.004-.07a3 3 0 0 1 5.968-.543c.05.02.057.01.059 0a3 3 0 0 1 5.968.542l-.004.071a3 3 0 0 1-.287 1.098" /> <path d="m9.228 10.852-.923-.383" /> <path d="m9.228 13.148-.923.383" /> <circle cx="12" cy="12" r="3" />`, opt)
 }
 
 // BrainOff renders the "brain-off" icon.
@@ -9383,7 +9420,7 @@ func BrainOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 18v-6" /> <path d="M12 5v1.344" /> <path d="M17.707 6.293A3 3 0 1012 5a3 3 0 00-4.124-2.781" /> <path d="M17.997 5.125a4 4 0 012.526 5.77" /> <path d="M19.644 19.644A4 4 0 0112 18a4 4 0 11-7.967-.517" /> <path d="m2 2 20 20" /> <path d="M20 10.536a4 4 0 011.533 5.34" /> <path d="M3.477 10.895a4 4 0 011.876-5.542" /> <path d="M6 18a4 4 0 01-2-7.464" /> <path d="M9 13a4.17 4.17 0 002.166-1.5 4 4 0 00.138-.196" />`, opt)
+	return buildSVG(`<path d="M12 18v-6" /> <path d="M12 5v1.344" /> <path d="M17.707 6.293A3 3 0 1 0 12 5a3 3 0 0 0-4.124-2.781" /> <path d="M17.997 5.125a4 4 0 0 1 2.526 5.77" /> <path d="M19.644 19.644A4 4 0 0 1 12 18a4 4 0 1 1-7.967-.517" /> <path d="m2 2 20 20" /> <path d="M20 10.536a4 4 0 0 1 1.533 5.34" /> <path d="M3.477 10.895a4 4 0 0 1 1.876-5.542" /> <path d="M6 18a4 4 0 0 1-2-7.464" /> <path d="M9 13a4.17 4.17 0 0 0 2.166-1.5 4 4 0 0 0 .138-.196" />`, opt)
 }
 
 // BrickWall renders the "brick-wall" icon.
@@ -9599,7 +9636,7 @@ func BriefcasePlus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M13.354 20H4a2 2 0 01-2-2V8a2 2 0 012-2h16a2 2 0 012 2v3.354" /> <path d="M16 11.354V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v16" /> <path d="M16 17h6" /> <path d="M19 14v6" />`, opt)
+	return buildSVG(`<path d="M13.354 20H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v3.354" /> <path d="M16 11.354V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /> <path d="M16 17h6" /> <path d="M19 14v6" />`, opt)
 }
 
 // BringToFront renders the "bring-to-front" icon.
@@ -9647,7 +9684,7 @@ func Broccoli(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 13a3 3 0 01-2.121-5.121" /> <path d="M15.606 14.204c-3.5 1.5-5.899 4.503-8.899 7.503A1 1 0 016 22c-2 0-4-2-4-4a1 1 0 01.293-.707c1.911-1.911 3.823-3.578 5.347-5.441" /> <path d="M16.573 14.737A4 4 0 0114 11" /> <path d="M7.14 10.907a4 4 0 112.756-7.43A4 4 0 0116.7 4.48a2 2 0 012.82 2.82 4 4 0 011.002 6.805 4 4 0 11-7.51 1.59" />`, opt)
+	return buildSVG(`<path d="M10 13a3 3 0 0 1-2.121-5.121" /> <path d="M15.606 14.204c-3.5 1.5-5.899 4.503-8.899 7.503A1 1 0 0 1 6 22c-2 0-4-2-4-4a1 1 0 0 1 .293-.707c1.911-1.911 3.823-3.578 5.347-5.441" /> <path d="M16.573 14.737A4 4 0 0 1 14 11" /> <path d="M7.14 10.907a4 4 0 1 1 2.756-7.43A4 4 0 0 1 16.7 4.48a2 2 0 0 1 2.82 2.82 4 4 0 0 1 1.002 6.805 4 4 0 1 1-7.51 1.59" />`, opt)
 }
 
 // Broom renders the "broom" icon.
@@ -9671,7 +9708,7 @@ func Broom(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M13.5 10.5 22 2" /> <path d="M14.734 13.841a2 2 0 00-.314-2.42L12.58 9.58a2 2 0 00-2.421-.314l-7.657 4.461A1 1 0 002.3 15.3l6.403 6.403a1 1 0 001.571-.204z" /> <path d="m5 18 2-2" /> <path d="m7.699 10.7 5.602 5.601" />`, opt)
+	return buildSVG(`<path d="M13.5 10.5 22 2" /> <path d="M14.734 13.841a2 2 0 0 0-.314-2.42L12.58 9.58a2 2 0 0 0-2.421-.314l-7.657 4.461A1 1 0 0 0 2.3 15.3l6.403 6.403a1 1 0 0 0 1.571-.204z" /> <path d="m5 18 2-2" /> <path d="m7.699 10.7 5.602 5.601" />`, opt)
 }
 
 // BroomSparkles renders the "broom-sparkles" icon.
@@ -9695,7 +9732,7 @@ func BroomSparkles(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 2v2" /> <path d="M12 3h-2" /> <path d="M13.5 10.5 22 2" /> <path d="M14.734 13.841a2 2 0 00-.314-2.42L12.58 9.58a2 2 0 00-2.421-.314l-7.657 4.461A1 1 0 002.3 15.3l6.403 6.403a1 1 0 001.571-.204z" /> <path d="M20 15v4" /> <path d="M22 17h-4" /> <path d="M4 4v4" /> <path d="m5 18 2-2" /> <path d="M6 6H2" /> <path d="m7.699 10.7 5.602 5.601" />`, opt)
+	return buildSVG(`<path d="M11 2v2" /> <path d="M12 3h-2" /> <path d="M13.5 10.5 22 2" /> <path d="M14.734 13.841a2 2 0 0 0-.314-2.42L12.58 9.58a2 2 0 0 0-2.421-.314l-7.657 4.461A1 1 0 0 0 2.3 15.3l6.403 6.403a1 1 0 0 0 1.571-.204z" /> <path d="M20 15v4" /> <path d="M22 17h-4" /> <path d="M4 4v4" /> <path d="m5 18 2-2" /> <path d="M6 6H2" /> <path d="m7.699 10.7 5.602 5.601" />`, opt)
 }
 
 // Brush renders the "brush" icon.
@@ -9839,7 +9876,55 @@ func BugPlay(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 19.655A6 6 0 0 1 6 14v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 3.97" /> <path d="M14 15.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997a1 1 0 0 1-1.517-.86z" /> <path d="M14.12 3.88 16 2" /> <path d="M21 5a4 4 0 0 1-3.55 3.97" /> <path d="M3 21a4 4 0 0 1 3.81-4" /> <path d="M3 5a4 4 0 0 0 3.55 3.97" /> <path d="M6 13H2" /> <path d="m8 2 1.88 1.88" /> <path d="M9 7.13V6a3 3 0 1 1 6 0v1.13" />`, opt)
+	return buildSVG(`<path d="M14.12 3.88 16 2" /> <path d="M18 11.204V11a4 4 0 0 0-4-4h-4a4 4 0 0 0-4 4v3a6 6 0 0 0 6 6v-9" /> <path d="M21 5a4 4 0 0 1-3.55 3.97" /> <path d="M21.033 17.44a.65.65 0 0 1 0 1.12l-4.065 2.352a.65.65 0 0 1-.968-.56v-4.704a.65.65 0 0 1 .967-.56z" /> <path d="M3 21a4 4 0 0 1 3.81-4" /> <path d="M3 5a4 4 0 0 0 3.55 3.97" /> <path d="M6 13H2" /> <path d="m8 2 1.88 1.88" /> <path d="M9 7.13V6a3 3 0 0 1 6 0v1.13" />`, opt)
+}
+
+// BugStop renders the "bug-stop" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "bug-stop" }}
+//
+// Direct usage in Go:
+//
+//	lucide.BugStop()
+//	lucide.BugStop(lucide.Options{Size: 32, Class: "my-icon"})
+func BugStop(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M14.12 3.88 16 2" /> <path d="M18 11a4 4 0 0 0-4-4h-4a4 4 0 0 0-4 4v3a6 6 0 0 0 6 6v-9" /> <path d="M21 5a4 4 0 0 1-3.55 3.97" /> <path d="M3 21a4 4 0 0 1 3.81-4" /> <path d="M3 5a4 4 0 0 0 3.55 3.97" /> <path d="M6 13H2" /> <path d="m8 2 1.88 1.88" /> <path d="M9 7.13V6a3 3 0 0 1 6 0v1.13" /> <rect x="16" y="15" width="6" height="6" rx="1" />`, opt)
+}
+
+// BugX renders the "bug-x" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "bug-x" }}
+//
+// Direct usage in Go:
+//
+//	lucide.BugX()
+//	lucide.BugX(lucide.Options{Size: 32, Class: "my-icon"})
+func BugX(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M12 11v9a6 6 0 0 1-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v1.537" /> <path d="M14.12 3.88 16 2" /> <path d="m16 21 5-5" /> <path d="m21 21-5-5" /> <path d="M21 5a4 4 0 0 1-3.55 3.97" /> <path d="M3 21a4 4 0 0 1 3.81-4" /> <path d="M3 5a4 4 0 0 0 3.55 3.97" /> <path d="M6 13H2" /> <path d="m8 2 1.88 1.88" /> <path d="M9 7.13V6a3 3 0 0 1 6 0v1.13" />`, opt)
 }
 
 // Building renders the "building" icon.
@@ -9929,7 +10014,7 @@ func BuildingComplexPlus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 12h4" /> <path d="M10 21v-3a2 2 0 013.05-1.702" /> <path d="M10 8h4" /> <path d="M16 19h6" /> <path d="M18 7h2a2 2 0 012 2v4.355" /> <path d="M19 16v6" /> <path d="M6 10H4a2 2 0 00-2 2v7a2 2 0 002 2h8.535" /> <path d="M6 21V5a2 2 0 012-2h8a2 2 0 012 2v7.126" />`, opt)
+	return buildSVG(`<path d="M10 12h4" /> <path d="M10 21v-3a2 2 0 0 1 3.05-1.702" /> <path d="M10 8h4" /> <path d="M16 19h6" /> <path d="M18 7h2a2 2 0 0 1 2 2v4.355" /> <path d="M19 16v6" /> <path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8.535" /> <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v7.126" />`, opt)
 }
 
 // Bus renders the "bus" icon.
@@ -9953,7 +10038,7 @@ func Bus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M8 6v6" /> <path d="M15 6v6" /> <path d="M2 12h19.6" /> <path d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3" /> <circle cx="7" cy="18" r="2" /> <path d="M9 18h5" /> <circle cx="16" cy="18" r="2" />`, opt)
+	return buildSVG(`<path d="M8 6v6" /> <path d="M15 6v6" /> <path d="M2 12h19.6" /> <path d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2s-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3" /> <circle cx="7" cy="18" r="2" /> <path d="M9 18h5" /> <circle cx="16" cy="18" r="2" />`, opt)
 }
 
 // BusFront renders the "bus-front" icon.
@@ -10169,7 +10254,7 @@ func CalendarArrowDown(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m15 18 3 3v-6" /> <path d="M16 2v3" /> <path d="m18 21 3-3" /> <path d="M21 12.343V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h7.37" /> <path d="M3 9h18" /> <path d="M8 2v3" />`, opt)
+	return buildSVG(`<path d="m15 18 3 3v-6" /> <path d="M16 2v3" /> <path d="m18 21 3-3" /> <path d="M21 12.343V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7.37" /> <path d="M3 9h18" /> <path d="M8 2v3" />`, opt)
 }
 
 // CalendarArrowLeft renders the "calendar-arrow-left" icon.
@@ -10193,7 +10278,7 @@ func CalendarArrowLeft(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M16 2v3" /> <path d="M21 9H3" /> <path d="M3 12.34V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2h-7.35" /> <path d="M3 18h6" /> <path d="m6 21-3-3 3-3" /> <path d="M8 2v3" />`, opt)
+	return buildSVG(`<path d="M16 2v3" /> <path d="M21 9H3" /> <path d="M3 12.34V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-7.35" /> <path d="M3 18h6" /> <path d="m6 21-3-3 3-3" /> <path d="M8 2v3" />`, opt)
 }
 
 // CalendarArrowRight renders the "calendar-arrow-right" icon.
@@ -10217,7 +10302,7 @@ func CalendarArrowRight(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M16 2v3" /> <path d="m18 21 3-3h-6" /> <path d="M21 12.34V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h7.35" /> <path d="m21 18-3-3" /> <path d="M3 9h18" /> <path d="M8 2v3" />`, opt)
+	return buildSVG(`<path d="M16 2v3" /> <path d="m18 21 3-3h-6" /> <path d="M21 12.34V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7.35" /> <path d="m21 18-3-3" /> <path d="M3 9h18" /> <path d="M8 2v3" />`, opt)
 }
 
 // CalendarArrowUp renders the "calendar-arrow-up" icon.
@@ -10241,7 +10326,7 @@ func CalendarArrowUp(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m15 18 3-3 3 3" /> <path d="M16 2v3" /> <path d="M18 21v-6" /> <path d="M21 12.343V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h7" /> <path d="M3 9h18" /> <path d="M8 2v3" />`, opt)
+	return buildSVG(`<path d="m15 18 3-3 3 3" /> <path d="M16 2v3" /> <path d="M18 21v-6" /> <path d="M21 12.343V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7" /> <path d="M3 9h18" /> <path d="M8 2v3" />`, opt)
 }
 
 // CalendarCheck renders the "calendar-check" icon.
@@ -10289,7 +10374,7 @@ func CalendarCheck2(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M 19 3 L 5 3" /> <path d="M 21 13 L 21 5" /> <path d="M 21 5 A2 2 0 0 0 19 3" /> <path d="M 3 19 A2 2 0 0 0 5 21" /> <path d="M 3 5 L 3 19" /> <path d="M 5 3 A2 2 0 0 0 3 5" /> <path d="m16 19 2 2 4-4" /> <path d="M16 2v3" /> <path d="M3 9h18" /> <path d="M5 21 L12.5 21" /> <path d="M8 2v3" />`, opt)
+	return buildSVG(`<path d="M19 3H5" /> <path d="M21 13V5" /> <path d="M21 5a2 2 0 0 0-2-2" /> <path d="M3 19a2 2 0 0 0 2 2" /> <path d="M3 5v14" /> <path d="M5 3a2 2 0 0 0-2 2" /> <path d="m16 19 2 2 4-4" /> <path d="M16 2v3" /> <path d="M3 9h18" /> <path d="M5 21h7.5" /> <path d="M8 2v3" />`, opt)
 }
 
 // CalendarChevronsLeft renders the "calendar-chevrons-left" icon.
@@ -10313,7 +10398,7 @@ func CalendarChevronsLeft(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m11 21-3-3 3-3" /> <path d="M16 2v3" /> <path d="M21 9H3" /> <path d="M3 11.5V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2h-4" /> <path d="m5 21-3-3 3-3" /> <path d="M8 2v3" />`, opt)
+	return buildSVG(`<path d="m11 21-3-3 3-3" /> <path d="M16 2v3" /> <path d="M21 9H3" /> <path d="M3 11.5V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" /> <path d="m5 21-3-3 3-3" /> <path d="M8 2v3" />`, opt)
 }
 
 // CalendarChevronsRight renders the "calendar-chevrons-right" icon.
@@ -10337,7 +10422,7 @@ func CalendarChevronsRight(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m13 21 3-3-3-3" /> <path d="M16 2v3" /> <path d="m19 21 3-3-3-3" /> <path d="M21 11.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h4" /> <path d="M3 9h18" /> <path d="M8 2v3" />`, opt)
+	return buildSVG(`<path d="m13 21 3-3-3-3" /> <path d="M16 2v3" /> <path d="m19 21 3-3-3-3" /> <path d="M21 11.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4" /> <path d="M3 9h18" /> <path d="M8 2v3" />`, opt)
 }
 
 // CalendarClock renders the "calendar-clock" icon.
@@ -10361,7 +10446,7 @@ func CalendarClock(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M16 2v3" /> <path d="M17 15.5v1.7l1 .625" /> <path d="M21 8.936V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.935" /> <path d="M3 9h9.873" /> <path d="M8 2v3" /> <circle cx="17" cy="17" r="5" />`, opt)
+	return buildSVG(`<path d="M16 2v3" /> <path d="M17 15.5v1.7l1 .625" /> <path d="M21 8.936V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.935" /> <path d="M3 9h9.873" /> <path d="M8 2v3" /> <circle cx="17" cy="17" r="5" />`, opt)
 }
 
 // CalendarCog renders the "calendar-cog" icon.
@@ -10385,7 +10470,7 @@ func CalendarCog(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m15.228 16.852-.923-.383" /> <path d="m15.228 19.148-.923.383" /> <path d="M16 2v3" /> <path d="m16.47 14.305.382.923" /> <path d="m16.852 20.772-.383.924" /> <path d="m19.148 15.228.383-.923" /> <path d="m19.53 21.696-.382-.924" /> <path d="m20.773 16.852.924-.383" /> <path d="m20.773 19.148.924.383" /> <path d="M21 10.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h5.5" /> <path d="M3 9h18" /> <path d="M8 2v3" /> <circle cx="18" cy="18" r="3" />`, opt)
+	return buildSVG(`<path d="m15.228 16.852-.923-.383" /> <path d="m15.228 19.148-.923.383" /> <path d="M16 2v3" /> <path d="m16.47 14.305.382.923" /> <path d="m16.852 20.772-.383.924" /> <path d="m19.148 15.228.383-.923" /> <path d="m19.53 21.696-.382-.924" /> <path d="m20.773 16.852.924-.383" /> <path d="m20.773 19.148.924.383" /> <path d="M21 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5.5" /> <path d="M3 9h18" /> <path d="M8 2v3" /> <circle cx="18" cy="18" r="3" />`, opt)
 }
 
 // CalendarDays renders the "calendar-days" icon.
@@ -10433,7 +10518,7 @@ func CalendarFold(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M16 2v3" /> <path d="M21 15V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h10v-5a1 1 0 011-1za2.4 2.4 0 01-.706 1.706l-3.588 3.588A2.4 2.4 0 0115 21" /> <path d="M3 9h18" /> <path d="M8 2v3" />`, opt)
+	return buildSVG(`<path d="M16 2v3" /> <path d="M21 15V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10v-5a1 1 0 0 1 1-1za2.4 2.4 0 0 1-.706 1.706l-3.588 3.588A2.4 2.4 0 0 1 15 21" /> <path d="M3 9h18" /> <path d="M8 2v3" />`, opt)
 }
 
 // CalendarHeart renders the "calendar-heart" icon.
@@ -10457,7 +10542,7 @@ func CalendarHeart(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12.127 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v5.125" /> <path d="M14.62 17.8A2.25 2.25 0 1118 14.836a2.25 2.25 0 113.38 2.966l-2.626 2.856a.998.998 0 01-1.507 0z" /> <path d="M16 2v3" /> <path d="M3 9h18" /> <path d="M8 2v3" />`, opt)
+	return buildSVG(`<path d="M12.127 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5.125" /> <path d="M14.62 17.8A2.25 2.25 0 1 1 18 14.836a2.25 2.25 0 1 1 3.38 2.966l-2.626 2.856a.998.998 0 0 1-1.507 0z" /> <path d="M16 2v3" /> <path d="M3 9h18" /> <path d="M8 2v3" />`, opt)
 }
 
 // CalendarMinus renders the "calendar-minus" icon.
@@ -10481,7 +10566,7 @@ func CalendarMinus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M16 18h6" /> <path d="M16 2v3" /> <path d="M21 14V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h8.3" /> <path d="M3 9h18" /> <path d="M8 2v3" />`, opt)
+	return buildSVG(`<path d="M16 18h6" /> <path d="M16 2v3" /> <path d="M21 14V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8.3" /> <path d="M3 9h18" /> <path d="M8 2v3" />`, opt)
 }
 
 // CalendarMinus2 renders the "calendar-minus-2" icon.
@@ -10529,7 +10614,7 @@ func CalendarOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M16 2v3" /> <path d="m2 2 20 20" /> <path d="M21 9h-5.5" /> <path d="M3 9h6" /> <path d="M3.586 3.586A2 2 0 003 5v14a2 2 0 002 2h14a2 2 0 001.414-.586" /> <path d="M8.656 3H19a2 2 0 012 2v10.344" />`, opt)
+	return buildSVG(`<path d="M16 2v3" /> <path d="m2 2 20 20" /> <path d="M21 9h-5.5" /> <path d="M3 9h6" /> <path d="M3.586 3.586A2 2 0 0 0 3 5v14a2 2 0 0 0 2 2h14a2 2 0 0 0 1.414-.586" /> <path d="M8.656 3H19a2 2 0 0 1 2 2v10.344" />`, opt)
 }
 
 // CalendarPlus renders the "calendar-plus" icon.
@@ -10553,7 +10638,7 @@ func CalendarPlus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M16 18h6" /> <path d="M16 2v3" /> <path d="M19 15v6" /> <path d="M21 11.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h8.3" /> <path d="M3 9h18" /> <path d="M8 2v3" />`, opt)
+	return buildSVG(`<path d="M16 18h6" /> <path d="M16 2v3" /> <path d="M19 15v6" /> <path d="M21 11.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8.3" /> <path d="M3 9h18" /> <path d="M8 2v3" />`, opt)
 }
 
 // CalendarPlus2 renders the "calendar-plus-2" icon.
@@ -10625,7 +10710,7 @@ func CalendarSearch(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M16 2v3" /> <path d="M21 10.69V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h7.25" /> <path d="m22 21-1.875-1.875" /> <path d="M3 9h18" /> <path d="M8 2v3" /> <circle cx="18" cy="17" r="3" />`, opt)
+	return buildSVG(`<path d="M16 2v3" /> <path d="M21 10.69V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7.25" /> <path d="m22 21-1.875-1.875" /> <path d="M3 9h18" /> <path d="M8 2v3" /> <circle cx="18" cy="17" r="3" />`, opt)
 }
 
 // CalendarSync renders the "calendar-sync" icon.
@@ -10649,7 +10734,7 @@ func CalendarSync(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 10v4h4" /> <path d="m11 14 1.535-1.605a5 5 0 018 1.5" /> <path d="M16 2v3" /> <path d="m21 18-1.535 1.605a5 5 0 01-8-1.5" /> <path d="M21 22v-4h-4" /> <path d="M21 8.517V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.517" /> <path d="M3 9h4" /> <path d="M8 2v3" />`, opt)
+	return buildSVG(`<path d="M11 10v4h4" /> <path d="m11 14 1.535-1.605a5 5 0 0 1 8 1.5" /> <path d="M16 2v3" /> <path d="m21 18-1.535 1.605a5 5 0 0 1-8-1.5" /> <path d="M21 22v-4h-4" /> <path d="M21 8.517V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.517" /> <path d="M3 9h4" /> <path d="M8 2v3" />`, opt)
 }
 
 // CalendarX renders the "calendar-x" icon.
@@ -10697,7 +10782,7 @@ func CalendarX2(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M16 2v3" /> <path d="m17 16 5 5" /> <path d="m17 21 5-5" /> <path d="M21 12V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h8" /> <path d="M3 9h18" /> <path d="M8 2v3" />`, opt)
+	return buildSVG(`<path d="M16 2v3" /> <path d="m17 16 5 5" /> <path d="m17 21 5-5" /> <path d="M21 12V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8" /> <path d="M3 9h18" /> <path d="M8 2v3" />`, opt)
 }
 
 // Calendars renders the "calendars" icon.
@@ -10793,7 +10878,7 @@ func Can(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M21 10.5a9 2.5 0 01-18 0v8a9 2.5 0 0018 0z" /> <path d="M21 10.5A9 2.5 25.32 004.59 3.47 9 2.5 25.32 0021 10.5" /> <path d="M3 10.5a9 2.5 0 016.527-2.405" /> <path d="M9 16.858a31 31 0 006 0" />`, opt)
+	return buildSVG(`<path d="M21 10.5a9 2.5 0 0 1-18 0v8a9 2.5 0 0 0 18 0z" /> <path d="M21 10.5A9 2.5 25.32 0 0 4.59 3.47 9 2.5 25.32 0 0 21 10.5" /> <path d="M3 10.5a9 2.5 0 0 1 6.527-2.405" /> <path d="M9 16.858a31 31 0 0 0 6 0" />`, opt)
 }
 
 // CanSoda renders the "can-soda" icon.
@@ -10817,7 +10902,7 @@ func CanSoda(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m17 22 1.664-2.496a2 2 0 00.336-1.11V5.606a2 2 0 00-.336-1.11L17 2" /> <path d="M18 22H6" /> <path d="M18 2H6" /> <path d="M5 17h14" /> <path d="M5 7h14" /> <path d="m7 22-1.664-2.496A2 2 0 015 18.394V5.606a2 2 0 01.336-1.11L7 2" />`, opt)
+	return buildSVG(`<path d="m17 22 1.664-2.496a2 2 0 0 0 .336-1.11V5.606a2 2 0 0 0-.336-1.11L17 2" /> <path d="M18 22H6" /> <path d="M18 2H6" /> <path d="M5 17h14" /> <path d="M5 7h14" /> <path d="m7 22-1.664-2.496A2 2 0 0 1 5 18.394V5.606a2 2 0 0 1 .336-1.11L7 2" />`, opt)
 }
 
 // Candy renders the "candy" icon.
@@ -10961,7 +11046,7 @@ func Cap(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11.04 4.017a12 12 0 00-2.631 11.101" /> <path d="M5 16c3.298 0 6-3 10-3a8 8 0 016.81 3.799 1.33 1.33 0 01.19.701.5.5 0 01-.5.5c-.732.001-2.04-1.004-3.5-1-3.005.008-5.197 2.982-8 3-2.761 0-5-1.79-5-4-1.5 0-2.543-.664-2.713-1.3A8.5 8.5 0 1119 12.5a8.6 8.6 0 01-.131 1.496" />`, opt)
+	return buildSVG(`<path d="M11.04 4.017a12 12 0 0 0-2.631 11.101" /> <path d="M5 16c3.298 0 6-3 10-3a8 8 0 0 1 6.81 3.799 1.33 1.33 0 0 1 .19.701.5.5 0 0 1-.5.5c-.732.001-2.04-1.004-3.5-1-3.005.008-5.197 2.982-8 3-2.761 0-5-1.79-5-4-1.5 0-2.543-.664-2.713-1.3A8.5 8.5 0 1 1 19 12.5a8.6 8.6 0 0 1-.131 1.496" />`, opt)
 }
 
 // Captions renders the "captions" icon.
@@ -10985,7 +11070,7 @@ func Captions(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<rect width="18" height="14" x="3" y="5" rx="2" ry="2" /> <path d="M7 15h4M15 15h2M7 11h2M13 11h4" />`, opt)
+	return buildSVG(`<rect width="18" height="14" x="3" y="5" rx="2" ry="2" /> <path d="M7 15h4m4 0h2M7 11h2m4 0h4" />`, opt)
 }
 
 // Subtitles is an alias for Captions.
@@ -11483,7 +11568,7 @@ func Carton(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M13 22V10a2 2 0 01.539-1.367L16 6H8L5.539 8.633A2 2 0 005 10v10a2 2 0 002 2h10a2 2 0 002-2V10a2 2 0 00-.539-1.367L16 6V3a1 1 0 00-1-1H9a1 1 0 00-1 1v3" /> <path d="M5 10h8" />`, opt)
+	return buildSVG(`<path d="M13 22V10a2 2 0 0 1 .539-1.367L16 6H8L5.539 8.633A2 2 0 0 0 5 10v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V10a2 2 0 0 0-.539-1.367L16 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3" /> <path d="M5 10h8" />`, opt)
 }
 
 // CartonOff renders the "carton-off" icon.
@@ -11507,7 +11592,7 @@ func CartonOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 10H5v10a2 2 0 002 2h10a2 2 0 002-2v-1" /> <path d="M13 22v-9" /> <path d="M13.902 8.245 16 6h-4.343" /> <path d="M19 13.343V10a2 2 0 00-.539-1.367L16 6V3a1 1 0 00-1-1H9a1 1 0 00-.857.486" /> <path d="m2 2 20 20" /> <path d="M7.034 7.034 5.539 8.633A2 2 0 005 10" />`, opt)
+	return buildSVG(`<path d="M10 10H5v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-1" /> <path d="M13 22v-9" /> <path d="M13.902 8.245 16 6h-4.343" /> <path d="M19 13.343V10a2 2 0 0 0-.539-1.367L16 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-.857.486" /> <path d="m2 2 20 20" /> <path d="M7.034 7.034 5.539 8.633A2 2 0 0 0 5 10" />`, opt)
 }
 
 // CaseLower renders the "case-lower" icon.
@@ -11675,7 +11760,7 @@ func Cat(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 5c.67 0 1.35.09 2 .26 1.78-2 5.03-2.84 6.42-2.26 1.4.58-.42 7-.42 7 .57 1.07 1 2.24 1 3.44C21 17.9 16.97 21 12 21s-9-3-9-7.56c0-1.25.5-2.4 1-3.44 0 0-1.89-6.42-.5-7 1.39-.58 4.72.23 6.5 2.23A9.04 9.04 0 0 1 12 5Z" /> <path d="M8 14v.5" /> <path d="M16 14v.5" /> <path d="M11.25 16.25h1.5L12 17l-.75-.75Z" />`, opt)
+	return buildSVG(`<path d="M12 5c.67 0 1.35.09 2 .26 1.78-2 5.03-2.84 6.42-2.26 1.4.58-.42 7-.42 7 .57 1.07 1 2.24 1 3.44C21 17.9 16.97 21 12 21s-9-3-9-7.56c0-1.25.5-2.4 1-3.44 0 0-1.89-6.42-.5-7s4.72.23 6.5 2.23A9 9 0 0 1 12 5" /> <path d="M8 14v.5" /> <path d="M16 14v.5" /> <path d="M11.25 16.25h1.5L12 17z" />`, opt)
 }
 
 // Cctv renders the "cctv" icon.
@@ -11747,7 +11832,7 @@ func Certificate(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 10H6" /> <path d="m20.69 15.479 1.29 4.88a.5.5 0 01-.698.591l-1.843-.849a1 1 0 00-.879.001l-1.846.85a.5.5 0 01-.692-.593l1.29-4.88" /> <path d="M22 6.675V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h8" /> <path d="M6 14h4" /> <circle cx="19" cy="13" r="3" />`, opt)
+	return buildSVG(`<path d="M12 10H6" /> <path d="m20.69 15.479 1.29 4.88a.5.5 0 0 1-.698.591l-1.843-.849a1 1 0 0 0-.879.001l-1.846.85a.5.5 0 0 1-.692-.593l1.29-4.88" /> <path d="M22 6.675V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8" /> <path d="M6 14h4" /> <circle cx="19" cy="13" r="3" />`, opt)
 }
 
 // ChartArea renders the "chart-area" icon.
@@ -12515,7 +12600,7 @@ func ChartQuadrant(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M13 3v18" /> <path d="M3 12h18" /> <path d="M3 3v16a2 2 0 002 2h16" /> <circle cx="17.5" cy="5.5" r="0.5" fill="currentColor" /> <circle cx="19.5" cy="16.5" r="0.5" fill="currentColor" /> <circle cx="7.5" cy="16.5" r="0.5" fill="currentColor" /> <circle cx="7.5" cy="7.5" r="0.5" fill="currentColor" />`, opt)
+	return buildSVG(`<path d="M13 3v18" /> <path d="M3 12h18" /> <path d="M3 3v16a2 2 0 0 0 2 2h16" /> <circle cx="17.5" cy="5.5" r=".5" fill="currentColor" /> <circle cx="19.5" cy="16.5" r=".5" fill="currentColor" /> <circle cx="7.5" cy="16.5" r=".5" fill="currentColor" /> <circle cx="7.5" cy="7.5" r=".5" fill="currentColor" />`, opt)
 }
 
 // ChartRadar renders the "chart-radar" icon.
@@ -12677,7 +12762,7 @@ func CheckLine(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M20 4L9 15" /> <path d="M21 19L3 19" /> <path d="M9 15L4 10" />`, opt)
+	return buildSVG(`<path d="M20 4 9 15" /> <path d="M21 19H3" /> <path d="m9 15-5-5" />`, opt)
 }
 
 // Cheese renders the "cheese" icon.
@@ -12701,7 +12786,7 @@ func Cheese(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14 11a3 3 0 01-6 0 5 5 0 016 0" /> <path d="M14.292 2.436a1.55 1.55 0 011.463-.088l.278.13A10.33 10.33 0 0122 11v8a2 2 0 01-2 2h-1.75a.28.28 0 01-.265-.25 2 2 0 00-3.97 0 .28.28 0 01-.265.25H4a2 2 0 01-2-2v-.75a.28.28 0 01.25-.265 2 2 0 00-.046-3.975.21.21 0 01-.204-.214v-2.678a2 2 0 01.952-1.703l6.062-3.732a.3.3 0 01.27-.002A2.5 2.5 0 0013 3.5l-.002-.104a.3.3 0 01.122-.24z" /> <path d="M22 11h-8" /> <path d="M8 11H2" />`, opt)
+	return buildSVG(`<path d="M14 11a3 3 0 0 1-6 0 5 5 0 0 1 6 0" /> <path d="M14.292 2.436a1.55 1.55 0 0 1 1.463-.088l.278.13A10.33 10.33 0 0 1 22 11v8a2 2 0 0 1-2 2h-1.75a.28.28 0 0 1-.265-.25 2 2 0 0 0-3.97 0 .28.28 0 0 1-.265.25H4a2 2 0 0 1-2-2v-.75a.28.28 0 0 1 .25-.265 2 2 0 0 0-.046-3.975.21.21 0 0 1-.204-.214v-2.678a2 2 0 0 1 .952-1.703l6.062-3.732a.3.3 0 0 1 .27-.002A2.5 2.5 0 0 0 13 3.5l-.002-.104a.3.3 0 0 1 .122-.24z" /> <path d="M22 11h-8" /> <path d="M8 11H2" />`, opt)
 }
 
 // ChefHat renders the "chef-hat" icon.
@@ -12725,7 +12810,7 @@ func ChefHat(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 11v5" /> <path d="M14 11v5" /> <path d="M6 12.65c0-.457-.316-.844-.727-1.041A4 4 0 017.52 4.034a1.53 1.53 0 001.367-.547 4 4 0 016.225 0 1.53 1.53 0 001.367.547 4 4 0 012.248 7.575c-.411.197-.727.584-.727 1.04V19a2 2 0 01-2 2H8a2 2 0 01-2-2z" /> <path d="M6 16h12" />`, opt)
+	return buildSVG(`<path d="M10 11v5" /> <path d="M14 11v5" /> <path d="M6 12.65c0-.457-.316-.844-.727-1.041A4 4 0 0 1 7.52 4.034a1.53 1.53 0 0 0 1.367-.547 4 4 0 0 1 6.225 0 1.53 1.53 0 0 0 1.367.547 4 4 0 0 1 2.248 7.575c-.411.197-.727.584-.727 1.04V19a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z" /> <path d="M6 16h12" />`, opt)
 }
 
 // Cherry renders the "cherry" icon.
@@ -12749,7 +12834,7 @@ func Cherry(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M2 17a5 5 0 0 0 10 0c0-2.76-2.5-5-5-3-2.5-2-5 .24-5 3Z" /> <path d="M12 17a5 5 0 0 0 10 0c0-2.76-2.5-5-5-3-2.5-2-5 .24-5 3Z" /> <path d="M7 14c3.22-2.91 4.29-8.75 5-12 1.66 2.38 4.94 9 5 12" /> <path d="M22 9c-4.29 0-7.14-2.33-10-7 5.71 0 10 4.67 10 7Z" />`, opt)
+	return buildSVG(`<path d="M2 17a5 5 0 0 0 10 0c0-2.76-2.5-5-5-3-2.5-2-5 .24-5 3" /> <path d="M12 17a5 5 0 0 0 10 0c0-2.76-2.5-5-5-3-2.5-2-5 .24-5 3" /> <path d="M7 14c3.22-2.91 4.29-8.75 5-12 1.66 2.38 4.94 9 5 12" /> <path d="M22 9c-4.29 0-7.14-2.33-10-7 5.71 0 10 4.67 10 7" />`, opt)
 }
 
 // ChessBishop renders the "chess-bishop" icon.
@@ -12869,7 +12954,7 @@ func ChessQueen(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m10.68 5.499-.996 4.982a.65.65 0 01-1.131.295L5.885 7.663" /> <path d="m13.32 5.5.995 4.98a.65.65 0 001.131.296l2.668-3.113" /> <path d="M20.428 8.952 17.5 18" /> <path d="M4 20a2 2 0 012-2h12a2 2 0 012 2v1a1 1 0 01-1 1H5a1 1 0 01-1-1z" /> <path d="M6.5 18 3.571 8.952" /> <circle cx="12" cy="4" r="2" /> <circle cx="20" cy="7" r="2" /> <circle cx="4" cy="7" r="2" />`, opt)
+	return buildSVG(`<path d="m10.68 5.499-.996 4.982a.65.65 0 0 1-1.131.295L5.885 7.663" /> <path d="m13.32 5.5.995 4.98a.65.65 0 0 0 1.131.296l2.668-3.113" /> <path d="M20.428 8.952 17.5 18" /> <path d="M4 20a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z" /> <path d="M6.5 18 3.571 8.952" /> <circle cx="12" cy="4" r="2" /> <circle cx="20" cy="7" r="2" /> <circle cx="4" cy="7" r="2" />`, opt)
 }
 
 // ChessRook renders the "chess-rook" icon.
@@ -13517,7 +13602,7 @@ func ChocolateBar(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 2v10" /> <path d="M17 12V4.4a.4.4 0 00-.4-.4A1.6 1.6 0 0115 2.4a.4.4 0 00-.4-.4H9a2 2 0 00-2 2v8" /> <path d="M5 14a2 2 0 012-2h10a2 2 0 012 2v2a1 1 0 01-1 1 2 2 0 01-.9-.203l-1.2-.594a2 2 0 00-1.8 0l-1.2.594a2 2 0 01-1.8 0l-1.2-.594a2 2 0 00-1.8 0l-1.2.594a2 2 0 01-.9.198A1 1 0 015 16z" /> <path d="M7 16.748V20a2 2 0 002 2h6a2 2 0 002-2v-3.252" /> <path d="M7 7h10" />`, opt)
+	return buildSVG(`<path d="M12 2v10" /> <path d="M17 12V4.4a.4.4 0 0 0-.4-.4A1.6 1.6 0 0 1 15 2.4a.4.4 0 0 0-.4-.4H9a2 2 0 0 0-2 2v8" /> <path d="M5 14a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2a1 1 0 0 1-1 1 2 2 0 0 1-.9-.203l-1.2-.594a2 2 0 0 0-1.8 0l-1.2.594a2 2 0 0 1-1.8 0l-1.2-.594a2 2 0 0 0-1.8 0l-1.2.594a2 2 0 0 1-.9.198A1 1 0 0 1 5 16z" /> <path d="M7 16.748V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-3.252" /> <path d="M7 7h10" />`, opt)
 }
 
 // Church renders the "church" icon.
@@ -14345,7 +14430,7 @@ func CircleChevronsDown(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M9 14L12 17L15 14" /> <path d="M9 8L12 11L15 8" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="m9 14 3 3 3-3" /> <path d="m9 8 3 3 3-3" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // CircleChevronsLeft renders the "circle-chevrons-left" icon.
@@ -14369,7 +14454,7 @@ func CircleChevronsLeft(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 9L7 12L10 15" /> <path d="M16 9L13 12L16 15" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="m10 9-3 3 3 3" /> <path d="m16 9-3 3 3 3" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // CircleChevronsRight renders the "circle-chevrons-right" icon.
@@ -14393,7 +14478,7 @@ func CircleChevronsRight(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14 15L17 12L14 9" /> <path d="M8 15L11 12L8 9" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="m14 15 3-3-3-3" /> <path d="m8 15 3-3-3-3" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // CircleChevronsUp renders the "circle-chevrons-up" icon.
@@ -14417,7 +14502,7 @@ func CircleChevronsUp(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15 10L12 7L9 10" /> <path d="M15 16L12 13L9 16" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="m15 10-3-3-3 3" /> <path d="m15 16-3-3-3 3" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // CircleDashed renders the "circle-dashed" icon.
@@ -14465,7 +14550,7 @@ func CircleDashedCheck(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10.1 2.182a10 10 0 013.8 0" /> <path d="M13.9 21.818a10 10 0 01-3.8 0" /> <path d="m16 9-5.5 5.5L8 12" /> <path d="M17.609 3.721a10 10 0 012.69 2.7" /> <path d="M2.182 13.9a10 10 0 010-3.8" /> <path d="M20.279 17.609a10 10 0 01-2.7 2.69" /> <path d="M21.818 10.1a10 10 0 010 3.8" /> <path d="M3.721 6.391a10 10 0 012.7-2.69" /> <path d="M6.391 20.279a10 10 0 01-2.69-2.7" />`, opt)
+	return buildSVG(`<path d="M10.1 2.182a10 10 0 0 1 3.8 0" /> <path d="M13.9 21.818a10 10 0 0 1-3.8 0" /> <path d="m16 9-5.5 5.5L8 12" /> <path d="M17.609 3.721a10 10 0 0 1 2.69 2.7" /> <path d="M2.182 13.9a10 10 0 0 1 0-3.8" /> <path d="M20.279 17.609a10 10 0 0 1-2.7 2.69" /> <path d="M21.818 10.1a10 10 0 0 1 0 3.8" /> <path d="M3.721 6.391a10 10 0 0 1 2.7-2.69" /> <path d="M6.391 20.279a10 10 0 0 1-2.69-2.7" />`, opt)
 }
 
 // CircleDivide renders the "circle-divide" icon.
@@ -14579,7 +14664,7 @@ func CircleDotDashed(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10.1 2.18a9.93 9.93 0 0 1 3.8 0" /> <path d="M17.6 3.71a9.95 9.95 0 0 1 2.69 2.7" /> <path d="M21.82 10.1a9.93 9.93 0 0 1 0 3.8" /> <path d="M20.29 17.6a9.95 9.95 0 0 1-2.7 2.69" /> <path d="M13.9 21.82a9.94 9.94 0 0 1-3.8 0" /> <path d="M6.4 20.29a9.95 9.95 0 0 1-2.69-2.7" /> <path d="M2.18 13.9a9.93 9.93 0 0 1 0-3.8" /> <path d="M3.71 6.4a9.95 9.95 0 0 1 2.7-2.69" /> <circle cx="12" cy="12" r="1" />`, opt)
+	return buildSVG(`<path d="M10.1 2.18a9.9 9.9 0 0 1 3.8 0" /> <path d="M17.6 3.71a10 10 0 0 1 2.69 2.7" /> <path d="M21.82 10.1a9.9 9.9 0 0 1 0 3.8" /> <path d="M20.29 17.6a10 10 0 0 1-2.7 2.69" /> <path d="M13.9 21.82a9.9 9.9 0 0 1-3.8 0" /> <path d="M6.4 20.29a10 10 0 0 1-2.69-2.7" /> <path d="M2.18 13.9a9.9 9.9 0 0 1 0-3.8" /> <path d="M3.71 6.4a10 10 0 0 1 2.7-2.69" /> <circle cx="12" cy="12" r="1" />`, opt)
 }
 
 // CircleEllipsis renders the "circle-ellipsis" icon.
@@ -14755,7 +14840,7 @@ func CircleFadingCheck(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 2a10 10 0 017.38 16.75" /> <path d="m16 9-5.5 5.5L8 12" /> <path d="M2.5 8.875a10 10 0 00-.5 3" /> <path d="M2.83 16a10 10 0 002.43 3.4" /> <path d="M4.636 5.235a10 10 0 01.891-.857" /> <path d="M8.644 21.42a10 10 0 007.631-.38" />`, opt)
+	return buildSVG(`<path d="M12 2a10 10 0 0 1 7.38 16.75" /> <path d="m16 9-5.5 5.5L8 12" /> <path d="M2.5 8.875a10 10 0 0 0-.5 3" /> <path d="M2.83 16a10 10 0 0 0 2.43 3.4" /> <path d="M4.636 5.235a10 10 0 0 1 .891-.857" /> <path d="M8.644 21.42a10 10 0 0 0 7.631-.38" />`, opt)
 }
 
 // CircleFadingPlay renders the "circle-fading-play" icon.
@@ -14893,7 +14978,7 @@ func CircleLetterB(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M9 12h4.846a2.24 2.24 0 011.523.586 2 2 0 01.001 2.828 2.24 2.24 0 01-1.524.586H9.5a.5.5 0 01-.5-.5v-7a.5.5 0 01.5-.5H13a2 2 0 010 4" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="M9 12h4.846a2.24 2.24 0 0 1 1.523.586 2 2 0 0 1 .001 2.828 2.24 2.24 0 0 1-1.524.586H9.5a.5.5 0 0 1-.5-.5v-7a.5.5 0 0 1 .5-.5H13a2 2 0 0 1 0 4" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // CircleLetterC renders the "circle-letter-c" icon.
@@ -14955,7 +15040,7 @@ func CircleLetterD(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 8a4 4 0 010 8H9.412A.41.41 0 019 15.588V8.412A.41.41 0 019.412 8z" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="M12 8a4 4 0 0 1 0 8H9.412A.41.41 0 0 1 9 15.588V8.412A.41.41 0 0 1 9.412 8z" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // CircleLetterE renders the "circle-letter-e" icon.
@@ -15027,7 +15112,7 @@ func CircleLetterG(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12.5 12H15v2.268a.88.88 0 01-.263.65A4 4 0 1112 8h2.5" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="M12.5 12H15v2.268a.88.88 0 0 1-.263.65A4 4 0 1 1 12 8h2.5" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // CircleLetterH renders the "circle-letter-h" icon.
@@ -15099,7 +15184,7 @@ func CircleLetterJ(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14 8v5.5a1 1 0 01-5 0V13" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="M14 8v5.5a1 1 0 0 1-5 0V13" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // CircleLetterK renders the "circle-letter-k" icon.
@@ -15195,7 +15280,7 @@ func CircleLetterN(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M9 16V8.576a.496.496 0 01.937-.243l4.126 7.43A.496.496 0 0015 15.52V8" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="M9 16V8.576a.496.496 0 0 1 .937-.243l4.126 7.43A.496.496 0 0 0 15 15.52V8" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // CircleLetterO renders the "circle-letter-o" icon.
@@ -15303,7 +15388,7 @@ func CircleLetterPOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 12h1a2 2 0 000-4H9.5a.5.5 0 00-.5.5V9" /> <path d="M15.652 21.31A10 10 0 012.691 8.348" /> <path d="M22 22 2 2" /> <path d="M4.929 4.929a10 10 0 0116.729 4.483 10 10 0 01-2.588 9.658" /> <path d="M9 14.657V16" />`, opt)
+	return buildSVG(`<path d="M12 12h1a2 2 0 0 0 0-4H9.5a.5.5 0 0 0-.5.5V9" /> <path d="M15.652 21.31A10 10 0 0 1 2.691 8.348" /> <path d="M22 22 2 2" /> <path d="M4.929 4.929a10 10 0 0 1 16.729 4.483 10 10 0 0 1-2.588 9.658" /> <path d="M9 14.657V16" />`, opt)
 }
 
 // ParkingCircleOff is an alias for CircleLetterPOff.
@@ -15411,7 +15496,7 @@ func CircleLetterS(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14.5 8H11a2 2 0 100 4h2a2 2 0 110 4H9" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="M14.5 8H11a2 2 0 1 0 0 4h2a2 2 0 1 1 0 4H9" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // CircleLetterT renders the "circle-letter-t" icon.
@@ -15507,7 +15592,7 @@ func CircleLetterW(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m16 8-1.591 7.598a.497.497 0 01-.97.038l-.96-3.276a.5.5 0 00-.959 0l-.96 3.276a.496.496 0 01-.969-.038L8 8" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="m16 8-1.591 7.598a.497.497 0 0 1-.97.038l-.96-3.276a.5.5 0 0 0-.959 0l-.96 3.276a.496.496 0 0 1-.969-.038L8 8" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // CircleLetterX renders the "circle-letter-x" icon.
@@ -15580,6 +15665,30 @@ func CircleLetterZ(opts ...Options) template.HTML {
 		}
 	}
 	return buildSVG(`<path d="M9 8h5.501a.5.5 0 0 1 .37.836L9.13 15.164A.5.5 0 0 0 9.5 16H15" /> <circle cx="12" cy="12" r="10" />`, opt)
+}
+
+// CircleList renders the "circle-list" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "circle-list" }}
+//
+// Direct usage in Go:
+//
+//	lucide.CircleList()
+//	lucide.CircleList(lucide.Options{Size: 32, Class: "my-icon"})
+func CircleList(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<circle cx="12" cy="12" r="10" /> <path d="M12 12h4" /> <path d="M12 16h4" /> <path d="M12 8h4" /> <path d="M8 12h.01" /> <path d="M8 16h.01" /> <path d="M8 8h.01" />`, opt)
 }
 
 // CircleMinus renders the "circle-minus" icon.
@@ -15951,7 +16060,7 @@ func CircleQuestionMark(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<circle cx="12" cy="12" r="10" /> <path d="M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5" /> <path d="M12 17h.01" />`, opt)
+	return buildSVG(`<circle cx="12" cy="12" r="10" /> <path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" /> <path d="M12 17h.01" />`, opt)
 }
 
 // HelpCircle is an alias for CircleQuestionMark.
@@ -16101,7 +16210,7 @@ func CircleSpeedLines(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M6 12H2" /> <path d="M7.338 17 L4 17" /> <path d="M7.338 7 L3.5 7" /> <circle cx="16" cy="12" r="6" />`, opt)
+	return buildSVG(`<path d="M6 12H2" /> <path d="M7.338 17H4" /> <path d="M7.338 7H3.5" /> <circle cx="16" cy="12" r="6" />`, opt)
 }
 
 // CircleStar renders the "circle-star" icon.
@@ -16509,7 +16618,7 @@ func ClipboardClock(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M16 4h2a2 2 0 012 2v2.512" /> <path d="M17 15.5v1.7l1 .625" /> <path d="M8 4H6a2 2 0 00-2 2v14a2 2 0 002 2h3.516" /> <circle cx="17" cy="17" r="5" /> <rect x="8" y="2" width="8" height="4" rx="1" />`, opt)
+	return buildSVG(`<path d="M16 4h2a2 2 0 0 1 2 2v2.512" /> <path d="M17 15.5v1.7l1 .625" /> <path d="M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.516" /> <circle cx="17" cy="17" r="5" /> <rect x="8" y="2" width="8" height="4" rx="1" />`, opt)
 }
 
 // ClipboardCopy renders the "clipboard-copy" icon.
@@ -16533,7 +16642,7 @@ func ClipboardCopy(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m15 11-3 3 3 3" /> <path d="M16 4h2a2 2 0 012 2v4" /> <path d="M20 14h-8" /> <path d="M8 4H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2v-2" /> <rect x="8" y="2" width="8" height="4" rx="1" />`, opt)
+	return buildSVG(`<path d="m15 11-3 3 3 3" /> <path d="M16 4h2a2 2 0 0 1 2 2v4" /> <path d="M20 14h-8" /> <path d="M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" /> <rect x="8" y="2" width="8" height="4" rx="1" />`, opt)
 }
 
 // ClipboardList renders the "clipboard-list" icon.
@@ -16605,7 +16714,7 @@ func ClipboardPaste(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 14h8" /> <path d="M16 4h2a2 2 0 012 2v2.37" /> <path d="m17 17 3-3-3-3" /> <path d="M8 4H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2v-.37" /> <rect x="8" y="2" width="8" height="4" rx="1" />`, opt)
+	return buildSVG(`<path d="M12 14h8" /> <path d="M16 4h2a2 2 0 0 1 2 2v2.37" /> <path d="m17 17 3-3-3-3" /> <path d="M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-.37" /> <rect x="8" y="2" width="8" height="4" rx="1" />`, opt)
 }
 
 // ClipboardPen renders the "clipboard-pen" icon.
@@ -17097,7 +17206,7 @@ func ClockArrowDown(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 6v6l2.422 1.211" /> <path d="m18 21-3-3" /> <path d="m21 18-3 3v-6" /> <path d="M21.83 13.849a10 10 0 10-8.565 8.073" />`, opt)
+	return buildSVG(`<path d="M12 6v6l2.422 1.211" /> <path d="m18 21-3-3" /> <path d="m21 18-3 3v-6" /> <path d="M21.83 13.849a10 10 0 1 0-8.565 8.073" />`, opt)
 }
 
 // ClockArrowLeft renders the "clock-arrow-left" icon.
@@ -17121,7 +17230,7 @@ func ClockArrowLeft(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 6v6l2.229 1.114" /> <path d="M13.265 21.92a10 10 0 118.565-8.073" /> <path d="M15 18h6" /> <path d="m18 15-3 3 3 3" />`, opt)
+	return buildSVG(`<path d="M12 6v6l2.229 1.114" /> <path d="M13.265 21.92a10 10 0 1 1 8.565-8.073" /> <path d="M15 18h6" /> <path d="m18 15-3 3 3 3" />`, opt)
 }
 
 // ClockArrowRight renders the "clock-arrow-right" icon.
@@ -17145,7 +17254,7 @@ func ClockArrowRight(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 6v6l2.422 1.211" /> <path d="M13.85 21.83a10 10 0 118.07-8.566" /> <path d="m18 15 3 3-3 3" /> <path d="M21 18h-6" />`, opt)
+	return buildSVG(`<path d="M12 6v6l2.422 1.211" /> <path d="M13.85 21.83a10 10 0 1 1 8.07-8.566" /> <path d="m18 15 3 3-3 3" /> <path d="M21 18h-6" />`, opt)
 }
 
 // ClockArrowUp renders the "clock-arrow-up" icon.
@@ -17169,7 +17278,7 @@ func ClockArrowUp(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 6v6l2.229 1.114" /> <path d="M18 15v6" /> <path d="m21 18-3-3-3 3" /> <path d="M21.92 13.265a10 10 0 10-8.073 8.565" />`, opt)
+	return buildSVG(`<path d="M12 6v6l2.229 1.114" /> <path d="M18 15v6" /> <path d="m21 18-3-3-3 3" /> <path d="M21.92 13.265a10 10 0 1 0-8.073 8.565" />`, opt)
 }
 
 // ClockCheck renders the "clock-check" icon.
@@ -17327,7 +17436,7 @@ func Cloud(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />`, opt)
+	return buildSVG(`<path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9" />`, opt)
 }
 
 // CloudBackup renders the "cloud-backup" icon.
@@ -17423,7 +17532,7 @@ func CloudDownload(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 21v-8" /> <path d="M5 16.748A7 7 0 1115.71 9h1.79a4.5 4.5 0 011.5 8.742" /> <path d="m9 18 3 3 3-3" />`, opt)
+	return buildSVG(`<path d="M12 21v-8" /> <path d="M5 16.748A7 7 0 1 1 15.71 9h1.79a4.5 4.5 0 0 1 1.5 8.742" /> <path d="m9 18 3 3 3-3" />`, opt)
 }
 
 // DownloadCloud is an alias for CloudDownload.
@@ -17743,7 +17852,7 @@ func CloudSun(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 2v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="M20 12h2" /> <path d="m19.07 4.93-1.41 1.41" /> <path d="M15.947 12.65a4 4 0 0 0-5.925-4.128" /> <path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z" />`, opt)
+	return buildSVG(`<path d="M12 2v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="M20 12h2" /> <path d="m19.07 4.93-1.41 1.41" /> <path d="M15.947 12.65a4 4 0 0 0-5.925-4.128" /> <path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6" />`, opt)
 }
 
 // CloudSunRain renders the "cloud-sun-rain" icon.
@@ -17815,7 +17924,7 @@ func CloudUpload(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 13v8" /> <path d="M5 16.75A7 7 0 1115.71 9h1.79a4.5 4.5 0 011.5 8.742" /> <path d="m9 16 3-3 3 3" />`, opt)
+	return buildSVG(`<path d="M12 13v8" /> <path d="M5 16.75A7 7 0 1 1 15.71 9h1.79a4.5 4.5 0 0 1 1.5 8.742" /> <path d="m9 16 3-3 3 3" />`, opt)
 }
 
 // UploadCloud is an alias for CloudUpload.
@@ -17905,7 +18014,7 @@ func Club(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M17.28 9.05a5.5 5.5 0 1 0-10.56 0A5.5 5.5 0 1 0 12 17.66a5.5 5.5 0 1 0 5.28-8.6Z" /> <path d="M12 17.66L12 22" />`, opt)
+	return buildSVG(`<path d="M17.28 9.05a5.5 5.5 0 1 0-10.56 0A5.5 5.5 0 1 0 12 17.66a5.5 5.5 0 1 0 5.28-8.6Z" /> <path d="M12 17.66V22" />`, opt)
 }
 
 // Code renders the "code" icon.
@@ -18133,7 +18242,7 @@ func Columns2PlusRight(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 3v18" /> <path d="M16 12h6" /> <path d="M19 15V9" /> <path d="M21 5.536V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-.535" />`, opt)
+	return buildSVG(`<path d="M12 3v18" /> <path d="M16 12h6" /> <path d="M19 15V9" /> <path d="M21 5.536V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-.535" />`, opt)
 }
 
 // Columns3 renders the "columns-3" icon.
@@ -18199,7 +18308,7 @@ func Columns3Cog(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10.6 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v5.6" /> <path d="m14.305 19.53.923-.382" /> <path d="M15 3v7.6" /> <path d="m15.229 16.852-.924-.383" /> <path d="m16.852 15.228-.383-.923" /> <path d="m16.852 20.772-.383.924" /> <path d="m19.148 15.228.383-.923" /> <path d="m19.53 21.696-.382-.924" /> <path d="m20.773 16.852.922-.383" /> <path d="m20.773 19.148.922.383" /> <path d="M9 3v18" /> <circle cx="18" cy="18" r="3" />`, opt)
+	return buildSVG(`<path d="M10.6 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5.6" /> <path d="m14.305 19.53.923-.382" /> <path d="M15 3v7.6" /> <path d="m15.229 16.852-.924-.383" /> <path d="m16.852 15.228-.383-.923" /> <path d="m16.852 20.772-.383.924" /> <path d="m19.148 15.228.383-.923" /> <path d="m19.53 21.696-.382-.924" /> <path d="m20.773 16.852.922-.383" /> <path d="m20.773 19.148.922.383" /> <path d="M9 3v18" /> <circle cx="18" cy="18" r="3" />`, opt)
 }
 
 // ColumnsSettings is an alias for Columns3Cog.
@@ -18475,7 +18584,7 @@ func Contact(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M16 2v2" /> <path d="M7 21v-2a2 2 0 012-2h6a2 2 0 012 2v2" /> <path d="M8 2v2" /> <circle cx="12" cy="10" r="3" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
+	return buildSVG(`<path d="M16 2v2" /> <path d="M7 21v-2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2" /> <path d="M8 2v2" /> <circle cx="12" cy="10" r="3" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
 }
 
 // ContactRound renders the "contact-round" icon.
@@ -18499,7 +18608,7 @@ func ContactRound(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M16 2v2" /> <path d="M17.915 21a6 6 0 10-12 0" /> <path d="M8 2v2" /> <circle cx="12" cy="11" r="4" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
+	return buildSVG(`<path d="M16 2v2" /> <path d="M17.915 21a6 6 0 1 0-12 0" /> <path d="M8 2v2" /> <circle cx="12" cy="11" r="4" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
 }
 
 // Contact2 is an alias for ContactRound.
@@ -18565,7 +18674,7 @@ func Contrast(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<circle cx="12" cy="12" r="10" /> <path d="M12 18a6 6 0 0 0 0-12v12z" />`, opt)
+	return buildSVG(`<circle cx="12" cy="12" r="10" /> <path d="M12 18a6 6 0 0 0 0-12z" />`, opt)
 }
 
 // Cookie renders the "cookie" icon.
@@ -18589,7 +18698,7 @@ func Cookie(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 17h.01" /> <path d="M11.496 2c.324-.016.558.292.529.615a4 4 0 004.235 4.368.713.713 0 01.758.757 4 4 0 004.366 4.237c.323-.03.63.204.614.527a10 10 0 01-2.915 6.566A1 1 0 114.93 4.918 10 10 0 0111.496 2" /> <path d="M12 12h.01" /> <path d="M16 16h.01" /> <path d="M16 3h.01" /> <path d="M21 4h.01" /> <path d="M21 8h.01" /> <path d="M7 14h.01" /> <path d="M9 8h.01" />`, opt)
+	return buildSVG(`<path d="M11 17h.01" /> <path d="M11.496 2c.324-.016.558.292.529.615a4 4 0 0 0 4.235 4.368.713.713 0 0 1 .758.757 4 4 0 0 0 4.366 4.237c.323-.03.63.204.614.527a10 10 0 0 1-2.915 6.566A1 1 0 1 1 4.93 4.918 10 10 0 0 1 11.496 2" /> <path d="M12 12h.01" /> <path d="M16 16h.01" /> <path d="M16 3h.01" /> <path d="M21 4h.01" /> <path d="M21 8h.01" /> <path d="M7 14h.01" /> <path d="M9 8h.01" />`, opt)
 }
 
 // CookingPot renders the "cooking-pot" icon.
@@ -19021,7 +19130,7 @@ func CpuAi(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 20v2" /> <path d="M12 2v2" /> <path d="M16 9v6" /> <path d="M17 20v2" /> <path d="M17 2v2" /> <path d="M2 12h2" /> <path d="M2 17h2" /> <path d="M2 7h2" /> <path d="M20 12h2" /> <path d="M20 17h2" /> <path d="M20 7h2" /> <path d="M7 20v2" /> <path d="M7 2v2" /> <path d="M8 13h4" /> <path d="M8 15v-4a2 2 0 014 0v4" /> <rect x="4" y="4" width="16" height="16" rx="2" />`, opt)
+	return buildSVG(`<path d="M12 20v2" /> <path d="M12 2v2" /> <path d="M16 9v6" /> <path d="M17 20v2" /> <path d="M17 2v2" /> <path d="M2 12h2" /> <path d="M2 17h2" /> <path d="M2 7h2" /> <path d="M20 12h2" /> <path d="M20 17h2" /> <path d="M20 7h2" /> <path d="M7 20v2" /> <path d="M7 2v2" /> <path d="M8 13h4" /> <path d="M8 15v-4a2 2 0 0 1 4 0v4" /> <rect x="4" y="4" width="16" height="16" rx="2" />`, opt)
 }
 
 // CreativeCommons renders the "creative-commons" icon.
@@ -19093,7 +19202,7 @@ func CreditCardCheck(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12.5 19H4a2 2 0 01-2-2V7a2 2 0 012-2h16a2 2 0 012 2v4" /> <path d="M2 10h20" /> <path d="M6 14h2" /> <path d="m16 17 2 2 4-4" />`, opt)
+	return buildSVG(`<path d="M12.5 19H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4" /> <path d="M2 10h20" /> <path d="M6 14h2" /> <path d="m16 17 2 2 4-4" />`, opt)
 }
 
 // CreditCardMinus renders the "credit-card-minus" icon.
@@ -19117,7 +19226,7 @@ func CreditCardMinus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M22 13V7a2 2 0 00-2-2H4a2 2 0 00-2 2v10a2 2 0 002 2h8.536" /> <path d="M22 10H2" /> <path d="M6 14h2" /> <path d="M16 17h6" />`, opt)
+	return buildSVG(`<path d="M22 13V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h8.536" /> <path d="M22 10H2" /> <path d="M6 14h2" /> <path d="M16 17h6" />`, opt)
 }
 
 // CreditCardPlus renders the "credit-card-plus" icon.
@@ -19141,7 +19250,7 @@ func CreditCardPlus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M22 11.354V7a2 2 0 00-2-2H4a2 2 0 00-2 2v10a2 2 0 002 2h8.536" /> <path d="M22 10H2" /> <path d="M6 14h2" /> <path d="M16 17h6" /> <path d="M19 14v6" />`, opt)
+	return buildSVG(`<path d="M22 11.354V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h8.536" /> <path d="M22 10H2" /> <path d="M6 14h2" /> <path d="M16 17h6" /> <path d="M19 14v6" />`, opt)
 }
 
 // CreditCardReader renders the "credit-card-reader" icon.
@@ -19165,7 +19274,7 @@ func CreditCardReader(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15 16v1" /> <path d="M16.963 7.734A1 1 0 0015.999 7H8.003a1 1 0 00-.964.734L4.073 18.467A2 2 0 006 21h12a2 2 0 001.927-2.532z" /> <path d="M2.678 8.5A2 2 0 012 7V5a2 2 0 012-2h16a2 2 0 012 2v2a2 2 0 01-.676 1.499" /> <path d="m9 21 2-14" />`, opt)
+	return buildSVG(`<path d="M15 16v1" /> <path d="M16.963 7.734A1 1 0 0 0 15.999 7H8.003a1 1 0 0 0-.964.734L4.073 18.467A2 2 0 0 0 6 21h12a2 2 0 0 0 1.927-2.532z" /> <path d="M2.678 8.5A2 2 0 0 1 2 7V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v2a2 2 0 0 1-.676 1.499" /> <path d="m9 21 2-14" />`, opt)
 }
 
 // CreditCardX renders the "credit-card-x" icon.
@@ -19189,7 +19298,7 @@ func CreditCardX(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12.5 19H4a2 2 0 01-2-2V7a2 2 0 012-2h16a2 2 0 012 2v3.5" /> <path d="M2 10h20" /> <path d="M6 14h2" /> <path d="m16.5 14.5 5 5" /> <path d="m21.5 14.5-5 5" />`, opt)
+	return buildSVG(`<path d="M12.5 19H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v3.5" /> <path d="M2 10h20" /> <path d="M6 14h2" /> <path d="m16.5 14.5 5 5" /> <path d="m21.5 14.5-5 5" />`, opt)
 }
 
 // Croissant renders the "croissant" icon.
@@ -19381,7 +19490,7 @@ func Cupcake(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 22v-9" /> <path d="M14 4h1a3 3 0 013 3l-.004.125A4 4 0 0121 11v2" /> <path d="m15.5 22 1.5-9" /> <path d="M21 13a1 1 0 01.919 1.394l-2.74 6.394A2 2 0 0117.34 22H6.659a2 2 0 01-1.838-1.212l-2.74-6.394A1 1 0 013 13z" /> <path d="M3 13v-2a4 4 0 013.003-3.875L6 7a3 3 0 013-3h1" /> <path d="M8.5 22 7 13" /> <circle cx="12" cy="4" r="2" />`, opt)
+	return buildSVG(`<path d="M12 22v-9" /> <path d="M14 4h1a3 3 0 0 1 3 3l-.004.125A4 4 0 0 1 21 11v2" /> <path d="m15.5 22 1.5-9" /> <path d="M21 13a1 1 0 0 1 .919 1.394l-2.74 6.394A2 2 0 0 1 17.34 22H6.659a2 2 0 0 1-1.838-1.212l-2.74-6.394A1 1 0 0 1 3 13z" /> <path d="M3 13v-2a4 4 0 0 1 3.003-3.875L6 7a3 3 0 0 1 3-3h1" /> <path d="M8.5 22 7 13" /> <circle cx="12" cy="4" r="2" />`, opt)
 }
 
 // Currency renders the "currency" icon.
@@ -19477,7 +19586,7 @@ func Database(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<ellipse cx="12" cy="5" rx="9" ry="3" /> <path d="M3 5V19A9 3 0 0 0 21 19V5" /> <path d="M3 12A9 3 0 0 0 21 12" />`, opt)
+	return buildSVG(`<ellipse cx="12" cy="5" rx="9" ry="3" /> <path d="M3 5v14a9 3 0 0 0 18 0V5" /> <path d="M3 12a9 3 0 0 0 18 0" />`, opt)
 }
 
 // DatabaseArrowDown renders the "database-arrow-down" icon.
@@ -19501,7 +19610,7 @@ func DatabaseArrowDown(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m16 19 3 3 3-3" /> <path d="M19 16v6" /> <path d="M21 12.536V5" /> <path d="M3 12A9 3 0 0 0 15.182 14.806" /> <path d="M3 5V19A9 3 0 0 0 13.318 21.968" /> <ellipse cx="12" cy="5" rx="9" ry="3" />`, opt)
+	return buildSVG(`<path d="m16 19 3 3 3-3" /> <path d="M19 16v6" /> <path d="M21 12.536V5" /> <path d="M3 12a9 3 0 0 0 12.182 2.806" /> <path d="M3 5v14a9 3 0 0 0 10.318 2.968" /> <ellipse cx="12" cy="5" rx="9" ry="3" />`, opt)
 }
 
 // DatabaseArrowUp renders the "database-arrow-up" icon.
@@ -19525,7 +19634,7 @@ func DatabaseArrowUp(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M19 22v-6" /> <path d="M21 12.536V5" /> <path d="m22 19-3-3-3 3" /> <path d="M3 12A9 3 0 0 0 14.457 14.886" /> <path d="M3 5V19A9 3 0 0 0 13.318 21.968" /> <ellipse cx="12" cy="5" rx="9" ry="3" />`, opt)
+	return buildSVG(`<path d="M19 22v-6" /> <path d="M21 12.536V5" /> <path d="m22 19-3-3-3 3" /> <path d="M3 12a9 3 0 0 0 11.457 2.886" /> <path d="M3 5v14a9 3 0 0 0 10.318 2.968" /> <ellipse cx="12" cy="5" rx="9" ry="3" />`, opt)
 }
 
 // DatabaseBackup renders the "database-backup" icon.
@@ -19573,7 +19682,7 @@ func DatabaseCheck(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m16 19 2 2 4-4" /> <path d="M21 13.127V5" /> <path d="M3 12A9 3 0 0 0 21 12" /> <path d="M3 5V19A9 3 0 0 0 13.318 21.968" /> <ellipse cx="12" cy="5" rx="9" ry="3" />`, opt)
+	return buildSVG(`<path d="m16 19 2 2 4-4" /> <path d="M21 13.127V5" /> <path d="M3 12a9 3 0 0 0 18 0" /> <path d="M3 5v14a9 3 0 0 0 10.318 2.968" /> <ellipse cx="12" cy="5" rx="9" ry="3" />`, opt)
 }
 
 // DatabaseCog renders the "database-cog" icon.
@@ -19621,7 +19730,7 @@ func DatabaseMinus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M21 15V5" /> <path d="M22 19h-6" /> <path d="M3 12A9 3 0 0 0 21 12" /> <path d="M3 5V19A9 3 0 0 0 13.318 21.968" /> <ellipse cx="12" cy="5" rx="9" ry="3" />`, opt)
+	return buildSVG(`<path d="M21 15V5" /> <path d="M22 19h-6" /> <path d="M3 12a9 3 0 0 0 18 0" /> <path d="M3 5v14a9 3 0 0 0 10.318 2.968" /> <ellipse cx="12" cy="5" rx="9" ry="3" />`, opt)
 }
 
 // DatabasePlus renders the "database-plus" icon.
@@ -19645,7 +19754,7 @@ func DatabasePlus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M19 16v6" /> <path d="M21 12.536V5" /> <path d="M22 19h-6" /> <path d="M3 12A9 3 0 0 0 15.1824 14.8061" /> <path d="M3 5V19A9 3 0 0 0 13.318 21.968" /> <ellipse cx="12" cy="5" rx="9" ry="3" />`, opt)
+	return buildSVG(`<path d="M19 16v6" /> <path d="M21 12.536V5" /> <path d="M22 19h-6" /> <path d="M3 12a9 3 0 0 0 12.182 2.806" /> <path d="M3 5v14a9 3 0 0 0 10.318 2.968" /> <ellipse cx="12" cy="5" rx="9" ry="3" />`, opt)
 }
 
 // DatabaseSearch renders the "database-search" icon.
@@ -19693,7 +19802,7 @@ func DatabaseX(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m17 17 5 5" /> <path d="M19.323 13.744A9 3 0 0 0 21 12" /> <path d="M21 13.127V5" /> <path d="m22 17-5 5" /> <path d="M3 12A9 3 0 0 0 13.563 14.954" /> <path d="M3 5V19A9 3 0 0 0 13 21.981" /> <ellipse cx="12" cy="5" rx="9" ry="3" />`, opt)
+	return buildSVG(`<path d="m17 17 5 5" /> <path d="M19.323 13.744A9 3 0 0 0 21 12" /> <path d="M21 13.127V5" /> <path d="m22 17-5 5" /> <path d="M3 12a9 3 0 0 0 10.563 2.954" /> <path d="M3 5v14a9 3 0 0 0 10 2.981" /> <ellipse cx="12" cy="5" rx="9" ry="3" />`, opt)
 }
 
 // DatabaseZap renders the "database-zap" icon.
@@ -19717,7 +19826,7 @@ func DatabaseZap(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<ellipse cx="12" cy="5" rx="9" ry="3" /> <path d="M3 5V19A9 3 0 0 0 15 21.84" /> <path d="M21 5V8" /> <path d="M21 12L18 17H22L19 22" /> <path d="M3 12A9 3 0 0 0 14.59 14.87" />`, opt)
+	return buildSVG(`<ellipse cx="12" cy="5" rx="9" ry="3" /> <path d="M3 5v14a9 3 0 0 0 12 2.84" /> <path d="M21 5v3" /> <path d="m21 12-3 5h4l-3 5" /> <path d="M3 12a9 3 0 0 0 11.59 2.87" />`, opt)
 }
 
 // DecimalsArrowLeft renders the "decimals-arrow-left" icon.
@@ -19837,7 +19946,7 @@ func DiagramFlowHorizontal(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M8 12h.5a3.5 3.5 0 013.5 3.5 3.5 3.5 0 003.5 3.5h.5" /> <path d="M8.5 12A3.5 3.5 0 0012 8.5 3.5 3.5 0 0115.5 5h.5" /> <rect x="16" y="16" width="6" height="6" rx="1" /> <rect x="16" y="2" width="6" height="6" rx="1" /> <rect x="2" y="9" width="6" height="6" rx="1" />`, opt)
+	return buildSVG(`<path d="M8 12h.5a3.5 3.5 0 0 1 3.5 3.5 3.5 3.5 0 0 0 3.5 3.5h.5" /> <path d="M8.5 12A3.5 3.5 0 0 0 12 8.5 3.5 3.5 0 0 1 15.5 5h.5" /> <rect x="16" y="16" width="6" height="6" rx="1" /> <rect x="16" y="2" width="6" height="6" rx="1" /> <rect x="2" y="9" width="6" height="6" rx="1" />`, opt)
 }
 
 // DiagramFlowVertical renders the "diagram-flow-vertical" icon.
@@ -19861,7 +19970,7 @@ func DiagramFlowVertical(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 8.5a3.5 3.5 0 003.5 3.5 3.5 3.5 0 013.5 3.5v.5" /> <path d="M12 8v.5A3.5 3.5 0 018.5 12 3.5 3.5 0 005 15.5v.5" /> <rect x="16" y="16" width="6" height="6" rx="1" /> <rect x="2" y="16" width="6" height="6" rx="1" /> <rect x="9" y="2" width="6" height="6" rx="1" />`, opt)
+	return buildSVG(`<path d="M12 8.5a3.5 3.5 0 0 0 3.5 3.5 3.5 3.5 0 0 1 3.5 3.5v.5" /> <path d="M12 8v.5A3.5 3.5 0 0 1 8.5 12 3.5 3.5 0 0 0 5 15.5v.5" /> <rect x="16" y="16" width="6" height="6" rx="1" /> <rect x="2" y="16" width="6" height="6" rx="1" /> <rect x="9" y="2" width="6" height="6" rx="1" />`, opt)
 }
 
 // DiagramSankey renders the "diagram-sankey" icon.
@@ -19885,7 +19994,7 @@ func DiagramSankey(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M21 12c-2.534 0-4.058-.492-5.093-1.08-1.065-.606-1.823-1.425-2.736-2.52-.85-1.02-1.97-2.472-3.557-3.557C7.914 3.68 5.814 3 3 3a1 1 0 00-1 1v3a1 1 0 001 1c1.935 0 3.023.444 3.792.97.881.602 1.512 1.4 2.537 2.63.7.84 1.548 1.827 2.691 2.718" /> <path d="M3 16a1 1 0 00-1 1v3a1 1 0 001 1c10 0 10-4 18-4a1 1 0 001-1v-3a1 1 0 00-1-1c-8 0-8 4-18 4" /> <path d="M3 3h18a1 1 0 011 1v3a1 1 0 01-1 1h-8.036" />`, opt)
+	return buildSVG(`<path d="M21 12c-2.534 0-4.058-.492-5.093-1.08-1.065-.606-1.823-1.425-2.736-2.52-.85-1.02-1.97-2.472-3.557-3.557C7.914 3.68 5.814 3 3 3a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1c1.935 0 3.023.444 3.792.97.881.602 1.512 1.4 2.537 2.63.7.84 1.548 1.827 2.691 2.718" /> <path d="M3 16a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1c10 0 10-4 18-4a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1c-8 0-8 4-18 4" /> <path d="M3 3h18a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-8.036" />`, opt)
 }
 
 // Diameter renders the "diameter" icon.
@@ -19933,7 +20042,7 @@ func Diamond(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M2.7 10.3a2.41 2.41 0 0 0 0 3.41l7.59 7.59a2.41 2.41 0 0 0 3.41 0l7.59-7.59a2.41 2.41 0 0 0 0-3.41l-7.59-7.59a2.41 2.41 0 0 0-3.41 0Z" />`, opt)
+	return buildSVG(`<path d="M2.7 10.3a2.41 2.41 0 0 0 0 3.41l7.59 7.59a2.41 2.41 0 0 0 3.41 0l7.59-7.59a2.41 2.41 0 0 0 0-3.41L13.7 2.71a2.41 2.41 0 0 0-3.41 0Z" />`, opt)
 }
 
 // DiamondMinus renders the "diamond-minus" icon.
@@ -20314,6 +20423,30 @@ func DiscAlbum(opts ...Options) template.HTML {
 	return buildSVG(`<rect width="18" height="18" x="3" y="3" rx="2" /> <circle cx="12" cy="12" r="5" /> <path d="M12 12h.01" />`, opt)
 }
 
+// DisplayPort renders the "display-port" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "display-port" }}
+//
+// Direct usage in Go:
+//
+//	lucide.DisplayPort()
+//	lucide.DisplayPort(lucide.Options{Size: 32, Class: "my-icon"})
+func DisplayPort(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M2 12.167a2 2 0 0 0 .59 1.421" /> <path d="m2.708 13.706 1.588 1.588" /> <path d="M4.414 15.412a2 2 0 0 0 1.42.588" /> <path d="M6 16h15a1 1 0 0 0 1-1V9a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v3" /> <path d="M7 12h10" />`, opt)
+}
+
 // Divide renders the "divide" icon.
 //
 // Usage in templates:
@@ -20431,7 +20564,7 @@ func Dog(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11.25 16.25h1.5L12 17z" /> <path d="M16 14v.5" /> <path d="M4.42 11.247A13.152 13.152 0 0 0 4 14.556C4 18.728 7.582 21 12 21s8-2.272 8-6.444a11.702 11.702 0 0 0-.493-3.309" /> <path d="M8 14v.5" /> <path d="M8.5 8.5c-.384 1.05-1.083 2.028-2.344 2.5-1.931.722-3.576-.297-3.656-1-.113-.994 1.177-6.53 4-7 1.923-.321 3.651.845 3.651 2.235A7.497 7.497 0 0 1 14 5.277c0-1.39 1.844-2.598 3.767-2.277 2.823.47 4.113 6.006 4 7-.08.703-1.725 1.722-3.656 1-1.261-.472-1.855-1.45-2.239-2.5" />`, opt)
+	return buildSVG(`<path d="M11.25 16.25h1.5L12 17z" /> <path d="M16 14v.5" /> <path d="M4.42 11.247A13.2 13.2 0 0 0 4 14.556C4 18.728 7.582 21 12 21s8-2.272 8-6.444a11.7 11.7 0 0 0-.493-3.309" /> <path d="M8 14v.5" /> <path d="M8.5 8.5c-.384 1.05-1.083 2.028-2.344 2.5-1.931.722-3.576-.297-3.656-1-.113-.994 1.177-6.53 4-7 1.923-.321 3.651.845 3.651 2.235A7.5 7.5 0 0 1 14 5.277c0-1.39 1.844-2.598 3.767-2.277 2.823.47 4.113 6.006 4 7-.08.703-1.725 1.722-3.656 1-1.261-.472-1.855-1.45-2.239-2.5" />`, opt)
 }
 
 // Doghouse renders the "doghouse" icon.
@@ -20455,7 +20588,7 @@ func Doghouse(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m2 9.718 8.82-6.333a2 2 0 012.36 0L22 9.718" /> <path d="m20 8.282-1.007 10.902A2 2 0 0117 21H7a2 2 0 01-1.992-1.816L4 8.282" /> <path d="M8.5 9.938a7 7 0 017 0" /> <path d="M9 21v-5a3 3 0 016 0v5" />`, opt)
+	return buildSVG(`<path d="m2 9.718 8.82-6.333a2 2 0 0 1 2.36 0L22 9.718" /> <path d="m20 8.282-1.007 10.902A2 2 0 0 1 17 21H7a2 2 0 0 1-1.992-1.816L4 8.282" /> <path d="M8.5 9.938a7 7 0 0 1 7 0" /> <path d="M9 21v-5a3 3 0 0 1 6 0v5" />`, opt)
 }
 
 // DollarSign renders the "dollar-sign" icon.
@@ -20479,7 +20612,7 @@ func DollarSign(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 3v18" /> <path d="M17 5H9.5a1 1 0 000 7h5a1 1 0 010 7H6" />`, opt)
+	return buildSVG(`<path d="M12 3v18" /> <path d="M17 5H9.5a1 1 0 0 0 0 7h5a1 1 0 0 1 0 7H6" />`, opt)
 }
 
 // Dome renders the "dome" icon.
@@ -20503,7 +20636,7 @@ func Dome(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 21v-3a2 2 0 014 0v3" /> <path d="M12 2v2" /> <path d="M18 12v9" /> <path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2v-6a1 1 0 011-1h18a1 1 0 011 1z" /> <path d="M4 12a8 8 0 0116 0" /> <path d="M6 12v9" />`, opt)
+	return buildSVG(`<path d="M10 21v-3a2 2 0 0 1 4 0v3" /> <path d="M12 2v2" /> <path d="M18 12v9" /> <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6a1 1 0 0 1 1-1h18a1 1 0 0 1 1 1z" /> <path d="M4 12a8 8 0 0 1 16 0" /> <path d="M6 12v9" />`, opt)
 }
 
 // Donut renders the "donut" icon.
@@ -20551,7 +20684,7 @@ func DoorClosed(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16" /> <path d="M2 21h20" /> <path d="M9 12h.01" />`, opt)
+	return buildSVG(`<path d="M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16" /> <path d="M2 21h20" /> <path d="M9 12h.01" />`, opt)
 }
 
 // DoorClosedCog renders the "door-closed-cog" icon.
@@ -20575,7 +20708,7 @@ func DoorClosedCog(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m14.305 19.53.923-.382" /> <path d="m15.229 16.852-.924-.383" /> <path d="m16.852 15.228-.383-.923" /> <path d="m16.852 20.773-.383.924" /> <path d="M19 10.35V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16" /> <path d="m19.148 15.228.383-.923" /> <path d="m19.53 21.697-.382-.924" /> <path d="M2 21h8.58" /> <path d="m20.773 16.852.922-.383" /> <path d="m20.773 19.148.922.383" /> <path d="M9 12h.01" /> <circle cx="18" cy="18" r="3" />`, opt)
+	return buildSVG(`<path d="m14.305 19.53.923-.382" /> <path d="m15.229 16.852-.924-.383" /> <path d="m16.852 15.228-.383-.923" /> <path d="m16.852 20.773-.383.924" /> <path d="M19 10.35V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16" /> <path d="m19.148 15.228.383-.923" /> <path d="m19.53 21.697-.382-.924" /> <path d="M2 21h8.58" /> <path d="m20.773 16.852.922-.383" /> <path d="m20.773 19.148.922.383" /> <path d="M9 12h.01" /> <circle cx="18" cy="18" r="3" />`, opt)
 }
 
 // DoorClosedLocked renders the "door-closed-locked" icon.
@@ -20599,7 +20732,7 @@ func DoorClosedLocked(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M19 8V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16" /> <path d="M2 21h8" /> <path d="M20 16v-2a2 2 0 00-4 0v2" /> <path d="M9 12h.01" /> <rect x="14" y="16" width="8" height="5" rx="1" />`, opt)
+	return buildSVG(`<path d="M19 8V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16" /> <path d="M2 21h8" /> <path d="M20 16v-2a2 2 0 0 0-4 0v2" /> <path d="M9 12h.01" /> <rect x="14" y="16" width="8" height="5" rx="1" />`, opt)
 }
 
 // DoorClosedPackage renders the "door-closed-package" icon.
@@ -20623,7 +20756,7 @@ func DoorClosedPackage(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M18 13v3" /> <path d="M19 9V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16" /> <path d="M2 21h8" /> <path d="M9 12h.01" /> <rect x="14" y="13" width="8" height="8" rx="1" />`, opt)
+	return buildSVG(`<path d="M18 13v3" /> <path d="M19 9V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16" /> <path d="M2 21h8" /> <path d="M9 12h.01" /> <rect x="14" y="13" width="8" height="8" rx="1" />`, opt)
 }
 
 // DoorOpen renders the "door-open" icon.
@@ -20647,7 +20780,7 @@ func DoorOpen(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 21H2" /> <path d="M10 3H7a2 2 0 00-2 2v16" /> <path d="M14 12h.01" /> <path d="M19 21V5a2 2 0 00-1.675-1.974l-6.163-1.013A1 1 0 0010 3v18a1 1 0 001.124.992z" /> <path d="M22 21h-3" />`, opt)
+	return buildSVG(`<path d="M10 21H2" /> <path d="M10 3H7a2 2 0 0 0-2 2v16" /> <path d="M14 12h.01" /> <path d="M19 21V5a2 2 0 0 0-1.675-1.974l-6.163-1.013A1 1 0 0 0 10 3v18a1 1 0 0 0 1.124.992z" /> <path d="M22 21h-3" />`, opt)
 }
 
 // DoorStairwell renders the "door-stairwell" icon.
@@ -20671,7 +20804,7 @@ func DoorStairwell(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 17v-3a1 1 0 011-1h6" /> <path d="M19 17h-9a1 1 0 00-1 1v3" /> <path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16" /> <path d="M19 9h-3a1 1 0 00-1 1v3" /> <path d="M22 21H2" />`, opt)
+	return buildSVG(`<path d="M12 17v-3a1 1 0 0 1 1-1h6" /> <path d="M19 17h-9a1 1 0 0 0-1 1v3" /> <path d="M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16" /> <path d="M19 9h-3a1 1 0 0 0-1 1v3" /> <path d="M22 21H2" />`, opt)
 }
 
 // Dot renders the "dot" icon.
@@ -20767,7 +20900,7 @@ func Drama(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 11h.01" /> <path d="M14 6h.01" /> <path d="M18 6h.01" /> <path d="M6.5 13.1h.01" /> <path d="M22 5c0 9-4 12-6 12s-6-3-6-12c0-2 2-3 6-3s6 1 6 3" /> <path d="M17.4 9.9c-.8.8-2 .8-2.8 0" /> <path d="M10.1 7.1C9 7.2 7.7 7.7 6 8.6c-3.5 2-4.7 3.9-3.7 5.6 4.5 7.8 9.5 8.4 11.2 7.4.9-.5 1.9-2.1 1.9-4.7" /> <path d="M9.1 16.5c.3-1.1 1.4-1.7 2.4-1.4" />`, opt)
+	return buildSVG(`<path d="M10 11h.01" /> <path d="M14 6h.01" /> <path d="M18 6h.01" /> <path d="M6.5 13.1h.01" /> <path d="M22 5c0 9-4 12-6 12s-6-3-6-12q0-3 6-3c6 0 6 1 6 3" /> <path d="M17.4 9.9c-.8.8-2 .8-2.8 0" /> <path d="M10.1 7.1C9 7.2 7.7 7.7 6 8.6c-3.5 2-4.7 3.9-3.7 5.6 4.5 7.8 9.5 8.4 11.2 7.4.9-.5 1.9-2.1 1.9-4.7" /> <path d="M9.1 16.5c.3-1.1 1.4-1.7 2.4-1.4" />`, opt)
 }
 
 // Drill renders the "drill" icon.
@@ -20839,7 +20972,7 @@ func Droplet(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z" />`, opt)
+	return buildSVG(`<path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7" />`, opt)
 }
 
 // DropletOff renders the "droplet-off" icon.
@@ -20887,7 +21020,7 @@ func Droplets(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z" /> <path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97" />`, opt)
+	return buildSVG(`<path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05" /> <path d="M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97" />`, opt)
 }
 
 // Drum renders the "drum" icon.
@@ -21031,7 +21164,7 @@ func Earbuds(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M18 3a4 4 90 00-4 4v12a2 2 90 004 0v-8a5 5 90 003.75-1.693 1 1 90 00.25-.661V5.354a1 1 90 00-.25-.661A5 5 90 0018 3" /> <path d="M6 3a4 4 0 014 4v12a2 2 0 01-4 0v-8a5 5 0 01-3.75-1.693A1 1 0 012 8.646V5.354a1 1 0 01.25-.661A5 5 0 016 3" />`, opt)
+	return buildSVG(`<path d="M18 3a4 4 90 0 0-4 4v12a2 2 90 0 0 4 0v-8a5 5 90 0 0 3.75-1.693 1 1 90 0 0 .25-.661V5.354a1 1 90 0 0-.25-.661A5 5 90 0 0 18 3" /> <path d="M6 3a4 4 0 0 1 4 4v12a2 2 0 0 1-4 0v-8a5 5 0 0 1-3.75-1.693A1 1 0 0 1 2 8.646V5.354a1 1 0 0 1 .25-.661A5 5 0 0 1 6 3" />`, opt)
 }
 
 // EarbudsOff renders the "earbuds-off" icon.
@@ -21055,7 +21188,7 @@ func EarbudsOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 10v9a2 2 0 01-4 0v-8a5 5 0 01-3.75-1.693A1 1 0 012 8.646V5.354a1 1 0 01.25-.661 5 5 0 011.359-1.084" /> <path d="M14 14v5a2 2 90 004 0v-1" /> <path d="M18 12.343V11a5 5 90 003.75-1.693 1 1 90 00.25-.661V5.354a1 1 90 00-.25-.661A5 5 90 0018 3a4 4 90 00-4 4v1.343" /> <path d="m2 2 20 20" />`, opt)
+	return buildSVG(`<path d="M10 10v9a2 2 0 0 1-4 0v-8a5 5 0 0 1-3.75-1.693A1 1 0 0 1 2 8.646V5.354a1 1 0 0 1 .25-.661 5 5 0 0 1 1.359-1.084" /> <path d="M14 14v5a2 2 90 0 0 4 0v-1" /> <path d="M18 12.343V11a5 5 90 0 0 3.75-1.693 1 1 90 0 0 .25-.661V5.354a1 1 90 0 0-.25-.661A5 5 90 0 0 18 3a4 4 90 0 0-4 4v1.343" /> <path d="m2 2 20 20" />`, opt)
 }
 
 // Earth renders the "earth" icon.
@@ -21079,7 +21212,7 @@ func Earth(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M21.54 15H17a2 2 0 0 0-2 2v4.54" /> <path d="M7 3.34V5a3 3 0 0 0 3 3a2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17" /> <path d="M11 21.95V18a2 2 0 0 0-2-2a2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="M21.54 15H17a2 2 0 0 0-2 2v4.54" /> <path d="M7 3.34V5a3 3 0 0 0 3 3 2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17" /> <path d="M11 21.95V18a2 2 0 0 0-2-2 2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // Globe2 is an alias for Earth.
@@ -21193,7 +21326,7 @@ func EggFried(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<circle cx="11.5" cy="12.5" r="3.5" /> <path d="M3 8c0-3.5 2.5-6 6.5-6 5 0 4.83 3 7.5 5s5 2 5 6c0 4.5-2.5 6.5-7 6.5-2.5 0-2.5 2.5-6 2.5s-7-2-7-5.5c0-3 1.5-3 1.5-5C3.5 10 3 9 3 8Z" />`, opt)
+	return buildSVG(`<circle cx="11.5" cy="12.5" r="3.5" /> <path d="M3 8c0-3.5 2.5-6 6.5-6 5 0 4.83 3 7.5 5s5 2 5 6c0 4.5-2.5 6.5-7 6.5-2.5 0-2.5 2.5-6 2.5s-7-2-7-5.5c0-3 1.5-3 1.5-5C3.5 10 3 9 3 8" />`, opt)
 }
 
 // EggOff renders the "egg-off" icon.
@@ -21349,7 +21482,7 @@ func Elevator(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m18 10 2-2 2 2" /> <path d="m18 14 2 2 2-2" /> <path d="M2 19h14" /> <path d="M4 19V7a2 2 0 012-2h6a2 2 0 012 2v12" /> <path d="M9 5v14" />`, opt)
+	return buildSVG(`<path d="m18 10 2-2 2 2" /> <path d="m18 14 2 2 2-2" /> <path d="M2 19h14" /> <path d="M4 19V7a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v12" /> <path d="M9 5v14" />`, opt)
 }
 
 // Ellipse renders the "ellipse" icon.
@@ -21505,7 +21638,7 @@ func Engine(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 3h6" /> <path d="M13 3v4" /> <path d="M2 10v6" /> <path d="M2 13h4" /> <path d="M6 16a2 2 0 002 2h1a2 2 0 011.6.8l.3.4a2 2 0 001.6.8h2.264a2 2 0 001.789-1.106l1.67-3.341a1 1 0 01.895-.553H21a1 1 0 001-1v-4a1 1 0 00-1-1h-3.5a1 1 0 01-.8-.4l-.9-1.2A1 1 0 0015 7h-4a1 1 0 00-.8.4l-.9 1.2a1 1 0 01-.8.4H7a1 1 0 00-1 1z" />`, opt)
+	return buildSVG(`<path d="M10 3h6" /> <path d="M13 3v4" /> <path d="M2 10v6" /> <path d="M2 13h4" /> <path d="M6 16a2 2 0 0 0 2 2h1a2 2 0 0 1 1.6.8l.3.4a2 2 0 0 0 1.6.8h2.264a2 2 0 0 0 1.789-1.106l1.67-3.341a1 1 0 0 1 .895-.553H21a1 1 0 0 0 1-1v-4a1 1 0 0 0-1-1h-3.5a1 1 0 0 1-.8-.4l-.9-1.2A1 1 0 0 0 15 7h-4a1 1 0 0 0-.8.4l-.9 1.2a1 1 0 0 1-.8.4H7a1 1 0 0 0-1 1z" />`, opt)
 }
 
 // Equal renders the "equal" icon.
@@ -21649,7 +21782,7 @@ func EthernetPort(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 8v1" /> <path d="M14 8v1" /> <path d="M18 8v1" /> <path d="M19 17a2 2 0 00-1.765 1.059l-.47.882A2 2 0 0115 20H9a2 2 0 01-1.765-1.059l-.47-.882A2 2 0 005 17H4a2 2 0 01-2-2V6a2 2 0 012-2h16a2 2 0 012 2v9a2 2 0 01-2 2z" /> <path d="M6 8v1" />`, opt)
+	return buildSVG(`<path d="M10 8v1" /> <path d="M14 8v1" /> <path d="M18 8v1" /> <path d="M19 17a2 2 0 0 0-1.765 1.059l-.47.882A2 2 0 0 1 15 20H9a2 2 0 0 1-1.765-1.059l-.47-.882A2 2 0 0 0 5 17H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2z" /> <path d="M6 8v1" />`, opt)
 }
 
 // Euro renders the "euro" icon.
@@ -21865,7 +21998,7 @@ func EyeOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49" /> <path d="M14.084 14.158a3 3 0 0 1-4.242-4.242" /> <path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143" /> <path d="m2 2 20 20" />`, opt)
+	return buildSVG(`<path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.8 10.8 0 0 1-1.444 2.49" /> <path d="M14.084 14.158a3 3 0 0 1-4.242-4.242" /> <path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143" /> <path d="m2 2 20 20" />`, opt)
 }
 
 // FaceAngry renders the "face-angry" icon.
@@ -21889,7 +22022,7 @@ func FaceAngry(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15 12v-1.584" /> <path d="M17 10a5 5 0 00-3 1" /> <path d="M7 10a5 5 0 013 1" /> <path d="M9 12v-1.584" /> <path d="M9 17a5 5 0 016.001 0" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="M15 12v-1.584" /> <path d="M17 10a5 5 0 0 0-3 1" /> <path d="M7 10a5 5 0 0 1 3 1" /> <path d="M9 12v-1.584" /> <path d="M9 17a5 5 0 0 1 6.001 0" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // Angry is an alias for FaceAngry.
@@ -21973,7 +22106,7 @@ func FaceGrinning(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15 10V9" /> <path d="M7.084 14.302a5.12 5.12 0 009.833 0 .24.24 0 00-.235-.302H7.32a.24.24 0 00-.235.302" /> <path d="M9 10V9" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="M15 10V9" /> <path d="M7.084 14.302a5.12 5.12 0 0 0 9.833 0 .24.24 0 0 0-.235-.302H7.32a.24.24 0 0 0-.235.302" /> <path d="M9 10V9" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // Laugh is an alias for FaceGrinning.
@@ -22057,7 +22190,7 @@ func FaceSlightlyFrowning(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15 10V9" /> <path d="M9 10V9" /> <path d="M9 16a5 5 0 016 0" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="M15 10V9" /> <path d="M9 10V9" /> <path d="M9 16a5 5 0 0 1 6 0" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // Frown is an alias for FaceSlightlyFrowning.
@@ -22099,7 +22232,7 @@ func FaceSlightlySmiling(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15 10V9" /> <path d="M16.472 15a6 6 0 01-8.943 0" /> <path d="M9 10V9" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="M15 10V9" /> <path d="M16.472 15a6 6 0 0 1-8.943 0" /> <path d="M9 10V9" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // Smile is an alias for FaceSlightlySmiling.
@@ -22141,7 +22274,7 @@ func FaceSlightlySmilingPlus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M13.267 2.08a10 10 0 108.653 8.653" /> <path d="M15 10V9" /> <path d="M16 5h6" /> <path d="M16.472 15a6 6 0 01-8.943 0" /> <path d="M19 2v6" /> <path d="M9 10V9" />`, opt)
+	return buildSVG(`<path d="M13.267 2.08a10 10 0 1 0 8.653 8.653" /> <path d="M15 10V9" /> <path d="M16 5h6" /> <path d="M16.472 15a6 6 0 0 1-8.943 0" /> <path d="M19 2v6" /> <path d="M9 10V9" />`, opt)
 }
 
 // SmilePlus is an alias for FaceSlightlySmilingPlus.
@@ -22207,7 +22340,7 @@ func Fan(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10.827 16.379a6.082 6.082 0 0 1-8.618-7.002l5.412 1.45a6.082 6.082 0 0 1 7.002-8.618l-1.45 5.412a6.082 6.082 0 0 1 8.618 7.002l-5.412-1.45a6.082 6.082 0 0 1-7.002 8.618l1.45-5.412Z" /> <path d="M12 12v.01" />`, opt)
+	return buildSVG(`<path d="M10.827 16.379a6.082 6.082 0 0 1-8.618-7.002l5.412 1.45a6.082 6.082 0 0 1 7.002-8.618l-1.45 5.412a6.082 6.082 0 0 1 8.618 7.002l-5.412-1.45a6.082 6.082 0 0 1-7.002 8.618z" /> <path d="M12 12v.01" />`, opt)
 }
 
 // FastForward renders the "fast-forward" icon.
@@ -22255,7 +22388,7 @@ func Faucet(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10.083 5.428 5.57 4.083a2 2 0 10.001 3.834l4.512-1.345" /> <path d="M12 8v3" /> <path d="m13.917 5.428 4.511-1.345a2 2 0 110 3.834l-4.51-1.345" /> <path d="M18 17v-4.006" /> <path d="M22 11v8" /> <path d="M22 12h-3a1 1 0 00-1 .994h-2.539a4 4 0 00-6.915-.012L7 13a5 5 0 00-5 5v1a1 1 0 001 1h2a1 1 0 001-1v-1a1 1 0 01.995-1l1.552.018a4 4 0 006.907 0L18 17a1 1 0 001 1h3" /> <circle cx="12" cy="6" r="2" />`, opt)
+	return buildSVG(`<path d="M10.083 5.428 5.57 4.083a2 2 0 1 0 .001 3.834l4.512-1.345" /> <path d="M12 8v3" /> <path d="m13.917 5.428 4.511-1.345a2 2 0 1 1 0 3.834l-4.51-1.345" /> <path d="M18 17v-4.006" /> <path d="M22 11v8" /> <path d="M22 12h-3a1 1 0 0 0-1 .994h-2.539a4 4 0 0 0-6.915-.012L7 13a5 5 0 0 0-5 5v1a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-1a1 1 0 0 1 .995-1l1.552.018a4 4 0 0 0 6.907 0L18 17a1 1 0 0 0 1 1h3" /> <circle cx="12" cy="6" r="2" />`, opt)
 }
 
 // Feather renders the "feather" icon.
@@ -22279,7 +22412,7 @@ func Feather(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14.086 18.412A2 2 0 0112.67 19H5v-7.672a2 2 0 01.586-1.414L11.75 3.75a6 6 0 118.49 8.49z" /> <path d="M16 8 2 22" /> <path d="M17.488 15H9" />`, opt)
+	return buildSVG(`<path d="M14.086 18.412A2 2 0 0 1 12.67 19H5v-7.672a2 2 0 0 1 .586-1.414L11.75 3.75a6 6 0 1 1 8.49 8.49z" /> <path d="M16 8 2 22" /> <path d="M17.488 15H9" />`, opt)
 }
 
 // Fence renders the "fence" icon.
@@ -22483,7 +22616,7 @@ func FileBox(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14 2v5a1 1 0 001 1h5" /> <path d="M14.692 22H18a2 2 0 002-2V8a2.4 2.4 0 00-.706-1.706l-3.588-3.588A2.4 2.4 0 0014 2H6a2 2 0 00-2 2v3.804" /> <path d="M2.264 13.752 7 16.5l4.737-2.748" /> <path d="M2.995 13.014A2 2 0 002 14.744v3.516a2 2 0 00.996 1.73l3 1.74a2 2 0 002.008 0l3-1.74A2 2 0 0012 18.26v-3.517a2 2 0 00-.995-1.73l-3-1.742a2 2 0 00-1.892-.064z" /> <path d="M7 16.5V22" />`, opt)
+	return buildSVG(`<path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M14.692 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v3.804" /> <path d="M2.264 13.752 7 16.5l4.737-2.748" /> <path d="M2.995 13.014A2 2 0 0 0 2 14.744v3.516a2 2 0 0 0 .996 1.73l3 1.74a2 2 0 0 0 2.008 0l3-1.74A2 2 0 0 0 12 18.26v-3.517a2 2 0 0 0-.995-1.73l-3-1.742a2 2 0 0 0-1.892-.064z" /> <path d="M7 16.5V22" />`, opt)
 }
 
 // FileBraces renders the "file-braces" icon.
@@ -22825,7 +22958,7 @@ func FileClock(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14 2v5a1 1 0 001 1h5" /> <path d="M14.5 22H18a2 2 0 002-2V8a2.4 2.4 0 00-.706-1.706l-3.588-3.588A2.4 2.4 0 0014 2H6a2 2 0 00-2 2v4.512" /> <path d="M7 15.5v1.7l1 .625" /> <circle cx="7" cy="17" r="5" />`, opt)
+	return buildSVG(`<path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M14.5 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v4.512" /> <path d="M7 15.5v1.7l1 .625" /> <circle cx="7" cy="17" r="5" />`, opt)
 }
 
 // FileCode renders the "file-code" icon.
@@ -22957,7 +23090,7 @@ func FileDatabase(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 12v8a5 2 0 01-10 0v-8" /> <path d="M12 16a5 2 0 01-10 0" /> <path d="M14 2v5a1 1 0 001 1h5" /> <path d="M4 6.3V4a2 2 0 012-2h8a2.4 2.4 0 011.706.706l3.588 3.588A2.4 2.4 0 0120 8v12a2 2 0 01-2 2h-2.43" /> <ellipse cx="7" cy="12" rx="5" ry="2" />`, opt)
+	return buildSVG(`<path d="M12 12v8a5 2 0 0 1-10 0v-8" /> <path d="M12 16a5 2 0 0 1-10 0" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M4 6.3V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2h-2.43" /> <ellipse cx="7" cy="12" rx="5" ry="2" />`, opt)
 }
 
 // FileDiff renders the "file-diff" icon.
@@ -23203,7 +23336,7 @@ func FileInput(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14 2v5a1 1 0 001 1h5" /> <path d="M4 11V4a2 2 0 012-2h8a2.4 2.4 0 011.706.706l3.588 3.588A2.4 2.4 0 0120 8v12a2 2 0 01-2 2H6a2 2 0 01-2-2v-1" /> <path d="M4 15h8" /> <path d="m9 18 3-3-3-3" />`, opt)
+	return buildSVG(`<path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M4 11V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1" /> <path d="M4 15h8" /> <path d="m9 18 3-3-3-3" />`, opt)
 }
 
 // FileKey renders the "file-key" icon.
@@ -23401,7 +23534,7 @@ func FileOutput(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14 2v5a1 1 0 001 1h5" /> <path d="M4 9.344V4a2 2 0 012-2h8a2.4 2.4 0 011.706.706l3.588 3.588A2.4 2.4 0 0120 8v12a2 2 0 01-2 2H6a2 2 0 01-1.821-1.172" /> <path d="m7 12-3 3" /> <path d="m7 18-3-3h8" />`, opt)
+	return buildSVG(`<path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M4 9.344V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2H6a2 2 0 0 1-1.821-1.172" /> <path d="m7 12-3 3" /> <path d="m7 18-3-3h8" />`, opt)
 }
 
 // FilePen renders the "file-pen" icon.
@@ -23617,7 +23750,7 @@ func FileQuestionMark(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5" /> <path d="M12 17h.01" />`, opt)
+	return buildSVG(`<path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" /> <path d="M12 17h.01" />`, opt)
 }
 
 // FileQuestion is an alias for FileQuestionMark.
@@ -24319,7 +24452,7 @@ func Fish(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 2.54 7 6-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6Z" /> <path d="M18 12v.5" /> <path d="M16 17.93a9.77 9.77 0 0 1 0-11.86" /> <path d="M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33" /> <path d="M10.46 7.26C10.2 5.88 9.17 4.24 8 3h5.8a2 2 0 0 1 1.98 1.67l.23 1.4" /> <path d="m16.01 17.93-.23 1.4A2 2 0 0 1 13.8 21H9.5a5.96 5.96 0 0 0 1.49-3.98" />`, opt)
+	return buildSVG(`<path d="M6.5 12c.94-3.46 4.94-6 8.5-6s6.06 2.54 7 6c-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6" /> <path d="M18 12v.5" /> <path d="M16 17.93a9.77 9.77 0 0 1 0-11.86" /> <path d="M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33" /> <path d="M10.46 7.26C10.2 5.88 9.17 4.24 8 3h5.8a2 2 0 0 1 1.98 1.67l.23 1.4" /> <path d="m16.01 17.93-.23 1.4A2 2 0 0 1 13.8 21H9.5a5.96 5.96 0 0 0 1.49-3.98" />`, opt)
 }
 
 // FishOff renders the "fish-off" icon.
@@ -24343,7 +24476,7 @@ func FishOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M18 12.47v.03m0-.5v.47m-.475 5.056A6.744 6.744 0 0 1 15 18c-3.56 0-7.56-2.53-8.5-6 .348-1.28 1.114-2.433 2.121-3.38m3.444-2.088A8.802 8.802 0 0 1 15 6c3.56 0 6.06 2.54 7 6-.309 1.14-.786 2.177-1.413 3.058" /> <path d="M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33m7.48-4.372A9.77 9.77 0 0 1 16 6.07m0 11.86a9.77 9.77 0 0 1-1.728-3.618" /> <path d="m16.01 17.93-.23 1.4A2 2 0 0 1 13.8 21H9.5a5.96 5.96 0 0 0 1.49-3.98M8.53 3h5.27a2 2 0 0 1 1.98 1.67l.23 1.4M2 2l20 20" />`, opt)
+	return buildSVG(`<path d="M18 12.47v.03m0-.5v.47m-.475 5.056A6.7 6.7 0 0 1 15 18c-3.56 0-7.56-2.53-8.5-6 .348-1.28 1.114-2.433 2.121-3.38m3.444-2.088A8.8 8.8 0 0 1 15 6c3.56 0 6.06 2.54 7 6-.309 1.14-.786 2.177-1.413 3.058" /> <path d="M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33m7.48-4.372A9.8 9.8 0 0 1 16 6.07m0 11.86a9.8 9.8 0 0 1-1.728-3.618" /> <path d="m16.01 17.93-.23 1.4A2 2 0 0 1 13.8 21H9.5a5.96 5.96 0 0 0 1.49-3.98M8.53 3h5.27a2 2 0 0 1 1.98 1.67l.23 1.4M2 2l20 20" />`, opt)
 }
 
 // FishSymbol renders the "fish-symbol" icon.
@@ -24559,7 +24692,7 @@ func FlameKindling(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 2c1 3 2.5 3.5 3.5 4.5A5 5 0 0 1 17 10a5 5 0 1 1-10 0c0-.3 0-.6.1-.9a2 2 0 1 0 3.3-2C8 4.5 11 2 12 2Z" /> <path d="m5 22 14-4" /> <path d="m5 18 14 4" />`, opt)
+	return buildSVG(`<path d="M12 2c1 3 2.5 3.5 3.5 4.5A5 5 0 0 1 17 10a5 5 0 1 1-10 0c0-.3 0-.6.1-.9a2 2 0 1 0 3.3-2C8 4.5 11 2 12 2" /> <path d="m5 22 14-4" /> <path d="m5 18 14 4" />`, opt)
 }
 
 // Flashlight renders the "flashlight" icon.
@@ -24583,7 +24716,7 @@ func Flashlight(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 13v1" /> <path d="M17 2a1 1 0 0 1 1 1v4a3 3 0 0 1-.6 1.8l-.6.8A4 4 0 0 0 16 12v8a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2v-8a4 4 0 0 0-.8-2.4l-.6-.8A3 3 0 0 1 6 7V3a1 1 0 0 1 1-1z" /> <path d="M6 6h12" />`, opt)
+	return buildSVG(`<path d="M12 13v1" /> <path d="M17 2a1 1 0 0 1 1 1v4a3 3 0 0 1-.6 1.8l-.6.8A4 4 0 0 0 16 12v8a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-8a4 4 0 0 0-.8-2.4l-.6-.8A3 3 0 0 1 6 7V3a1 1 0 0 1 1-1z" /> <path d="M6 6h12" />`, opt)
 }
 
 // FlashlightOff renders the "flashlight-off" icon.
@@ -24727,7 +24860,7 @@ func Flower2(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 5a3 3 0 1 1 3 3m-3-3a3 3 0 1 0-3 3m3-3v1M9 8a3 3 0 1 0 3 3M9 8h1m5 0a3 3 0 1 1-3 3m3-3h-1m-2 3v-1" /> <circle cx="12" cy="8" r="2" /> <path d="M12 10v12" /> <path d="M12 22c4.2 0 7-1.667 7-5-4.2 0-7 1.667-7 5Z" /> <path d="M12 22c-4.2 0-7-1.667-7-5 4.2 0 7 1.667 7 5Z" />`, opt)
+	return buildSVG(`<path d="M12 5a3 3 0 1 1 3 3m-3-3a3 3 0 1 0-3 3m3-3v1M9 8a3 3 0 1 0 3 3M9 8h1m5 0a3 3 0 1 1-3 3m3-3h-1m-2 3v-1" /> <circle cx="12" cy="8" r="2" /> <path d="M12 10v12" /> <path d="M12 22c4.2 0 7-1.667 7-5-4.2 0-7 1.667-7 5" /> <path d="M12 22c-4.2 0-7-1.667-7-5 4.2 0 7 1.667 7 5" />`, opt)
 }
 
 // Focus renders the "focus" icon.
@@ -24823,7 +24956,7 @@ func FolderBookmark(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 6v7.751a.25.25 0 00.407.195l2.28-1.834a.5.5 0 01.627 0l2.28 1.834a.25.25 0 00.406-.195V6" /> <path d="M20 20a2 2 0 002-2V8a2 2 0 00-2-2h-7.9a2 2 0 01-1.69-.9L9.6 3.9A2 2 0 007.93 3H4a2 2 0 00-2 2v13a2 2 0 002 2z" />`, opt)
+	return buildSVG(`<path d="M12 6v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834a.25.25 0 0 0 .406-.195V6" /> <path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z" />`, opt)
 }
 
 // FolderCheck renders the "folder-check" icon.
@@ -24871,7 +25004,7 @@ func FolderClock(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M17 15.5v1.7l1 .625" /> <path d="M8.512 20H4a2 2 0 01-2-2V5a2 2 0 012-2h3.9a2 2 0 011.69.9l.81 1.2a2 2 0 001.67.9H20a2 2 0 012 2v1.516" /> <circle cx="17" cy="17" r="5" />`, opt)
+	return buildSVG(`<path d="M17 15.5v1.7l1 .625" /> <path d="M8.512 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v1.516" /> <circle cx="17" cy="17" r="5" />`, opt)
 }
 
 // FolderClosed renders the "folder-closed" icon.
@@ -24985,7 +25118,7 @@ func FolderDot(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z" /> <circle cx="12" cy="13" r="1" />`, opt)
+	return buildSVG(`<path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2" /> <circle cx="12" cy="13" r="1" />`, opt)
 }
 
 // FolderDown renders the "folder-down" icon.
@@ -25105,7 +25238,7 @@ func FolderInput(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M2 13h8" /> <path d="M2 9V5a2 2 0 012-2h3.9a2 2 0 011.69.9l.81 1.2a2 2 0 001.67.9H20a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-2-2v-1" /> <path d="m7 16 3-3-3-3" />`, opt)
+	return buildSVG(`<path d="M2 13h8" /> <path d="M2 9V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-1" /> <path d="m7 16 3-3-3-3" />`, opt)
 }
 
 // FolderKanban renders the "folder-kanban" icon.
@@ -25129,7 +25262,7 @@ func FolderKanban(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z" /> <path d="M8 10v4" /> <path d="M12 10v2" /> <path d="M16 10v6" />`, opt)
+	return buildSVG(`<path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2" /> <path d="M8 10v4" /> <path d="M12 10v2" /> <path d="M16 10v6" />`, opt)
 }
 
 // FolderKey renders the "folder-key" icon.
@@ -25225,7 +25358,7 @@ func FolderNetwork(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 14v4" /> <path d="M17 4a2 2 0 012 2v6a2 2 0 01-2 2H7a2 2 0 01-2-2V4a2 2 0 012-2h2.5a1.5 1.5 0 011.2.6l.6.8a1.5 1.5 0 001.2.6z" /> <path d="M21 20h-7" /> <path d="M3 20h7" /> <circle cx="12" cy="20" r="2" />`, opt)
+	return buildSVG(`<path d="M12 14v4" /> <path d="M17 4a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h2.5a1.5 1.5 0 0 1 1.2.6l.6.8a1.5 1.5 0 0 0 1.2.6z" /> <path d="M21 20h-7" /> <path d="M3 20h7" /> <circle cx="12" cy="20" r="2" />`, opt)
 }
 
 // FolderOpen renders the "folder-open" icon.
@@ -25297,7 +25430,7 @@ func FolderOutput(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M2 13h8" /> <path d="M2 7.37V5a2 2 0 012-2h3.9a2 2 0 011.69.9l.81 1.2a2 2 0 001.67.9H20a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-1.796-1" /> <path d="m5 10-3 3 3 3" />`, opt)
+	return buildSVG(`<path d="M2 13h8" /> <path d="M2 7.37V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-1.796-1" /> <path d="m5 10-3 3 3 3" />`, opt)
 }
 
 // FolderPen renders the "folder-pen" icon.
@@ -25387,7 +25520,7 @@ func FolderPlusCorner(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M16 17h6" /> <path d="M19 14v6" /> <path d="M22 11.354V8a2 2 0 00-2-2h-7.9a2 2 0 01-1.69-.9L9.6 3.9A2 2 0 007.93 3H4a2 2 0 00-2 2v13a2 2 0 002 2h9.354" />`, opt)
+	return buildSVG(`<path d="M16 17h6" /> <path d="M19 14v6" /> <path d="M22 11.354V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h9.354" />`, opt)
 }
 
 // FolderRoot renders the "folder-root" icon.
@@ -25411,7 +25544,7 @@ func FolderRoot(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z" /> <circle cx="12" cy="13" r="2" /> <path d="M12 15v5" />`, opt)
+	return buildSVG(`<path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2" /> <circle cx="12" cy="13" r="2" /> <path d="M12 15v5" />`, opt)
 }
 
 // FolderSearch renders the "folder-search" icon.
@@ -25579,7 +25712,7 @@ func FolderUser(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10.254 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2V9.255" /> <path d="M22 22a4 4 0 0 0-8 0" /> <circle cx="18" cy="15" r="3" />`, opt)
+	return buildSVG(`<path d="M10.254 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v1.255" /> <path d="M22 22a4 4 0 0 0-8 0" /> <circle cx="18" cy="15" r="3" />`, opt)
 }
 
 // FolderUsers renders the "folder-users" icon.
@@ -25603,7 +25736,7 @@ func FolderUsers(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M5.254 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2V9.255" /> <circle cx="13" cy="15" r="3" /> <path d="M17 22a4 4 0 0 0-8 0" /> <path d="M22 22A4 4 0 0 0 20.24 18.686 1 1 0 0 1 20.1 17.143 3 3 0 0 0 19.5 12.402" />`, opt)
+	return buildSVG(`<path d="M5.254 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v1.255" /> <circle cx="13" cy="15" r="3" /> <path d="M17 22a4 4 0 0 0-8 0" /> <path d="M22 22a4 4 0 0 0-1.76-3.314 1 1 0 0 1-.14-1.543 3 3 0 0 0-.6-4.741" />`, opt)
 }
 
 // FolderX renders the "folder-x" icon.
@@ -25699,7 +25832,7 @@ func FootballHelmet(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 13a3 3 0 013-3h6.577c.632 0 1.107-.582.906-1.181A10 10 0 104.797 18.936 3.63 3.63 0 0011 16.368z" /> <path d="M11 14h9a2 2 0 012 2v4a2 2 0 01-2 2 5 5 0 01-5-5v-3" /> <path d="M22 18H10.7" /> <path d="M7 14h.01" />`, opt)
+	return buildSVG(`<path d="M11 13a3 3 0 0 1 3-3h6.577c.632 0 1.107-.582.906-1.181A10 10 0 1 0 4.797 18.936 3.63 3.63 0 0 0 11 16.368z" /> <path d="M11 14h9a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2 5 5 0 0 1-5-5v-3" /> <path d="M22 18H10.7" /> <path d="M7 14h.01" />`, opt)
 }
 
 // Footprints renders the "footprints" icon.
@@ -25723,7 +25856,7 @@ func Footprints(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" /> <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" /> <path d="M16 17h4" /> <path d="M4 13h4" />`, opt)
+	return buildSVG(`<path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0" /> <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0" /> <path d="M16 17h4" /> <path d="M4 13h4" />`, opt)
 }
 
 // Forklift renders the "forklift" icon.
@@ -25999,7 +26132,7 @@ func Galaxy(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M16.005 15.108a5.041 6.52 28.25 00-8.008-6.217 5.041 6.52 28.25 008.008 6.217A11.884 7.288-60.76 014.029 7.001" /> <path d="M17 21h.01" /> <path d="M7 3h.01" /> <path d="M7.997 8.891a11.885 7.288-60.756 0111.977 8.107" /> <circle cx="12" cy="12" r="1" fill="currentColor" />`, opt)
+	return buildSVG(`<path d="M16.005 15.108a5.041 6.52 28.25 0 0-8.008-6.217 5.041 6.52 28.25 0 0 8.008 6.217A11.884 7.288-60.76 0 1 4.029 7.001" /> <path d="M17 21h.01" /> <path d="M7 3h.01" /> <path d="M7.997 8.891a11.885 7.288-60.756 0 1 11.977 8.107" /> <circle cx="12" cy="12" r="1" fill="currentColor" />`, opt)
 }
 
 // GalleryHorizontal renders the "gallery-horizontal" icon.
@@ -26167,7 +26300,7 @@ func Gamepad2(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<line x1="6" x2="10" y1="11" y2="11" /> <line x1="8" x2="8" y1="9" y2="13" /> <line x1="15" x2="15.01" y1="12" y2="12" /> <line x1="18" x2="18.01" y1="10" y2="10" /> <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z" />`, opt)
+	return buildSVG(`<line x1="6" x2="10" y1="11" y2="11" /> <line x1="8" x2="8" y1="9" y2="13" /> <line x1="15" x2="15.01" y1="12" y2="12" /> <line x1="18" x2="18.01" y1="10" y2="10" /> <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5" />`, opt)
 }
 
 // GamepadDirectional renders the "gamepad-directional" icon.
@@ -26335,7 +26468,7 @@ func GeorgianLari(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 10V3" /> <path d="M14 10V3" /> <path d="M19 13a7 7 0 10-7 7" /> <path d="M5 20h14" />`, opt)
+	return buildSVG(`<path d="M10 10V3" /> <path d="M14 10V3" /> <path d="M19 13a7 7 0 1 0-7 7" /> <path d="M5 20h14" />`, opt)
 }
 
 // Germ renders the "germ" icon.
@@ -26359,7 +26492,7 @@ func Germ(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m11 2 .925 1.848" /> <path d="M13 15h.01" /> <path d="m16 21-1-2.472" /> <path d="m19 2-1 1.804" /> <path d="m2 19 2.746-1.373" /> <path d="m22 16-2.474-2.13" /> <path d="m22 5-1.804 1" /> <path d="m3 10 2 2" /> <path d="M9 16h.01" /> <path d="M9 20v2" /> <path d="M9.33 7.035c-.51 1.478-1.786 2.93-3.09 3.794A5 5 0 009 20a12.1 12.1 0 0011.902-9.916A6 6 0 009.33 7.035" /> <circle cx="15" cy="9" r="2" />`, opt)
+	return buildSVG(`<path d="m11 2 .925 1.848" /> <path d="M13 15h.01" /> <path d="m16 21-1-2.472" /> <path d="m19 2-1 1.804" /> <path d="m2 19 2.746-1.373" /> <path d="m22 16-2.474-2.13" /> <path d="m22 5-1.804 1" /> <path d="m3 10 2 2" /> <path d="M9 16h.01" /> <path d="M9 20v2" /> <path d="M9.33 7.035c-.51 1.478-1.786 2.93-3.09 3.794A5 5 0 0 0 9 20a12.1 12.1 0 0 0 11.902-9.916A6 6 0 0 0 9.33 7.035" /> <circle cx="15" cy="9" r="2" />`, opt)
 }
 
 // GermOff renders the "germ-off" icon.
@@ -26383,7 +26516,7 @@ func GermOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m11 2 .925 1.848" /> <path d="M13 15h.01" /> <path d="M13.424 7.768a2 2 0 112.808 2.808" /> <path d="m16 21-1-2.472" /> <path d="M16.988 16.988A12 12 0 019 20a5 5 0 01-2.759-9.171 8.8 8.8 0 002.307-2.28" /> <path d="m19 2-1 1.804" /> <path d="m2 19 2.746-1.373" /> <path d="m2 2 20 20" /> <path d="m22 16-2.474-2.13a12 12 0 001.376-3.786 6 6 0 00-10.313-5.151" /> <path d="m22 5-1.804 1" /> <path d="m3 10 2 2" /> <path d="M9 16h.01" /> <path d="M9 20v2" />`, opt)
+	return buildSVG(`<path d="m11 2 .925 1.848" /> <path d="M13 15h.01" /> <path d="M13.424 7.768a2 2 0 1 1 2.808 2.808" /> <path d="m16 21-1-2.472" /> <path d="M16.988 16.988A12 12 0 0 1 9 20a5 5 0 0 1-2.759-9.171 8.8 8.8 0 0 0 2.307-2.28" /> <path d="m19 2-1 1.804" /> <path d="m2 19 2.746-1.373" /> <path d="m2 2 20 20" /> <path d="m22 16-2.474-2.13a12 12 0 0 0 1.376-3.786 6 6 0 0 0-10.313-5.151" /> <path d="m22 5-1.804 1" /> <path d="m3 10 2 2" /> <path d="M9 16h.01" /> <path d="M9 20v2" />`, opt)
 }
 
 // Ghost renders the "ghost" icon.
@@ -26407,7 +26540,7 @@ func Ghost(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15 10v1" /> <path d="M7.528 20.472a1.6 1.6 0 012.277 0l1.057 1.056a1.6 1.6 0 002.276 0l1.057-1.056a1.6 1.6 0 012.277 0l1.114 1.114a1.4 1.4 0 002.414-1V10a8 8 0 00-16 0v10.586a1.4 1.4 0 002.414 1z" /> <path d="M9 10v1" />`, opt)
+	return buildSVG(`<path d="M15 10v1" /> <path d="M7.528 20.472a1.6 1.6 0 0 1 2.277 0l1.057 1.056a1.6 1.6 0 0 0 2.276 0l1.057-1.056a1.6 1.6 0 0 1 2.277 0l1.114 1.114a1.4 1.4 0 0 0 2.414-1V10a8 8 0 0 0-16 0v10.586a1.4 1.4 0 0 0 2.414 1z" /> <path d="M9 10v1" />`, opt)
 }
 
 // Gift renders the "gift" icon.
@@ -26503,7 +26636,7 @@ func GitBranchPlus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M6 3v12" /> <path d="M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" /> <path d="M6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" /> <path d="M15 6a9 9 0 0 0-9 9" /> <path d="M18 15v6" /> <path d="M21 18h-6" />`, opt)
+	return buildSVG(`<path d="M6 3v12" /> <path d="M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6" /> <path d="M6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6" /> <path d="M15 6a9 9 0 0 0-9 9" /> <path d="M18 15v6" /> <path d="M21 18h-6" />`, opt)
 }
 
 // GitCommitHorizontal renders the "git-commit-horizontal" icon.
@@ -26953,7 +27086,7 @@ func GlobeBan(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 22a14.48 14.48 0 01-4.008-10C7.993 9.136 9 5.258 11 2.05A10 10 0 0012 22" /> <path d="m15.172 3.172 5.656 5.656" /> <path d="M15.86 14a14.5 14.5 0 01-3.859 8 10 10 0 009.949-9" /> <path d="M2 12h10.5" /> <circle cx="18" cy="6" r="4" />`, opt)
+	return buildSVG(`<path d="M12 22a14.48 14.48 0 0 1-4.008-10C7.993 9.136 9 5.258 11 2.05A10 10 0 0 0 12 22" /> <path d="m15.172 3.172 5.656 5.656" /> <path d="M15.86 14a14.5 14.5 0 0 1-3.859 8 10 10 0 0 0 9.949-9" /> <path d="M2 12h10.5" /> <circle cx="18" cy="6" r="4" />`, opt)
 }
 
 // GlobeCheck renders the "globe-check" icon.
@@ -27025,7 +27158,7 @@ func GlobeCode(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15.5 10 13 7.5 15.5 5" /> <path d="M15.861 14A14.5 14.5 0 0112 22a14.48 14.48 0 010-20 10 10 0 109.888 11.5" /> <path d="M19.5 5 22 7.5 19.5 10" /> <path d="M2 12h8.5" />`, opt)
+	return buildSVG(`<path d="M15.5 10 13 7.5 15.5 5" /> <path d="M15.861 14A14.5 14.5 0 0 1 12 22a14.48 14.48 0 0 1 0-20 10 10 0 1 0 9.888 11.5" /> <path d="M19.5 5 22 7.5 19.5 10" /> <path d="M2 12h8.5" />`, opt)
 }
 
 // GlobeLock renders the "globe-lock" icon.
@@ -27097,7 +27230,7 @@ func GlobePlus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15.929 10.563A14.5 14.5 0 0112 22a1 1 0 010-20 15 15 0 01.68.768" /> <path d="M19 2v6" /> <path d="M21.92 10.734A10 10 0 0112 22a14.5 14.5 0 010-20 10 10 0 011.266.08" /> <path d="M22 12H2" /> <path d="M22 5h-6" />`, opt)
+	return buildSVG(`<path d="M15.929 10.563A14.5 14.5 0 0 1 12 22a1 1 0 0 1 0-20 15 15 0 0 1 .68.768" /> <path d="M19 2v6" /> <path d="M21.92 10.734A10 10 0 0 1 12 22a14.5 14.5 0 0 1 0-20 10 10 0 0 1 1.266.08" /> <path d="M22 12H2" /> <path d="M22 5h-6" />`, opt)
 }
 
 // GlobeX renders the "globe-x" icon.
@@ -27631,7 +27764,7 @@ func Grid3x3Off(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15 9.344V3" /> <path d="m2 2 20 20" /> <path d="M20.414 20.414A2 2 0 0119 21H5a2 2 0 01-2-2V5a2 2 0 01.586-1.414" /> <path d="M20.656 15H21" /> <path d="M21 9h-6.344" /> <path d="M3 15h12v6" /> <path d="M3 9h6v12" /> <path d="M8.656 3H19a2 2 0 012 2v10.343" /> <path d="M9 3v.344" />`, opt)
+	return buildSVG(`<path d="M15 9.344V3" /> <path d="m2 2 20 20" /> <path d="M20.414 20.414A2 2 0 0 1 19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 .586-1.414" /> <path d="M20.656 15H21" /> <path d="M21 9h-6.344" /> <path d="M3 15h12v6" /> <path d="M3 9h6v12" /> <path d="M8.656 3H19a2 2 0 0 1 2 2v10.343" /> <path d="M9 3v.344" />`, opt)
 }
 
 // Grid3X3Off is an alias for Grid3x3Off.
@@ -27650,6 +27783,78 @@ func Grid3x3Off(opts ...Options) template.HTML {
 //	lucide.Grid3X3Off(lucide.Options{Size: 32, Class: "my-icon"})
 func Grid3X3Off(opts ...Options) template.HTML {
 	return Grid3x3Off(opts...)
+}
+
+// GridLines renders the "grid-lines" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "grid-lines" }}
+//
+// Direct usage in Go:
+//
+//	lucide.GridLines()
+//	lucide.GridLines(lucide.Options{Size: 32, Class: "my-icon"})
+func GridLines(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M3 9h18" /> <path d="M3 15h18" /> <path d="M9 3v18" /> <path d="M15 3v18" />`, opt)
+}
+
+// GridLinesHorizontal renders the "grid-lines-horizontal" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "grid-lines-horizontal" }}
+//
+// Direct usage in Go:
+//
+//	lucide.GridLinesHorizontal()
+//	lucide.GridLinesHorizontal(lucide.Options{Size: 32, Class: "my-icon"})
+func GridLinesHorizontal(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M3 9h18" /> <path d="M3 15h18" />`, opt)
+}
+
+// GridLinesVertical renders the "grid-lines-vertical" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "grid-lines-vertical" }}
+//
+// Direct usage in Go:
+//
+//	lucide.GridLinesVertical()
+//	lucide.GridLinesVertical(lucide.Options{Size: 32, Class: "my-icon"})
+func GridLinesVertical(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M9 3v18" /> <path d="M15 3v18" />`, opt)
 }
 
 // Grip renders the "grip" icon.
@@ -27745,7 +27950,7 @@ func Groceries(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 15h4" /> <path d="M19.424 11.095a2.5 2.5 0 00.471-2.309 2 2 0 00.424-3.286 2 2 0 00-2.143-3.322 2 2 0 00-.676.502 2 2 0 00-3.287.424 2.5 2.5 0 00-3.189 2.06A3 3 0 0012 11l4-4" /> <path d="M4 12.006A1 1 0 014.994 11H19a1 1 0 011 1v7a2 2 0 01-2 2H6a2 2 0 01-2-2z" /> <path d="M7 11a4 4 0 01-4-4V5a1 1 0 011-1h2a4 4 0 013.584 2.222" />`, opt)
+	return buildSVG(`<path d="M10 15h4" /> <path d="M19.424 11.095a2.5 2.5 0 0 0 .471-2.309 2 2 0 0 0 .424-3.286 2 2 0 0 0-2.143-3.322 2 2 0 0 0-.676.502 2 2 0 0 0-3.287.424 2.5 2.5 0 0 0-3.189 2.06A3 3 0 0 0 12 11l4-4" /> <path d="M4 12.006A1 1 0 0 1 4.994 11H19a1 1 0 0 1 1 1v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z" /> <path d="M7 11a4 4 0 0 1-4-4V5a1 1 0 0 1 1-1h2a4 4 0 0 1 3.584 2.222" />`, opt)
 }
 
 // Group renders the "group" icon.
@@ -27817,7 +28022,7 @@ func GuitarElectric(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m12.172 11.828 4.242-4.242" /> <path d="M16.414 7.586A2 2 0 0017 6.172V5a2 2 0 011.177-1.823L20.59 2.09a1 1 0 011.32 1.32l-1.088 2.412A2 2 0 0119 7h-1a2 2 0 00-1.586.586" /> <path d="m6 16 2 2" /> <path d="M8.23 9.85a3 3 0 011.28-1.454 1 1 0 011.496.815 4 4 0 003.783 3.783 1 1 0 01.815 1.496 3 3 0 01-1.454 1.28l-.92.38A2 2 0 0012 18a4 4 0 01-4 4 6 6 0 01-6-6 4 4 0 014-4 2 2 0 001.85-1.23z" />`, opt)
+	return buildSVG(`<path d="m12.172 11.828 4.242-4.242" /> <path d="M16.414 7.586A2 2 0 0 0 17 6.172V5a2 2 0 0 1 1.177-1.823L20.59 2.09a1 1 0 0 1 1.32 1.32l-1.088 2.412A2 2 0 0 1 19 7h-1a2 2 0 0 0-1.586.586" /> <path d="m6 16 2 2" /> <path d="M8.23 9.85a3 3 0 0 1 1.28-1.454 1 1 0 0 1 1.496.815 4 4 0 0 0 3.783 3.783 1 1 0 0 1 .815 1.496 3 3 0 0 1-1.454 1.28l-.92.38A2 2 0 0 0 12 18a4 4 0 0 1-4 4 6 6 0 0 1-6-6 4 4 0 0 1 4-4 2 2 0 0 0 1.85-1.23z" />`, opt)
 }
 
 // HalfNote renders the "half-note" icon.
@@ -27907,7 +28112,7 @@ func Hamburger(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 16H4a2 2 0 1 1 0-4h16a2 2 0 1 1 0 4h-4.25" /> <path d="M5 12a2 2 0 0 1-2-2 9 7 0 0 1 18 0 2 2 0 0 1-2 2" /> <path d="M5 16a2 2 0 0 0-2 2 3 3 0 0 0 3 3h12a3 3 0 0 0 3-3 2 2 0 0 0-2-2q0 0 0 0" /> <path d="m6.67 12 6.13 4.6a2 2 0 0 0 2.8-.4l3.15-4.2" />`, opt)
+	return buildSVG(`<path d="M12 16H4a2 2 0 1 1 0-4h16a2 2 0 1 1 0 4h-4.25" /> <path d="M5 12a2 2 0 0 1-2-2 9 7 0 0 1 18 0 2 2 0 0 1-2 2" /> <path d="M5 16a2 2 0 0 0-2 2 3 3 0 0 0 3 3h12a3 3 0 0 0 3-3 2 2 0 0 0-2-2" /> <path d="m6.67 12 6.13 4.6a2 2 0 0 0 2.8-.4l3.15-4.2" />`, opt)
 }
 
 // Hammer renders the "hammer" icon.
@@ -27955,7 +28160,7 @@ func Hand(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2" /> <path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2" /> <path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8" /> <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" />`, opt)
+	return buildSVG(`<path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2" /> <path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" /> <path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8" /> <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" />`, opt)
 }
 
 // HandCoins renders the "hand-coins" icon.
@@ -28003,7 +28208,7 @@ func HandFist(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12.035 17.012a3 3 0 0 0-3-3l-.311-.002a.72.72 0 0 1-.505-1.229l1.195-1.195A2 2 0 0 1 10.828 11H12a2 2 0 0 0 0-4H9.243a3 3 0 0 0-2.122.879l-2.707 2.707A4.83 4.83 0 0 0 3 14a8 8 0 0 0 8 8h2a8 8 0 0 0 8-8V7a2 2 0 1 0-4 0v2a2 2 0 1 0 4 0" /> <path d="M13.888 9.662A2 2 0 0 0 17 8V5A2 2 0 1 0 13 5" /> <path d="M9 5A2 2 0 1 0 5 5V10" /> <path d="M9 7V4A2 2 0 1 1 13 4V7.268" />`, opt)
+	return buildSVG(`<path d="M12.035 17.012a3 3 0 0 0-3-3l-.311-.002a.72.72 0 0 1-.505-1.229l1.195-1.195A2 2 0 0 1 10.828 11H12a2 2 0 0 0 0-4H9.243a3 3 0 0 0-2.122.879l-2.707 2.707A4.83 4.83 0 0 0 3 14a8 8 0 0 0 8 8h2a8 8 0 0 0 8-8V7a2 2 0 1 0-4 0v2a2 2 0 1 0 4 0" /> <path d="M13.888 9.662A2 2 0 0 0 17 8V5a2 2 0 1 0-4 0" /> <path d="M9 5a2 2 0 1 0-4 0v5" /> <path d="M9 7V4a2 2 0 1 1 4 0v3.268" />`, opt)
 }
 
 // HandGrab renders the "hand-grab" icon.
@@ -28027,7 +28232,7 @@ func HandGrab(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M18 11.5V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1.4" /> <path d="M14 10V8a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2" /> <path d="M10 9.9V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v5" /> <path d="M6 14a2 2 0 0 0-2-2a2 2 0 0 0-2 2" /> <path d="M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8 2 2 0 1 1 4 0" />`, opt)
+	return buildSVG(`<path d="M18 11.5V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1.4" /> <path d="M14 10V8a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" /> <path d="M10 9.9V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v5" /> <path d="M6 14a2 2 0 0 0-2-2 2 2 0 0 0-2 2" /> <path d="M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8 2 2 0 1 1 4 0" />`, opt)
 }
 
 // Grab is an alias for HandGrab.
@@ -28135,7 +28340,7 @@ func HandMetal(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M18 12.5V10a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1.4" /> <path d="M14 11V9a2 2 0 1 0-4 0v2" /> <path d="M10 10.5V5a2 2 0 1 0-4 0v9" /> <path d="m7 15-1.76-1.76a2 2 0 0 0-2.83 2.82l3.6 3.6C7.5 21.14 9.2 22 12 22h2a8 8 0 0 0 8-8V7a2 2 0 1 0-4 0v5" />`, opt)
+	return buildSVG(`<path d="M18 12.5V10a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1.4" /> <path d="M14 11V9a2 2 0 1 0-4 0v2" /> <path d="M10 10.5V5a2 2 0 1 0-4 0v9" /> <path d="m7 15-1.76-1.76a2 2 0 0 0-2.83 2.82l3.6 3.6C7.5 21.14 9.2 22 12 22h2a8 8 0 0 0 8-8V7a2 2 0 1 0-4 0v5" />`, opt)
 }
 
 // HandPlatter renders the "hand-platter" icon.
@@ -28232,6 +28437,30 @@ func HandleBottomRight(opts ...Options) template.HTML {
 		}
 	}
 	return buildSVG(`<path d="M21 8 8 21" /> <path d="m21 15-6 6" />`, opt)
+}
+
+// HandsFolded renders the "hands-folded" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "hands-folded" }}
+//
+// Direct usage in Go:
+//
+//	lucide.HandsFolded()
+//	lucide.HandsFolded(lucide.Options{Size: 32, Class: "my-icon"})
+func HandsFolded(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M12 14V4a2 2 0 0 0-4 0v3c0 1.5-1 3-1 4v1c0 1-.667 1.667-1 2l-3.5 3.5" /> <path d="M12 4a2 2 0 0 1 4 0v3c0 1.5 1 3 1 4v1c0 1 .667 1.667 1 2l3.5 3.5" /> <path d="m17.5 21.5-4.328-4.328A4 4 0 0 1 12 14.343a4 4 0 0 1-1.172 2.829L6.5 21.5" /> <path d="m2 17 5 5" /> <path d="m22 17-5 5" />`, opt)
 }
 
 // Handshake renders the "handshake" icon.
@@ -28471,7 +28700,7 @@ func HdmiPort(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M22 9a1 1 0 00-1-1H3a1 1 0 00-1 1v4a1 1 0 001 1h.5a2 2 0 011.6.8l.3.4A2 2 0 007 16h10a2 2 0 001.6-.8l.3-.4a2 2 0 011.6-.8h.5a1 1 0 001-1z" /> <path d="M8 12h8" />`, opt)
+	return buildSVG(`<path d="M22 9a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h.5a2 2 0 0 1 1.6.8l.3.4A2 2 0 0 0 7 16h10a2 2 0 0 0 1.6-.8l.3-.4a2 2 0 0 1 1.6-.8h.5a1 1 0 0 0 1-1z" /> <path d="M8 12h8" />`, opt)
 }
 
 // Heading1 renders the "heading-1" icon.
@@ -28687,7 +28916,7 @@ func Headset(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z" /> <path d="M21 16v2a4 4 0 0 1-4 4h-5" />`, opt)
+	return buildSVG(`<path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z" /> <path d="M21 16v2a4 4 0 0 1-4 4h-5" />`, opt)
 }
 
 // Heart renders the "heart" icon.
@@ -28951,7 +29180,7 @@ func Hexagon(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />`, opt)
+	return buildSVG(`<path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16" />`, opt)
 }
 
 // Highlighter renders the "highlighter" icon.
@@ -28999,7 +29228,7 @@ func HikingStick(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M13.5 10.5 2 22" /> <path d="M16.352 11.648a1.205 1.205 0 01-1.704 0l-2.296-2.296a1.205 1.205 0 010-1.704l.72-.72a2 2 0 011.022-.546l.599-.12a2 2 0 001.569-1.57l.12-.598a2 2 0 01.546-1.022l.72-.72a1.205 1.205 0 011.704 0l2.296 2.296a1.205 1.205 0 010 1.704l-6.02 6.02a1 1 0 103 3l.201-.201A7.4 7.4 0 0021 9.93V7" /> <path d="m6 21-3-3" />`, opt)
+	return buildSVG(`<path d="M13.5 10.5 2 22" /> <path d="M16.352 11.648a1.205 1.205 0 0 1-1.704 0l-2.296-2.296a1.205 1.205 0 0 1 0-1.704l.72-.72a2 2 0 0 1 1.022-.546l.599-.12a2 2 0 0 0 1.569-1.57l.12-.598a2 2 0 0 1 .546-1.022l.72-.72a1.205 1.205 0 0 1 1.704 0l2.296 2.296a1.205 1.205 0 0 1 0 1.704l-6.02 6.02a1 1 0 1 0 3 3l.201-.201A7.4 7.4 0 0 0 21 9.93V7" /> <path d="m6 21-3-3" />`, opt)
 }
 
 // HockeyStick renders the "hockey-stick" icon.
@@ -29023,7 +29252,7 @@ func HockeyStick(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 4v4c0 1.1-2.025 2-4.5 2S2 9.1 2 8V4" /> <path d="M18.21 3.106a2 2 0 013.579 1.789l-6.895 13.789A6 6 0 019.529 22H4.5a1 1 0 010-5h5.528a2 2 0 001.788-1.105z" /> <path d="m18.59 11.295-3.578-1.789" /> <path d="m20.79 6.895-3.578-1.789" /> <path d="M7 17v5" /> <ellipse cx="6.5" cy="4" rx="4.5" ry="2" />`, opt)
+	return buildSVG(`<path d="M11 4v4c0 1.1-2.025 2-4.5 2S2 9.1 2 8V4" /> <path d="M18.21 3.106a2 2 0 0 1 3.579 1.789l-6.895 13.789A6 6 0 0 1 9.529 22H4.5a1 1 0 0 1 0-5h5.528a2 2 0 0 0 1.788-1.105z" /> <path d="m18.59 11.295-3.578-1.789" /> <path d="m20.79 6.895-3.578-1.789" /> <path d="M7 17v5" /> <ellipse cx="6.5" cy="4" rx="4.5" ry="2" />`, opt)
 }
 
 // IceHockey is an alias for HockeyStick.
@@ -29089,7 +29318,7 @@ func Hop(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10.82 16.12c1.69.6 3.91.79 5.18.85.55.03 1-.42.97-.97-.06-1.27-.26-3.5-.85-5.18" /> <path d="M11.5 6.5c1.64 0 5-.38 6.71-1.07.52-.2.55-.82.12-1.17A10 10 0 0 0 4.26 18.33c.35.43.96.4 1.17-.12.69-1.71 1.07-5.07 1.07-6.71 1.34.45 3.1.9 4.88.62a.88.88 0 0 0 .73-.74c.3-2.14-.15-3.5-.61-4.88" /> <path d="M15.62 16.95c.2.85.62 2.76.5 4.28a.77.77 0 0 1-.9.7 16.64 16.64 0 0 1-4.08-1.36" /> <path d="M16.13 21.05c1.65.63 3.68.84 4.87.91a.9.9 0 0 0 .96-.96 17.68 17.68 0 0 0-.9-4.87" /> <path d="M16.94 15.62c.86.2 2.77.62 4.29.5a.77.77 0 0 0 .7-.9 16.64 16.64 0 0 0-1.36-4.08" /> <path d="M17.99 5.52a20.82 20.82 0 0 1 3.15 4.5.8.8 0 0 1-.68 1.13c-2.33.2-5.3-.32-8.27-1.57" /> <path d="M4.93 4.93 3 3a.7.7 0 0 1 0-1" /> <path d="M9.58 12.18c1.24 2.98 1.77 5.95 1.57 8.28a.8.8 0 0 1-1.13.68 20.82 20.82 0 0 1-4.5-3.15" />`, opt)
+	return buildSVG(`<path d="M10.82 16.12c1.69.6 3.91.79 5.18.85.55.03 1-.42.97-.97-.06-1.27-.26-3.5-.85-5.18" /> <path d="M11.5 6.5c1.64 0 5-.38 6.71-1.07.52-.2.55-.82.12-1.17A10 10 0 0 0 4.26 18.33c.35.43.96.4 1.17-.12.69-1.71 1.07-5.07 1.07-6.71 1.34.45 3.1.9 4.88.62a.88.88 0 0 0 .73-.74c.3-2.14-.15-3.5-.61-4.88" /> <path d="M15.62 16.95c.2.85.62 2.76.5 4.28a.77.77 0 0 1-.9.7 16.6 16.6 0 0 1-4.08-1.36" /> <path d="M16.13 21.05c1.65.63 3.68.84 4.87.91a.9.9 0 0 0 .96-.96 17.7 17.7 0 0 0-.9-4.87" /> <path d="M16.94 15.62c.86.2 2.77.62 4.29.5a.77.77 0 0 0 .7-.9 16.6 16.6 0 0 0-1.36-4.08" /> <path d="M17.99 5.52a20.8 20.8 0 0 1 3.15 4.5.8.8 0 0 1-.68 1.13c-2.33.2-5.3-.32-8.27-1.57" /> <path d="M4.93 4.93 3 3a.7.7 0 0 1 0-1" /> <path d="M9.58 12.18c1.24 2.98 1.77 5.95 1.57 8.28a.8.8 0 0 1-1.13.68 20.8 20.8 0 0 1-4.5-3.15" />`, opt)
 }
 
 // HopOff renders the "hop-off" icon.
@@ -29113,7 +29342,7 @@ func HopOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10.82 16.12c1.69.6 3.91.79 5.18.85.28.01.53-.09.7-.27" /> <path d="M11.14 20.57c.52.24 2.44 1.12 4.08 1.37.46.06.86-.25.9-.71.12-1.52-.3-3.43-.5-4.28" /> <path d="M16.13 21.05c1.65.63 3.68.84 4.87.91a.9.9 0 0 0 .7-.26" /> <path d="M17.99 5.52a20.83 20.83 0 0 1 3.15 4.5.8.8 0 0 1-.68 1.13c-1.17.1-2.5.02-3.9-.25" /> <path d="M20.57 11.14c.24.52 1.12 2.44 1.37 4.08.04.3-.08.59-.31.75" /> <path d="M4.93 4.93a10 10 0 0 0-.67 13.4c.35.43.96.4 1.17-.12.69-1.71 1.07-5.07 1.07-6.71 1.34.45 3.1.9 4.88.62a.85.85 0 0 0 .48-.24" /> <path d="M5.52 17.99c1.05.95 2.91 2.42 4.5 3.15a.8.8 0 0 0 1.13-.68c.2-2.34-.33-5.3-1.57-8.28" /> <path d="M8.35 2.68a10 10 0 0 1 9.98 1.58c.43.35.4.96-.12 1.17-1.5.6-4.3.98-6.07 1.05" /> <path d="m2 2 20 20" />`, opt)
+	return buildSVG(`<path d="M10.82 16.12c1.69.6 3.91.79 5.18.85.28.01.53-.09.7-.27" /> <path d="M11.14 20.57c.52.24 2.44 1.12 4.08 1.37.46.06.86-.25.9-.71.12-1.52-.3-3.43-.5-4.28" /> <path d="M16.13 21.05c1.65.63 3.68.84 4.87.91a.9.9 0 0 0 .7-.26" /> <path d="M17.99 5.52a20.8 20.8 0 0 1 3.15 4.5.8.8 0 0 1-.68 1.13c-1.17.1-2.5.02-3.9-.25" /> <path d="M20.57 11.14c.24.52 1.12 2.44 1.37 4.08.04.3-.08.59-.31.75" /> <path d="M4.93 4.93a10 10 0 0 0-.67 13.4c.35.43.96.4 1.17-.12.69-1.71 1.07-5.07 1.07-6.71 1.34.45 3.1.9 4.88.62a.85.85 0 0 0 .48-.24" /> <path d="M5.52 17.99c1.05.95 2.91 2.42 4.5 3.15a.8.8 0 0 0 1.13-.68c.2-2.34-.33-5.3-1.57-8.28" /> <path d="M8.35 2.68a10 10 0 0 1 9.98 1.58c.43.35.4.96-.12 1.17-1.5.6-4.3.98-6.07 1.05" /> <path d="m2 2 20 20" />`, opt)
 }
 
 // Hospital renders the "hospital" icon.
@@ -29299,7 +29528,7 @@ func HouseArrowLeft(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12.343 21H5a2 2 0 01-2-2v-9a2 2 0 01.709-1.527l7-6a2 2 0 012.582 0l7 6A2 2 0 0121 10.001v2.354" /> <path d="m18 15-3 3" /> <path d="M21 18h-6l3 3" /> <path d="M9 21v-8a1 1 0 011-.999h4a1 1 0 01.857.485" />`, opt)
+	return buildSVG(`<path d="M12.343 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.527l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10.001v2.354" /> <path d="m18 15-3 3" /> <path d="M21 18h-6l3 3" /> <path d="M9 21v-8a1 1 0 0 1 1-.999h4a1 1 0 0 1 .857.485" />`, opt)
 }
 
 // HouseArrowRight renders the "house-arrow-right" icon.
@@ -29323,7 +29552,7 @@ func HouseArrowRight(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12.353 21H5a2 2 0 01-2-2v-9a2 2 0 01.709-1.528l7-6a2 2 0 012.582 0l7 6A2 2 0 0121 10v2.344" /> <path d="M14.87 12.508A1 1 0 0014 12h-4a1 1 0 00-1 1v8" /> <path d="m17.999 21 3-3h-6" /> <path d="m20.999 18-3-3" />`, opt)
+	return buildSVG(`<path d="M12.353 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v2.344" /> <path d="M14.87 12.508A1 1 0 0 0 14 12h-4a1 1 0 0 0-1 1v8" /> <path d="m17.999 21 3-3h-6" /> <path d="m20.999 18-3-3" />`, opt)
 }
 
 // HouseCog renders the "house-cog" icon.
@@ -29347,7 +29576,7 @@ func HouseCog(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10.584 21H5a2 2 0 01-2-2v-9a2 2 0 01.709-1.527l7-6a2 2 0 012.582 0l7 6A2 2 0 0121 10.001v.583" /> <path d="M14 12H10a1 1 0 00-1 1v8" /> <path d="m14.305 19.53.923-.382" /> <path d="m15.229 16.852-.924-.383" /> <path d="m16.852 15.228-.383-.923" /> <path d="m16.852 20.773-.383.924" /> <path d="m19.148 15.228.383-.923" /> <path d="m19.53 21.697-.382-.924" /> <path d="m20.773 16.852.922-.383" /> <path d="m20.773 19.148.922.383" /> <circle cx="18" cy="18" r="3" />`, opt)
+	return buildSVG(`<path d="M10.584 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.527l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10.001v.583" /> <path d="M14 12h-4a1 1 0 0 0-1 1v8" /> <path d="m14.305 19.53.923-.382" /> <path d="m15.229 16.852-.924-.383" /> <path d="m16.852 15.228-.383-.923" /> <path d="m16.852 20.773-.383.924" /> <path d="m19.148 15.228.383-.923" /> <path d="m19.53 21.697-.382-.924" /> <path d="m20.773 16.852.922-.383" /> <path d="m20.773 19.148.922.383" /> <circle cx="18" cy="18" r="3" />`, opt)
 }
 
 // HouseHeart renders the "house-heart" icon.
@@ -29419,7 +29648,31 @@ func HousePlus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12.35 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .71-1.53l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10v2.35" /> <path d="M14.8 12.4A1 1 0 0 0 14 12h-4a1 1 0 0 0-1 1v8" /> <path d="M15 18h6" /> <path d="M18 15v6" />`, opt)
+	return buildSVG(`<path d="M12.35 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .71-1.53l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10v2.35" /> <path d="M14.8 12.4a1 1 0 0 0-.8-.4h-4a1 1 0 0 0-1 1v8" /> <path d="M15 18h6" /> <path d="M18 15v6" />`, opt)
+}
+
+// HousePlusCenter renders the "house-plus-center" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "house-plus-center" }}
+//
+// Direct usage in Go:
+//
+//	lucide.HousePlusCenter()
+//	lucide.HousePlusCenter(lucide.Options{Size: 32, Class: "my-icon"})
+func HousePlusCenter(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /> <path d="M12 10v6" /> <path d="M9 13h6" />`, opt)
 }
 
 // HouseWifi renders the "house-wifi" icon.
@@ -29467,7 +29720,7 @@ func Houses(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m12.681 4.24.834-.715a1.45 1.45 0 011.88 0l5.09 4.364A1.45 1.45 0 0121 9v6.546a1.45 1.45 0 01-1 1.381" /> <path d="M15.485 11.889A1.45 1.45 0 0116 13v6.546A1.454 1.454 0 0114.546 21H4.364a1.454 1.454 0 01-1.454-1.454V13a1.45 1.45 0 01.515-1.111l5.09-4.364a1.45 1.45 0 011.88 0z" /> <path d="M7.41 20.546v-4a1 1 0 011-1h2a1 1 0 011 1v4" />`, opt)
+	return buildSVG(`<path d="m12.681 4.24.834-.715a1.45 1.45 0 0 1 1.88 0l5.09 4.364A1.45 1.45 0 0 1 21 9v6.546a1.45 1.45 0 0 1-1 1.381" /> <path d="M15.485 11.889A1.45 1.45 0 0 1 16 13v6.546A1.454 1.454 0 0 1 14.546 21H4.364a1.454 1.454 0 0 1-1.454-1.454V13a1.45 1.45 0 0 1 .515-1.111l5.09-4.364a1.45 1.45 0 0 1 1.88 0z" /> <path d="M7.41 20.546v-4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v4" />`, opt)
 }
 
 // IceCreamBowl renders the "ice-cream-bowl" icon.
@@ -29575,7 +29828,7 @@ func IceSkate(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 3 6.45 4.585A2 2 0 005 6.51V16a2 2 0 002 2h10a2 2 0 002-2 3 3 0 00-1.8-2.8L12 11l-3 1" /> <path d="M12 2v9" /> <path d="M12 7 9 8" /> <path d="M16 18v4" /> <path d="M3 22h14c2.1 0 3.9-1.1 5-2.7" /> <path d="M8 18v4" />`, opt)
+	return buildSVG(`<path d="M12 3 6.45 4.585A2 2 0 0 0 5 6.51V16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2 3 3 0 0 0-1.8-2.8L12 11l-3 1" /> <path d="M12 2v9" /> <path d="M12 7 9 8" /> <path d="M16 18v4" /> <path d="M3 22h14c2.1 0 3.9-1.1 5-2.7" /> <path d="M8 18v4" />`, opt)
 }
 
 // IdCard renders the "id-card" icon.
@@ -29599,7 +29852,7 @@ func IdCard(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M13 19a4 4 0 00-8 0" /> <path d="M16 10h2" /> <path d="M16 14h2" /> <circle cx="9" cy="12" r="3" /> <rect x="2" y="5" width="20" height="14" rx="2" />`, opt)
+	return buildSVG(`<path d="M13 19a4 4 0 0 0-8 0" /> <path d="M16 10h2" /> <path d="M16 14h2" /> <circle cx="9" cy="12" r="3" /> <rect x="2" y="5" width="20" height="14" rx="2" />`, opt)
 }
 
 // IdCardLanyard renders the "id-card-lanyard" icon.
@@ -29623,7 +29876,7 @@ func IdCardLanyard(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M13.5 8h-3" /> <path d="m15 2-1 2h3a2 2 0 012 2v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6a2 2 0 012-2h3" /> <path d="M16 22a4 4 0 00-8 0" /> <path d="m9 2 3 6" /> <circle cx="12" cy="15" r="3" />`, opt)
+	return buildSVG(`<path d="M13.5 8h-3" /> <path d="m15 2-1 2h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h3" /> <path d="M16 22a4 4 0 0 0-8 0" /> <path d="m9 2 3 6" /> <circle cx="12" cy="15" r="3" />`, opt)
 }
 
 // Image renders the "image" icon.
@@ -29719,7 +29972,7 @@ func ImageOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<line x1="2" x2="22" y1="2" y2="22" /> <path d="M10.41 10.41a2 2 0 1 1-2.83-2.83" /> <line x1="13.5" x2="6" y1="13.5" y2="21" /> <line x1="18" x2="21" y1="12" y2="15" /> <path d="M3.59 3.59A1.99 1.99 0 0 0 3 5v14a2 2 0 0 0 2 2h14c.55 0 1.052-.22 1.41-.59" /> <path d="M21 15V5a2 2 0 0 0-2-2H9" />`, opt)
+	return buildSVG(`<line x1="2" x2="22" y1="2" y2="22" /> <path d="M10.41 10.41a2 2 0 1 1-2.83-2.83" /> <line x1="13.5" x2="6" y1="13.5" y2="21" /> <line x1="18" x2="21" y1="12" y2="15" /> <path d="M3.59 3.59A2 2 0 0 0 3 5v14a2 2 0 0 0 2 2h14c.55 0 1.052-.22 1.41-.59" /> <path d="M21 15V5a2 2 0 0 0-2-2H9" />`, opt)
 }
 
 // ImagePlay renders the "image-play" icon.
@@ -29911,7 +30164,7 @@ func Inbox(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<polyline points="22 12 16 12 14 15 10 15 8 12 2 12" /> <path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z" />`, opt)
+	return buildSVG(`<polyline points="22 12 16 12 14 15 10 15 8 12 2 12" /> <path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11" />`, opt)
 }
 
 // IndianRupee renders the "indian-rupee" icon.
@@ -30103,7 +30356,7 @@ func IvBag(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 18v2a2 2 0 002 2h6" /> <path d="M6 11c.72.5 1.44 1 3 1 3 0 3-2 6-2 1.56 0 2.28.5 3 1" /> <path d="M9.293 3c.453 0 .887-.18 1.207-.5s.754-.5 1.207-.5h.586c.453 0 .887.18 1.207.5s.754.5 1.207.5H16a2 2 0 012 2v11a2 2 0 01-2 2H8a2 2 0 01-2-2V5a2 2 0 012-2z" />`, opt)
+	return buildSVG(`<path d="M12 18v2a2 2 0 0 0 2 2h6" /> <path d="M6 11c.72.5 1.44 1 3 1 3 0 3-2 6-2 1.56 0 2.28.5 3 1" /> <path d="M9.293 3c.453 0 .887-.18 1.207-.5s.754-.5 1.207-.5h.586c.453 0 .887.18 1.207.5s.754.5 1.207.5H16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z" />`, opt)
 }
 
 // Jacket renders the "jacket" icon.
@@ -30127,7 +30380,7 @@ func Jacket(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 2a3 3 0 00-3 3c0 2.6 4 4.4 4 7 0-2.6 4-4.4 4-7a3 3 0 00-3-3" /> <path d="M12 12v10" /> <path d="M18 10v10a2 2 0 01-2 2H8a2 2 0 01-2-2V10" /> <path d="M18 17h-2" /> <path d="M18 20h3a1 1 0 001-1V9a7 7 0 00-7-7H9a7 7 0 00-7 7v10a1 1 0 001 1h3" /> <path d="M6 17h2" />`, opt)
+	return buildSVG(`<path d="M11 2a3 3 0 0 0-3 3c0 2.6 4 4.4 4 7 0-2.6 4-4.4 4-7a3 3 0 0 0-3-3" /> <path d="M12 12v10" /> <path d="M18 10v10a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V10" /> <path d="M18 17h-2" /> <path d="M18 20h3a1 1 0 0 0 1-1V9a7 7 0 0 0-7-7H9a7 7 0 0 0-7 7v10a1 1 0 0 0 1 1h3" /> <path d="M6 17h2" />`, opt)
 }
 
 // JapaneseYen renders the "japanese-yen" icon.
@@ -30175,7 +30428,7 @@ func Joystick(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M21 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-2Z" /> <path d="M6 15v-2" /> <path d="M12 15V9" /> <circle cx="12" cy="6" r="3" />`, opt)
+	return buildSVG(`<path d="M21 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2z" /> <path d="M6 15v-2" /> <path d="M12 15V9" /> <circle cx="12" cy="6" r="3" />`, opt)
 }
 
 // Kanban renders the "kanban" icon.
@@ -30391,7 +30644,7 @@ func KeyboardOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M 20 4 A2 2 0 0 1 22 6" /> <path d="M 22 6 L 22 16.41" /> <path d="M 7 16 L 16 16" /> <path d="M 9.69 4 L 20 4" /> <path d="M14 8h.01" /> <path d="M18 8h.01" /> <path d="m2 2 20 20" /> <path d="M20 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2" /> <path d="M6 8h.01" /> <path d="M8 12h.01" />`, opt)
+	return buildSVG(`<path d="M20 4a2 2 0 0 1 2 2" /> <path d="M22 6v10.41" /> <path d="M7 16h9" /> <path d="M9.69 4H20" /> <path d="M14 8h.01" /> <path d="M18 8h.01" /> <path d="m2 2 20 20" /> <path d="M20 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2" /> <path d="M6 8h.01" /> <path d="M8 12h.01" />`, opt)
 }
 
 // Lambda renders the "lambda" icon.
@@ -30415,7 +30668,7 @@ func Lambda(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11.38 10 5 20" /> <path d="M19 18a2 2 0 01-2 2c-4.87-.003-5.052-16-10-16a2 2 0 00-2 2" />`, opt)
+	return buildSVG(`<path d="M11.38 10 5 20" /> <path d="M19 18a2 2 0 0 1-2 2c-4.87-.003-5.052-16-10-16a2 2 0 0 0-2 2" />`, opt)
 }
 
 // Lamp renders the "lamp" icon.
@@ -30793,7 +31046,7 @@ func LassoSelect(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M7 22a5 5 0 0 1-2-4" /> <path d="M7 16.93c.96.43 1.96.74 2.99.91" /> <path d="M3.34 14A6.8 6.8 0 0 1 2 10c0-4.42 4.48-8 10-8s10 3.58 10 8a7.19 7.19 0 0 1-.33 2" /> <path d="M5 18a2 2 0 1 0 0-4 2 2 0 0 0 0 4z" /> <path d="M14.33 22h-.09a.35.35 0 0 1-.24-.32v-10a.34.34 0 0 1 .33-.34c.08 0 .15.03.21.08l7.34 6a.33.33 0 0 1-.21.59h-4.49l-2.57 3.85a.35.35 0 0 1-.28.14z" />`, opt)
+	return buildSVG(`<path d="M7 22a5 5 0 0 1-2-4" /> <path d="M7 16.93c.96.43 1.96.74 2.99.91" /> <path d="M3.34 14A6.8 6.8 0 0 1 2 10c0-4.42 4.48-8 10-8s10 3.58 10 8a7.2 7.2 0 0 1-.33 2" /> <path d="M5 18a2 2 0 1 0 0-4 2 2 0 0 0 0 4" /> <path d="M14.33 22h-.09a.35.35 0 0 1-.24-.32v-10a.34.34 0 0 1 .33-.34c.08 0 .15.03.21.08l7.34 6a.33.33 0 0 1-.21.59h-4.49l-2.57 3.85a.35.35 0 0 1-.28.14" />`, opt)
 }
 
 // LayerArrowDown renders the "layer-arrow-down" icon.
@@ -30817,7 +31070,7 @@ func LayerArrowDown(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 10v10" /> <path d="M22 10a1 1 0 01-.59.92l-5.077 2.308" /> <path d="M22.017 10.005a1 1 0 00-.597-.916l-8.59-3.91a2 2 0 00-1.66.001L2.6 9.08a1 1 0 00-.02 1.831l5.093 2.316" /> <path d="m9 17 3 3 3-3" />`, opt)
+	return buildSVG(`<path d="M12 10v10" /> <path d="M22 10a1 1 0 0 1-.59.92l-5.077 2.308" /> <path d="M22.017 10.005a1 1 0 0 0-.597-.916l-8.59-3.91a2 2 0 0 0-1.66.001L2.6 9.08a1 1 0 0 0-.02 1.831l5.093 2.316" /> <path d="m9 17 3 3 3-3" />`, opt)
 }
 
 // LayerArrowUp renders the "layer-arrow-up" icon.
@@ -30841,7 +31094,7 @@ func LayerArrowUp(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 14V4" /> <path d="M7.674 10.774 2.58 13.09a1 1 0 000 1.822l8.6 3.91a2 2 0 001.65 0l8.58-3.9a1 1 0 00.59-.92 1 1 0 00-.59-.922l-5.078-2.308" /> <path d="m9 7 3-3 3 3" />`, opt)
+	return buildSVG(`<path d="M12 14V4" /> <path d="M7.674 10.774 2.58 13.09a1 1 0 0 0 0 1.822l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 .59-.92 1 1 0 0 0-.59-.922l-5.078-2.308" /> <path d="m9 7 3-3 3 3" />`, opt)
 }
 
 // Layers renders the "layers" icon.
@@ -30931,7 +31184,7 @@ func LayersArrowDown(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 7v15" /> <path d="M2 12a1 1 0 00.58.91l5.093 2.316" /> <path d="M22 12a1 1 0 01-.59.92l-5.077 2.308" /> <path d="M8 10.37 2.6 7.91a1 1 0 010-1.831l8.57-3.9a2 2 0 011.66.001l8.59 3.91a1 1 0 010 1.831l-5.392 2.45" /> <path d="m9 19 3 3 3-3" />`, opt)
+	return buildSVG(`<path d="M12 7v15" /> <path d="M2 12a1 1 0 0 0 .58.91l5.093 2.316" /> <path d="M22 12a1 1 0 0 1-.59.92l-5.077 2.308" /> <path d="M8 10.37 2.6 7.91a1 1 0 0 1 0-1.831l8.57-3.9a2 2 0 0 1 1.66.001l8.59 3.91a1 1 0 0 1 0 1.831l-5.392 2.45" /> <path d="m9 19 3 3 3-3" />`, opt)
 }
 
 // LayersArrowUp renders the "layers-arrow-up" icon.
@@ -30955,7 +31208,7 @@ func LayersArrowUp(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 12V2" /> <path d="M2 17.002a1 1 0 00.58.91l8.6 3.91a2 2 0 001.65 0l8.58-3.9a1 1 0 00.59-.92" /> <path d="M7.674 8.774 2.58 11.09a1 1 0 000 1.822l8.6 3.91a2 2 0 001.65 0l8.58-3.9a1 1 0 00.59-.92 1 1 0 00-.59-.922l-5.078-2.308" /> <path d="m9 5 3-3 3 3" />`, opt)
+	return buildSVG(`<path d="M12 12V2" /> <path d="M2 17.002a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 .59-.92" /> <path d="M7.674 8.774 2.58 11.09a1 1 0 0 0 0 1.822l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 .59-.92 1 1 0 0 0-.59-.922l-5.078-2.308" /> <path d="m9 5 3-3 3 3" />`, opt)
 }
 
 // LayersMinus renders the "layers-minus" icon.
@@ -31291,7 +31544,7 @@ func Leaf(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 20a10 10 0 0010-10 25.9 25.9 0 00-1.04-7.281 1 1 0 00-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0011 20" /> <path d="M2 21a5 5 0 012.911-4.544C7.613 15.212 8.351 15.24 11 13" />`, opt)
+	return buildSVG(`<path d="M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.281 1 1 0 0 0-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20" /> <path d="M2 21a5 5 0 0 1 2.911-4.544C7.613 15.212 8.351 15.24 11 13" />`, opt)
 }
 
 // LeafyGreen renders the "leafy-green" icon.
@@ -31339,7 +31592,7 @@ func Lectern(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15 13h4a2 2 0 001.901-1.38l1.057-4.333A1 1 0 0021 6H3a1 1 0 00-.958 1.287L3.1 11.621A2 2 0 005.001 13h4" /> <path d="M15 22V11a1 1 0 00-1-1h-4a1 1 0 00-1 1v11" /> <path d="M18 22H6" /> <path d="M18 6V3a1 1 0 00-1-1h-3" />`, opt)
+	return buildSVG(`<path d="M15 13h4a2 2 0 0 0 1.901-1.38l1.057-4.333A1 1 0 0 0 21 6H3a1 1 0 0 0-.958 1.287L3.1 11.621A2 2 0 0 0 5.001 13h4" /> <path d="M15 22V11a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v11" /> <path d="M18 22H6" /> <path d="M18 6V3a1 1 0 0 0-1-1h-3" />`, opt)
 }
 
 // Lens renders the "lens" icon.
@@ -31363,7 +31616,7 @@ func Lens(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15.725 7.296h.01" /> <path d="M6 12a6 6 0 016-6" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="M15.725 7.296h.01" /> <path d="M6 12a6 6 0 0 1 6-6" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // LensConcave renders the "lens-concave" icon.
@@ -31435,7 +31688,7 @@ func LetterA(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M17.117 14H6.883" /> <path d="m4 20 7.55-15.712a.5.5 0 01.9 0L20 20" />`, opt)
+	return buildSVG(`<path d="M17.117 14H6.883" /> <path d="m4 20 7.55-15.712a.5.5 0 0 1 .9 0L20 20" />`, opt)
 }
 
 // LetterB renders the "letter-b" icon.
@@ -31459,7 +31712,7 @@ func LetterB(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M6 12h9a4 4 0 010 8H7a1 1 0 01-1-1V5a1 1 0 011-1h7a4 4 0 010 8" />`, opt)
+	return buildSVG(`<path d="M6 12h9a4 4 0 0 1 0 8H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7a4 4 0 0 1 0 8" />`, opt)
 }
 
 // Bold is an alias for LetterB.
@@ -31497,7 +31750,7 @@ func LetterC(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M19 6.708a8 8 0 100 10.584" />`, opt)
+	return buildSVG(`<path d="M19 6.708a8 8 0 1 0 0 10.584" />`, opt)
 }
 
 // LetterD renders the "letter-d" icon.
@@ -31521,7 +31774,7 @@ func LetterD(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 4a8 8 0 010 16H6.406A.406.406 0 016 19.594V4.406A.406.406 0 016.406 4z" />`, opt)
+	return buildSVG(`<path d="M11 4a8 8 0 0 1 0 16H6.406A.406.406 0 0 1 6 19.594V4.406A.406.406 0 0 1 6.406 4z" />`, opt)
 }
 
 // LetterE renders the "letter-e" icon.
@@ -31545,7 +31798,7 @@ func LetterE(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M18 4H7a1 1 0 00-1 1v14a1 1 0 001 1h11" /> <path d="M6 12h8" />`, opt)
+	return buildSVG(`<path d="M18 4H7a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h11" /> <path d="M6 12h8" />`, opt)
 }
 
 // LetterF renders the "letter-f" icon.
@@ -31569,7 +31822,7 @@ func LetterF(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M6 12h8" /> <path d="M6 20V5a1 1 0 011-1h11" />`, opt)
+	return buildSVG(`<path d="M6 12h8" /> <path d="M6 20V5a1 1 0 0 1 1-1h11" />`, opt)
 }
 
 // LetterG renders the "letter-g" icon.
@@ -31593,7 +31846,7 @@ func LetterG(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M19 6.708a8 8 0 10-.526 11.126c.355-.333.526-.811.526-1.299V13a1 1 0 00-1-1h-4" />`, opt)
+	return buildSVG(`<path d="M19 6.708a8 8 0 1 0-.526 11.126c.355-.333.526-.811.526-1.299V13a1 1 0 0 0-1-1h-4" />`, opt)
 }
 
 // LetterH renders the "letter-h" icon.
@@ -31617,7 +31870,7 @@ func LetterH(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M18 20V4" /> <path d="M6 12H18" /> <path d="M6 20V4" />`, opt)
+	return buildSVG(`<path d="M18 20V4" /> <path d="M6 12h12" /> <path d="M6 20V4" />`, opt)
 }
 
 // Heading is an alias for LetterH.
@@ -31679,7 +31932,7 @@ func LetterJ(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M17 4v11a5 5 0 01-10 0" />`, opt)
+	return buildSVG(`<path d="M17 4v11a5 5 0 0 1-10 0" />`, opt)
 }
 
 // LetterK renders the "letter-k" icon.
@@ -31727,7 +31980,7 @@ func LetterL(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M6 4v15a1 1 0 001 1h11" />`, opt)
+	return buildSVG(`<path d="M6 4v15a1 1 0 0 0 1 1h11" />`, opt)
 }
 
 // LetterM renders the "letter-m" icon.
@@ -31751,7 +32004,7 @@ func LetterM(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M4 20V4.253a.25.25 0 01.454-.144l6.727 9.467a1 1 0 001.63 0l6.735-9.468a.25.25 0 01.454.145V20" />`, opt)
+	return buildSVG(`<path d="M4 20V4.253a.25.25 0 0 1 .454-.144l6.727 9.467a1 1 0 0 0 1.63 0l6.735-9.468a.25.25 0 0 1 .454.145V20" />`, opt)
 }
 
 // LetterN renders the "letter-n" icon.
@@ -31775,7 +32028,7 @@ func LetterN(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M6 20V4.25a.25.25 0 01.455-.143l11.09 15.786a.25.25 0 00.455-.144V4" />`, opt)
+	return buildSVG(`<path d="M6 20V4.25a.25.25 0 0 1 .455-.143l11.09 15.786a.25.25 0 0 0 .455-.144V4" />`, opt)
 }
 
 // LetterO renders the "letter-o" icon.
@@ -31823,7 +32076,7 @@ func LetterP(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M6 12h8a4 4 0 000-8H7a1 1 0 00-1 1v15" />`, opt)
+	return buildSVG(`<path d="M6 12h8a4 4 0 0 0 0-8H7a1 1 0 0 0-1 1v15" />`, opt)
 }
 
 // LetterQ renders the "letter-q" icon.
@@ -31847,7 +32100,7 @@ func LetterQ(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<circle cx="12" cy="12" r="8" /> <path d="M20 20L15 15" />`, opt)
+	return buildSVG(`<circle cx="12" cy="12" r="8" /> <path d="m20 20-5-5" />`, opt)
 }
 
 // LetterR renders the "letter-r" icon.
@@ -31871,7 +32124,7 @@ func LetterR(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m10 12 8 8" /> <path d="M6 12h8a4 4 0 000-8H7a1 1 0 00-1 1v15" />`, opt)
+	return buildSVG(`<path d="m10 12 8 8" /> <path d="M6 12h8a4 4 0 0 0 0-8H7a1 1 0 0 0-1 1v15" />`, opt)
 }
 
 // LetterS renders the "letter-s" icon.
@@ -31895,7 +32148,7 @@ func LetterS(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M17 4h-7a4 4 0 000 8h4a4 4 0 010 8H6" />`, opt)
+	return buildSVG(`<path d="M17 4h-7a4 4 0 0 0 0 8h4a4 4 0 0 1 0 8H6" />`, opt)
 }
 
 // LetterSpacing renders the "letter-spacing" icon.
@@ -31919,7 +32172,7 @@ func LetterSpacing(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15 14H9" /> <path d="M21 3v18" /> <path d="M3 3v18" /> <path d="m8 16 3.453-7.648a.6.6 0 011.094.001L16 16" />`, opt)
+	return buildSVG(`<path d="M15 14H9" /> <path d="M21 3v18" /> <path d="M3 3v18" /> <path d="m8 16 3.453-7.648a.6.6 0 0 1 1.094.001L16 16" />`, opt)
 }
 
 // LetterT renders the "letter-t" icon.
@@ -31967,7 +32220,7 @@ func LetterU(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M6 4v10a6 6 0 0012 0V4" />`, opt)
+	return buildSVG(`<path d="M6 4v10a6 6 0 0 0 12 0V4" />`, opt)
 }
 
 // LetterV renders the "letter-v" icon.
@@ -31991,7 +32244,7 @@ func LetterV(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m6 4 5.765 15.835a.25.25 0 00.47 0L18 4" />`, opt)
+	return buildSVG(`<path d="m6 4 5.765 15.835a.25.25 0 0 0 .47 0L18 4" />`, opt)
 }
 
 // LetterW renders the "letter-w" icon.
@@ -32015,7 +32268,7 @@ func LetterW(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m21 4-4.794 15.821a.25.25 0 01-.471.021l-3.503-8.685a.25.25 0 00-.464 0l-3.503 8.685a.25.25 0 01-.47-.021L3 4" />`, opt)
+	return buildSVG(`<path d="m21 4-4.794 15.821a.25.25 0 0 1-.471.021l-3.503-8.685a.25.25 0 0 0-.464 0l-3.503 8.685a.25.25 0 0 1-.47-.021L3 4" />`, opt)
 }
 
 // LetterX renders the "letter-x" icon.
@@ -32087,7 +32340,7 @@ func LetterZ(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M6 4h11.5a.5.5 0 01.387.817L6.114 19.183a.5.5 0 00.387.817H18" />`, opt)
+	return buildSVG(`<path d="M6 4h11.5a.5.5 0 0 1 .387.817L6.114 19.183a.5.5 0 0 0 .387.817H18" />`, opt)
 }
 
 // Letters renders the "letters" icon.
@@ -32111,7 +32364,7 @@ func Letters(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15 8H9" /> <path d="M21 15.354a4 4 0 100 5.292" /> <path d="M3 18h4a2 2 0 010 4H3.5a.5.5 0 01-.5-.5v-7a.5.5 0 01.5-.5H6a2 2 0 010 4" /> <path d="m8 10 3.453-7.648a.6.6 0 011.094 0L16 10" />`, opt)
+	return buildSVG(`<path d="M15 8H9" /> <path d="M21 15.354a4 4 0 1 0 0 5.292" /> <path d="M3 18h4a2 2 0 0 1 0 4H3.5a.5.5 0 0 1-.5-.5v-7a.5.5 0 0 1 .5-.5H6a2 2 0 0 1 0 4" /> <path d="m8 10 3.453-7.648a.6.6 0 0 1 1.094 0L16 10" />`, opt)
 }
 
 // Library renders the "library" icon.
@@ -32279,7 +32532,7 @@ func Lighthouse(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 3V2" /> <path d="M16.066 16.865 7 22l2-11V6a3 3 0 016 0v5l2 11" /> <path d="m19.792 4.5.866-.5" /> <path d="m19.797 13.5.866.5" /> <path d="M21 9h1" /> <path d="M3 9H2" /> <path d="m4.203 13.5-.866.5" /> <path d="M4.208 4.5 3.342 4" /> <path d="M5.5 22h13" /> <path d="m7.932 16.875 7.377-4.178" /> <path d="M8 11h8" /> <path d="M8 7h8" />`, opt)
+	return buildSVG(`<path d="M12 3V2" /> <path d="M16.066 16.865 7 22l2-11V6a3 3 0 0 1 6 0v5l2 11" /> <path d="m19.792 4.5.866-.5" /> <path d="m19.797 13.5.866.5" /> <path d="M21 9h1" /> <path d="M3 9H2" /> <path d="m4.203 13.5-.866.5" /> <path d="M4.208 4.5 3.342 4" /> <path d="M5.5 22h13" /> <path d="m7.932 16.875 7.377-4.178" /> <path d="M8 11h8" /> <path d="M8 7h8" />`, opt)
 }
 
 // LineDotBottomVertical renders the "line-dot-bottom-vertical" icon.
@@ -32351,7 +32604,7 @@ func LineDotRightHorizontal(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M 3 12 L 15 12" /> <circle cx="18" cy="12" r="3" />`, opt)
+	return buildSVG(`<path d="M3 12h12" /> <circle cx="18" cy="12" r="3" />`, opt)
 }
 
 // LineDotTopVertical renders the "line-dot-top-vertical" icon.
@@ -32399,7 +32652,7 @@ func LineHeight(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15 14H9" /> <path d="M21 21H3" /> <path d="M21 3H3" /> <path d="m8 16 3.453-7.648a.6.6 0 011.094.001L16 16" />`, opt)
+	return buildSVG(`<path d="M15 14H9" /> <path d="M21 21H3" /> <path d="M21 3H3" /> <path d="m8 16 3.453-7.648a.6.6 0 0 1 1.094.001L16 16" />`, opt)
 }
 
 // LineSquiggle renders the "line-squiggle" icon.
@@ -32471,20 +32724,62 @@ func Link(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" /> <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />`, opt)
+	return buildSVG(`<path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" /> <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" /> <path d="m9 15 6-6" />`, opt)
 }
 
-// Link2 renders the "link-2" icon.
+// LinkBroken renders the "link-broken" icon.
 //
 // Usage in templates:
 //
-//	{{ lucide "link-2" }}
+//	{{ lucide "link-broken" }}
 //
 // Direct usage in Go:
 //
-//	lucide.Link2()
-//	lucide.Link2(lucide.Options{Size: 32, Class: "my-icon"})
-func Link2(opts ...Options) template.HTML {
+//	lucide.LinkBroken()
+//	lucide.LinkBroken(lucide.Options{Size: 32, Class: "my-icon"})
+func LinkBroken(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" /> <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" /> <path d="M17 20v2" /> <path d="M2 7h2" /> <path d="M20 17h2" /> <path d="M7 2v2" />`, opt)
+}
+
+// Unlink is an alias for LinkBroken.
+//
+// Deprecated: This icon name is deprecated and will be removed in a future version.
+// Reason: alias.name
+// Please use LinkBroken instead.
+//
+// Usage in templates:
+//
+//	{{ lucide "unlink" }}
+//
+// Direct usage in Go:
+//
+//	lucide.Unlink()
+//	lucide.Unlink(lucide.Options{Size: 32, Class: "my-icon"})
+func Unlink(opts ...Options) template.HTML {
+	return LinkBroken(opts...)
+}
+
+// LinkHorizontal renders the "link-horizontal" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "link-horizontal" }}
+//
+// Direct usage in Go:
+//
+//	lucide.LinkHorizontal()
+//	lucide.LinkHorizontal(lucide.Options{Size: 32, Class: "my-icon"})
+func LinkHorizontal(opts ...Options) template.HTML {
 	opt := Options{Size: 24, StrokeWidth: 2}
 	if len(opts) > 0 {
 		opt = opts[0]
@@ -32498,17 +32793,77 @@ func Link2(opts ...Options) template.HTML {
 	return buildSVG(`<path d="M9 17H7A5 5 0 0 1 7 7h2" /> <path d="M15 7h2a5 5 0 1 1 0 10h-2" /> <line x1="8" x2="16" y1="12" y2="12" />`, opt)
 }
 
-// Link2Off renders the "link-2-off" icon.
+// Link2 is an alias for LinkHorizontal.
+//
+// Deprecated: This icon name is deprecated and will be removed in a future version.
+// Reason: alias.name
+// Please use LinkHorizontal instead.
 //
 // Usage in templates:
 //
-//	{{ lucide "link-2-off" }}
+//	{{ lucide "link-2" }}
 //
 // Direct usage in Go:
 //
-//	lucide.Link2Off()
-//	lucide.Link2Off(lucide.Options{Size: 32, Class: "my-icon"})
-func Link2Off(opts ...Options) template.HTML {
+//	lucide.Link2()
+//	lucide.Link2(lucide.Options{Size: 32, Class: "my-icon"})
+func Link2(opts ...Options) template.HTML {
+	return LinkHorizontal(opts...)
+}
+
+// LinkHorizontalBroken renders the "link-horizontal-broken" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "link-horizontal-broken" }}
+//
+// Direct usage in Go:
+//
+//	lucide.LinkHorizontalBroken()
+//	lucide.LinkHorizontalBroken(lucide.Options{Size: 32, Class: "my-icon"})
+func LinkHorizontalBroken(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M15 7h2a5 5 0 0 1 0 10h-2m-6 0H7A5 5 0 0 1 7 7h2" />`, opt)
+}
+
+// Unlink2 is an alias for LinkHorizontalBroken.
+//
+// Deprecated: This icon name is deprecated and will be removed in a future version.
+// Reason: alias.name
+// Please use LinkHorizontalBroken instead.
+//
+// Usage in templates:
+//
+//	{{ lucide "unlink-2" }}
+//
+// Direct usage in Go:
+//
+//	lucide.Unlink2()
+//	lucide.Unlink2(lucide.Options{Size: 32, Class: "my-icon"})
+func Unlink2(opts ...Options) template.HTML {
+	return LinkHorizontalBroken(opts...)
+}
+
+// LinkHorizontalOff renders the "link-horizontal-off" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "link-horizontal-off" }}
+//
+// Direct usage in Go:
+//
+//	lucide.LinkHorizontalOff()
+//	lucide.LinkHorizontalOff(lucide.Options{Size: 32, Class: "my-icon"})
+func LinkHorizontalOff(opts ...Options) template.HTML {
 	opt := Options{Size: 24, StrokeWidth: 2}
 	if len(opts) > 0 {
 		opt = opts[0]
@@ -32520,6 +32875,72 @@ func Link2Off(opts ...Options) template.HTML {
 		}
 	}
 	return buildSVG(`<path d="M9 17H7A5 5 0 0 1 7 7" /> <path d="M15 7h2a5 5 0 0 1 4 8" /> <line x1="8" x2="12" y1="12" y2="12" /> <line x1="2" x2="22" y1="2" y2="22" />`, opt)
+}
+
+// Link2Off is an alias for LinkHorizontalOff.
+//
+// Deprecated: This icon name is deprecated and will be removed in a future version.
+// Reason: alias.name
+// Please use LinkHorizontalOff instead.
+//
+// Usage in templates:
+//
+//	{{ lucide "link-2-off" }}
+//
+// Direct usage in Go:
+//
+//	lucide.Link2Off()
+//	lucide.Link2Off(lucide.Options{Size: 32, Class: "my-icon"})
+func Link2Off(opts ...Options) template.HTML {
+	return LinkHorizontalOff(opts...)
+}
+
+// LinkInterlocked renders the "link-interlocked" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "link-interlocked" }}
+//
+// Direct usage in Go:
+//
+//	lucide.LinkInterlocked()
+//	lucide.LinkInterlocked(lucide.Options{Size: 32, Class: "my-icon"})
+func LinkInterlocked(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M10 13a5 5 0 0 0 7.54.54l2-2a5 5 0 0 0-7.07-7.07l-.72.71" /> <path d="M14 11a5 5 0 0 0-7.54-.54l-2 2a5 5 0 0 0 7.07 7.07l.71-.71" />`, opt)
+}
+
+// LinkOff renders the "link-off" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "link-off" }}
+//
+// Direct usage in Go:
+//
+//	lucide.LinkOff()
+//	lucide.LinkOff(lucide.Options{Size: 32, Class: "my-icon"})
+func LinkOff(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M11.328 5.672 12.5 4.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5l-1.172 1.172" /> <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" /> <path d="M14.828 9.172 15 9" /> <path d="m2 2 20 20" /> <path d="m9 15 3-3" />`, opt)
 }
 
 // List renders the "list" icon.
@@ -33281,7 +33702,7 @@ func LoaderPinwheel(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M17 3.34A5 5 0 1112 12a5 5 0 10-5 8.66" /> <path d="M22 12a5 5 0 01-10 0 5 5 0 00-10 0" /> <path d="M7 3.34A5 5 0 1112 12a5 5 0 105 8.66" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="M17 3.34A5 5 0 1 1 12 12a5 5 0 1 0-5 8.66" /> <path d="M22 12a5 5 0 0 1-10 0 5 5 0 0 0-10 0" /> <path d="M7 3.34A5 5 0 1 1 12 12a5 5 0 1 0 5 8.66" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // Locate renders the "locate" icon.
@@ -33725,7 +34146,7 @@ func MailClock(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M17 15.5v1.7l1 .625" /> <path d="m22 7-2.244 1.43" /> <path d="M22 9.516V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h4.512" /> <path d="M9.62 11.848 2 7" /> <circle cx="17" cy="17" r="5" />`, opt)
+	return buildSVG(`<path d="M17 15.5v1.7l1 .625" /> <path d="m22 7-2.244 1.43" /> <path d="M22 9.516V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4.512" /> <path d="M9.62 11.848 2 7" /> <circle cx="17" cy="17" r="5" />`, opt)
 }
 
 // MailDot renders the "mail-dot" icon.
@@ -33849,7 +34270,7 @@ func MailOpen(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M21.2 8.4c.5.38.8.97.8 1.6v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10a2 2 0 0 1 .8-1.6l8-6a2 2 0 0 1 2.4 0l8 6Z" /> <path d="m22 10-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 10" />`, opt)
+	return buildSVG(`<path d="M21.2 8.4c.5.38.8.97.8 1.6v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10a2 2 0 0 1 .8-1.6l8-6a2 2 0 0 1 2.4 0z" /> <path d="m22 10-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 10" />`, opt)
 }
 
 // MailPen renders the "mail-pen" icon.
@@ -33873,7 +34294,7 @@ func MailPen(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15.363 17.634a2 2 0 00-.506.854l-.837 2.87a.5.5 0 00.62.62l2.87-.837a2 2 0 00.854-.506l3.013-3.009a1 1 0 10-3.004-3.004z" /> <path d="M22 10.38V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h6.25" /> <path d="m22 7-8.991 5.727a2 2 0 01-2.009 0L2 7" />`, opt)
+	return buildSVG(`<path d="M15.363 17.634a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l3.013-3.009a1 1 0 1 0-3.004-3.004z" /> <path d="M22 10.38V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6.25" /> <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />`, opt)
 }
 
 // MailPlus renders the "mail-plus" icon.
@@ -33921,7 +34342,7 @@ func MailQuestionMark(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M22 10.35V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h12.3" /> <path d="m22 7-8.97 5.7a2 2 0 01-2.06 0L2 7" /> <path d="M20 18.5c.5-1 2-1 2-2.5a2 2 0 00-2-2 2.5 2.5 0 00-2 1" /> <path d="M20 22h.01" />`, opt)
+	return buildSVG(`<path d="M22 10.35V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12.3" /> <path d="m22 7-8.97 5.7a2 2 0 0 1-2.06 0L2 7" /> <path d="M20 18.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1" /> <path d="M20 22h.01" />`, opt)
 }
 
 // MailQuestion is an alias for MailQuestionMark.
@@ -33963,7 +34384,7 @@ func MailSearch(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M22 12.5V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h7.5" /> <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /> <path d="M18 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" /> <circle cx="18" cy="18" r="3" /> <path d="m22 22-1.5-1.5" />`, opt)
+	return buildSVG(`<path d="M22 12.5V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h7.5" /> <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /> <path d="M18 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6" /> <circle cx="18" cy="18" r="3" /> <path d="m22 22-1.5-1.5" />`, opt)
 }
 
 // MailSend renders the "mail-send" icon.
@@ -33987,7 +34408,7 @@ func MailSend(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M21.317 14.035a.5.5 0 01.649.647l-2.75 7a.5.5 0 01-.928.01l-1.012-2.428a1 1 0 00-.54-.54l-2.427-1.008a.5.5 0 01.008-.927z" /> <path d="M22 10V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h6.93" /> <path d="m22 7-8.97 5.7a2 2 0 01-2.06 0L2 7" />`, opt)
+	return buildSVG(`<path d="M21.317 14.035a.5.5 0 0 1 .649.647l-2.75 7a.5.5 0 0 1-.928.01l-1.012-2.428a1 1 0 0 0-.54-.54l-2.427-1.008a.5.5 0 0 1 .008-.927z" /> <path d="M22 10V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6.93" /> <path d="m22 7-8.97 5.7a2 2 0 0 1-2.06 0L2 7" />`, opt)
 }
 
 // MailX renders the "mail-x" icon.
@@ -34035,7 +34456,7 @@ func Mailbox(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M22 17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9.5C2 7 4 5 6.5 5H18c2.2 0 4 1.8 4 4v8Z" /> <polyline points="15,9 18,9 18,11" /> <path d="M6.5 5C9 5 11 7 11 9.5V17a2 2 0 0 1-2 2" /> <line x1="6" x2="7" y1="10" y2="10" />`, opt)
+	return buildSVG(`<path d="M22 17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9.5C2 7 4 5 6.5 5H18c2.2 0 4 1.8 4 4z" /> <polyline points="15,9 18,9 18,11" /> <path d="M6.5 5C9 5 11 7 11 9.5V17a2 2 0 0 1-2 2" /> <line x1="6" x2="7" y1="10" y2="10" />`, opt)
 }
 
 // Mails renders the "mails" icon.
@@ -34083,7 +34504,7 @@ func Mango(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m17 6 3-3" /> <path d="M7 22a4 4 0 01-2.62-7.023A2 2 0 005 13.383V10a8 8 0 1116 0A12 12 0 019 22z" />`, opt)
+	return buildSVG(`<path d="m17 6 3-3" /> <path d="M7 22a4 4 0 0 1-2.62-7.023A2 2 0 0 0 5 13.383V10a8 8 0 1 1 16 0A12 12 0 0 1 9 22z" />`, opt)
 }
 
 // Map renders the "map" icon.
@@ -34179,7 +34600,7 @@ func MapPinCheck(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M19.43 12.935c.357-.967.57-1.955.57-2.935a8 8 0 0 0-16 0c0 4.993 5.539 10.193 7.399 11.799a1 1 0 0 0 1.202 0 32.197 32.197 0 0 0 .813-.728" /> <circle cx="12" cy="10" r="3" /> <path d="m16 18 2 2 4-4" />`, opt)
+	return buildSVG(`<path d="M19.43 12.935c.357-.967.57-1.955.57-2.935a8 8 0 0 0-16 0c0 4.993 5.539 10.193 7.399 11.799a1 1 0 0 0 1.202 0 32 32 0 0 0 .813-.728" /> <circle cx="12" cy="10" r="3" /> <path d="m16 18 2 2 4-4" />`, opt)
 }
 
 // MapPinCheckInside renders the "map-pin-check-inside" icon.
@@ -34365,7 +34786,7 @@ func MapPinPlus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M19.914 11.105A7.298 7.298 0 0 0 20 10a8 8 0 0 0-16 0c0 4.993 5.539 10.193 7.399 11.799a1 1 0 0 0 1.202 0 32 32 0 0 0 .824-.738" /> <circle cx="12" cy="10" r="3" /> <path d="M16 18h6" /> <path d="M19 15v6" />`, opt)
+	return buildSVG(`<path d="M19.914 11.105A7 7 0 0 0 20 10a8 8 0 0 0-16 0c0 4.993 5.539 10.193 7.399 11.799a1 1 0 0 0 1.202 0 32 32 0 0 0 .824-.738" /> <circle cx="12" cy="10" r="3" /> <path d="M16 18h6" /> <path d="M19 15v6" />`, opt)
 }
 
 // MapPinPlusInside renders the "map-pin-plus-inside" icon.
@@ -34413,7 +34834,7 @@ func MapPinSearch(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M 12.248 21.969 a 1 1 0 0 1 -0.849 -0.17 C 9.539 20.193 4 14.993 4 10 a 8 8 0 0 1 16 0 C 20 10.42 19.961 10.841 19.888 11.262" /> <path d="m22 22-1.88-1.88" /> <circle cx="12" cy="10" r="3" /> <circle cx="18" cy="18" r="3" />`, opt)
+	return buildSVG(`<path d="M12.248 21.969a1 1 0 0 1-.849-.17C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0q-.001.63-.112 1.262" /> <path d="m22 22-1.88-1.88" /> <circle cx="12" cy="10" r="3" /> <circle cx="18" cy="18" r="3" />`, opt)
 }
 
 // MapPinX renders the "map-pin-x" icon.
@@ -34437,7 +34858,7 @@ func MapPinX(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M19.752 11.901A7.78 7.78 0 0 0 20 10a8 8 0 0 0-16 0c0 4.993 5.539 10.193 7.399 11.799a1 1 0 0 0 1.202 0 19 19 0 0 0 .09-.077" /> <circle cx="12" cy="10" r="3" /> <path d="m21.5 15.5-5 5" /> <path d="m21.5 20.5-5-5" />`, opt)
+	return buildSVG(`<path d="M19.752 11.901A7.8 7.8 0 0 0 20 10a8 8 0 0 0-16 0c0 4.993 5.539 10.193 7.399 11.799a1 1 0 0 0 1.202 0l.09-.077" /> <circle cx="12" cy="10" r="3" /> <path d="m21.5 15.5-5 5" /> <path d="m21.5 20.5-5-5" />`, opt)
 }
 
 // MapPinXInside renders the "map-pin-x-inside" icon.
@@ -34485,7 +34906,7 @@ func MapPinned(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 01-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0112 0" /> <path d="M4.474 15h-.197a1 1 0 00-.969.753l-1.097 4.35a1.5 1.5 0 001.444 1.898L20.344 22a1.5 1.5 0 001.446-1.897l-1.098-4.35a1 1 0 00-.969-.753h-.197" /> <circle cx="12" cy="8" r="2" />`, opt)
+	return buildSVG(`<path d="M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 0 1-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0 1 12 0" /> <path d="M4.474 15h-.197a1 1 0 0 0-.969.753l-1.097 4.35a1.5 1.5 0 0 0 1.444 1.898L20.344 22a1.5 1.5 0 0 0 1.446-1.897l-1.098-4.35a1 1 0 0 0-.969-.753h-.197" /> <circle cx="12" cy="8" r="2" />`, opt)
 }
 
 // MapPlus renders the "map-plus" icon.
@@ -35061,7 +35482,7 @@ func MessageCircleDashedCheck(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10.1 2.182a10 10 0 013.8 0" /> <path d="M13.9 21.818a10 10 0 01-3.8 0" /> <path d="M17.609 3.72a10 10 0 012.69 2.7" /> <path d="M2.182 13.9a10 10 0 010-3.8" /> <path d="M20.28 17.61a10 10 0 01-2.7 2.69" /> <path d="M21.818 10.1a10 10 0 010 3.8" /> <path d="M3.721 6.391a10 10 0 012.7-2.69" /> <path d="m6.163 21.117-2.906.85a1 1 0 01-1.236-1.169l.965-2.98" /> <path d="m16 9-5.5 5.5L8 12" />`, opt)
+	return buildSVG(`<path d="M10.1 2.182a10 10 0 0 1 3.8 0" /> <path d="M13.9 21.818a10 10 0 0 1-3.8 0" /> <path d="M17.609 3.72a10 10 0 0 1 2.69 2.7" /> <path d="M2.182 13.9a10 10 0 0 1 0-3.8" /> <path d="M20.28 17.61a10 10 0 0 1-2.7 2.69" /> <path d="M21.818 10.1a10 10 0 0 1 0 3.8" /> <path d="M3.721 6.391a10 10 0 0 1 2.7-2.69" /> <path d="m6.163 21.117-2.906.85a1 1 0 0 1-1.236-1.169l.965-2.98" /> <path d="m16 9-5.5 5.5L8 12" />`, opt)
 }
 
 // MessageCircleExclamationPoint renders the "message-circle-exclamation-point" icon.
@@ -35233,7 +35654,7 @@ func MessageCircleQuestionMark(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> <path d="M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5" /> <path d="M12 17h.01" />`, opt)
+	return buildSVG(`<path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> <path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" /> <path d="M12 17h.01" />`, opt)
 }
 
 // MessageCircleQuestion is an alias for MessageCircleQuestionMark.
@@ -35275,7 +35696,7 @@ func MessageCircleReply(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M2.992 16.342a2 2 0 01.094 1.167l-1.065 3.29a1 1 0 001.236 1.168l3.413-.998a2 2 0 011.099.092 10 10 0 10-4.777-4.719" /> <path d="M8 12h6a2 2 0 012 2v1" /> <path d="m11 15-3-3 3-3" />`, opt)
+	return buildSVG(`<path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> <path d="M8 12h6a2 2 0 0 1 2 2v1" /> <path d="m11 15-3-3 3-3" />`, opt)
 }
 
 // MessageCircleText renders the "message-circle-text" icon.
@@ -35299,7 +35720,7 @@ func MessageCircleText(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3.086 17.509a2 2 0 00-.094-1.167 10 10 0 114.777 4.719 2 2 0 00-1.099-.092l-3.413.998a1 1 0 01-1.236-1.168z" /> <path d="M8 12h9" /> <path d="M8 16h5" /> <path d="M8 8h7" />`, opt)
+	return buildSVG(`<path d="M3.086 17.509a2 2 0 0 0-.094-1.167 10 10 0 1 1 4.777 4.719 2 2 0 0 0-1.099-.092l-3.413.998a1 1 0 0 1-1.236-1.168z" /> <path d="M8 12h9" /> <path d="M8 16h5" /> <path d="M8 8h7" />`, opt)
 }
 
 // MessageCircleX renders the "message-circle-x" icon.
@@ -35687,7 +36108,7 @@ func MessageSquareReply(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M22 17a2 2 0 01-2 2H6.828a2 2 0 00-1.414.586l-2.202 2.202A.7.7 0 012 21.286V5a2 2 0 012-2h16a2 2 0 012 2z" /> <path d="M16 14v-1a2 2 0 00-2-2H8" /> <path d="m11 8-3 3 3 3" />`, opt)
+	return buildSVG(`<path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.7.7 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /> <path d="M16 14v-1a2 2 0 0 0-2-2H8" /> <path d="m11 8-3 3 3 3" />`, opt)
 }
 
 // MessageSquareShare renders the "message-square-share" icon.
@@ -35783,7 +36204,7 @@ func MessagesCircle(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M19.95 10.05a7 7 0 011.412 7.872 1 1 0 00-.058.787l.675 2.089a1 1 0 01-1.236 1.168l-2.155-.631a1 1 0 00-.745.06 7 7 0 01-7.793-1.445" /> <path d="M2.696 12.708a1 1 0 00-.058-.785 7 7 0 113.518 3.473 1 1 0 00-.744-.061l-2.155.63a1 1 0 01-1.236-1.167z" />`, opt)
+	return buildSVG(`<path d="M19.95 10.05a7 7 0 0 1 1.412 7.872 1 1 0 0 0-.058.787l.675 2.089a1 1 0 0 1-1.236 1.168l-2.155-.631a1 1 0 0 0-.745.06 7 7 0 0 1-7.793-1.445" /> <path d="M2.696 12.708a1 1 0 0 0-.058-.785 7 7 0 1 1 3.518 3.473 1 1 0 0 0-.744-.061l-2.155.63a1 1 0 0 1-1.236-1.167z" />`, opt)
 }
 
 // MessagesSquare renders the "messages-square" icon.
@@ -35927,7 +36348,7 @@ func MicSignal(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 17v4" /> <path d="M18 11a6 6 0 00-3-5.197" /> <path d="M2 11a10 10 0 015-8.662" /> <path d="M22 11a10 10 0 00-5-8.662" /> <path d="M6 11a6 6 0 013-5.197" /> <path d="M9 21h6" /> <rect x="10" y="9" width="4" height="8" rx="2" />`, opt)
+	return buildSVG(`<path d="M12 17v4" /> <path d="M18 11a6 6 0 0 0-3-5.197" /> <path d="M2 11a10 10 0 0 1 5-8.662" /> <path d="M22 11a10 10 0 0 0-5-8.662" /> <path d="M6 11a6 6 0 0 1 3-5.197" /> <path d="M9 21h6" /> <rect x="10" y="9" width="4" height="8" rx="2" />`, opt)
 }
 
 // Podcast is an alias for MicSignal.
@@ -35969,7 +36390,7 @@ func MicVocal(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m11 7.601-5.994 8.19a1 1 0 0 0 .1 1.298l.817.818a1 1 0 0 0 1.314.087L15.09 12" /> <path d="M16.5 21.174C15.5 20.5 14.372 20 13 20c-2.058 0-3.928 2.356-6 2-2.072-.356-2.775-3.369-1.5-4.5" /> <circle cx="16" cy="7" r="5" />`, opt)
+	return buildSVG(`<path d="m11 7.601-5.994 8.19a1 1 0 0 0 .1 1.298l.817.818a1 1 0 0 0 1.314.087L15.09 12" /> <path d="M16.5 21.174C15.5 20.5 14.372 20 13 20c-2.058 0-3.928 2.356-6 2s-2.775-3.369-1.5-4.5" /> <circle cx="16" cy="7" r="5" />`, opt)
 }
 
 // Mic2 is an alias for MicVocal.
@@ -36083,7 +36504,7 @@ func MidiPort(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 18h.01" /> <path d="M15 2.458V5a1 1 0 01-1 1h-4a1 1 0 01-1-1V2.458" /> <path d="M16 16h.01" /> <path d="M18 12h.01" /> <path d="M6 12h.01" /> <path d="M8 16h.01" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="M12 18h.01" /> <path d="M15 2.458V5a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1V2.458" /> <path d="M16 16h.01" /> <path d="M18 12h.01" /> <path d="M6 12h.01" /> <path d="M8 16h.01" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // Milestone renders the "milestone" icon.
@@ -36131,7 +36552,7 @@ func Milk(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M8 2h8" /> <path d="M9 2v2.789a4 4 0 0 1-.672 2.219l-.656.984A4 4 0 0 0 7 10.212V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-9.789a4 4 0 0 0-.672-2.219l-.656-.984A4 4 0 0 1 15 4.788V2" /> <path d="M7 15a6.472 6.472 0 0 1 5 0 6.47 6.47 0 0 0 5 0" />`, opt)
+	return buildSVG(`<path d="M8 2h8" /> <path d="M9 2v2.789a4 4 0 0 1-.672 2.219l-.656.984A4 4 0 0 0 7 10.212V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-9.789a4 4 0 0 0-.672-2.219l-.656-.984A4 4 0 0 1 15 4.788V2" /> <path d="M7 15a6.47 6.47 0 0 1 5 0 6.47 6.47 0 0 0 5 0" />`, opt)
 }
 
 // MilkOff renders the "milk-off" icon.
@@ -36155,7 +36576,7 @@ func MilkOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M8 2h8" /> <path d="M9 2v1.343M15 2v2.789a4 4 0 0 0 .672 2.219l.656.984a4 4 0 0 1 .672 2.22v1.131M7.8 7.8l-.128.192A4 4 0 0 0 7 10.212V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-3" /> <path d="M7 15a6.47 6.47 0 0 1 5 0 6.472 6.472 0 0 0 3.435.435" /> <line x1="2" x2="22" y1="2" y2="22" />`, opt)
+	return buildSVG(`<path d="M8 2h8" /> <path d="M9 2v1.343M15 2v2.789a4 4 0 0 0 .672 2.219l.656.984a4 4 0 0 1 .672 2.22v1.131M7.8 7.8l-.128.192A4 4 0 0 0 7 10.212V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-3" /> <path d="M7 15a6.47 6.47 0 0 1 5 0 6.47 6.47 0 0 0 3.435.435" /> <line x1="2" x2="22" y1="2" y2="22" />`, opt)
 }
 
 // Minimize renders the "minimize" icon.
@@ -36323,7 +36744,7 @@ func MonitorActivity(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 17v4" /> <path d="M18 10h-2.315a1 1 0 00-.932.64l-.787 2.034a.5.5 0 01-.932 0l-2.068-5.348a.5.5 0 00-.932 0l-.787 2.035a1 1 0 01-.932.639H6" /> <path d="M8 21h8" /> <rect x="2" y="3" width="20" height="14" rx="2" />`, opt)
+	return buildSVG(`<path d="M12 17v4" /> <path d="M18 10h-2.315a1 1 0 0 0-.932.64l-.787 2.034a.5.5 0 0 1-.932 0l-2.068-5.348a.5.5 0 0 0-.932 0l-.787 2.035a1 1 0 0 1-.932.639H6" /> <path d="M8 21h8" /> <rect x="2" y="3" width="20" height="14" rx="2" />`, opt)
 }
 
 // MonitorCheck renders the "monitor-check" icon.
@@ -36515,7 +36936,7 @@ func MonitorPc(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 15H4a2 2 0 01-2-2V7a2 2 0 012-2h6" /> <path d="M10 19H5" /> <path d="M14 11h8" /> <path d="M14 7h8" /> <path d="M18 17h.01" /> <path d="M9 19v-4" /> <rect x="14" y="3" width="8" height="18" rx="1" />`, opt)
+	return buildSVG(`<path d="M10 15H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6" /> <path d="M10 19H5" /> <path d="M14 11h8" /> <path d="M14 7h8" /> <path d="M18 17h.01" /> <path d="M9 19v-4" /> <rect x="14" y="3" width="8" height="18" rx="1" />`, opt)
 }
 
 // MonitorPlay renders the "monitor-play" icon.
@@ -36563,7 +36984,7 @@ func MonitorSmartphone(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 14v4" /> <path d="M18 5a2 2 0 00-2-2H4a2 2 0 00-2 2v7a2 2 0 002 2h7" /> <path d="M7 18h4" /> <rect x="15" y="9" width="7" height="12" rx="2" />`, opt)
+	return buildSVG(`<path d="M10 14v4" /> <path d="M18 5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h7" /> <path d="M7 18h4" /> <rect x="15" y="9" width="7" height="12" rx="2" />`, opt)
 }
 
 // MonitorSpeaker renders the "monitor-speaker" icon.
@@ -36731,7 +37152,7 @@ func Mop(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 22c2.761 0 5-1.79 5-4-4.42 0-4.08-5-8.5-5a1 1 0 100 9za3 3 0 01-3-3" /> <path d="M12.5 11.5 22 2" /> <path d="m6.98 13.02 2.665-2.664a1.21 1.21 0 011.71 0l2.29 2.288a1.21 1.21 0 010 1.712l-2.088 2.087" />`, opt)
+	return buildSVG(`<path d="M10 22c2.761 0 5-1.79 5-4-4.42 0-4.08-5-8.5-5a1 1 0 1 0 0 9za3 3 0 0 1-3-3" /> <path d="M12.5 11.5 22 2" /> <path d="m6.98 13.02 2.665-2.664a1.21 1.21 0 0 1 1.71 0l2.29 2.288a1.21 1.21 0 0 1 0 1.712l-2.088 2.087" />`, opt)
 }
 
 // MopSparkles renders the "mop-sparkles" icon.
@@ -36755,7 +37176,7 @@ func MopSparkles(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 22a3 3 0 01-3-3" /> <path d="M10 22c2.761 0 5-1.79 5-4-4.42 0-4.08-5-8.5-5a4.501 4.501 0 000 9z" /> <path d="M10 3H8" /> <path d="M12.5 11.5 22 2" /> <path d="M20 13v4" /> <path d="M22 15h-4" /> <path d="M4 5v4" /> <path d="M6 7H2" /> <path d="m6.98 13.02 2.665-2.664a1.21 1.21 0 011.71 0l2.29 2.288a1.21 1.21 0 010 1.712l-2.088 2.087" /> <path d="M9 2v2" />`, opt)
+	return buildSVG(`<path d="M10 22a3 3 0 0 1-3-3" /> <path d="M10 22c2.761 0 5-1.79 5-4-4.42 0-4.08-5-8.5-5a4.501 4.501 0 0 0 0 9z" /> <path d="M10 3H8" /> <path d="M12.5 11.5 22 2" /> <path d="M20 13v4" /> <path d="M22 15h-4" /> <path d="M4 5v4" /> <path d="M6 7H2" /> <path d="m6.98 13.02 2.665-2.664a1.21 1.21 0 0 1 1.71 0l2.29 2.288a1.21 1.21 0 0 1 0 1.712l-2.088 2.087" /> <path d="M9 2v2" />`, opt)
 }
 
 // Moped renders the "moped" icon.
@@ -36803,7 +37224,7 @@ func Mosque(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12.268 2a2 2 0 003.465 2" /> <path d="M14 5 L14 8" /> <path d="M16 22v-3a2 2 0 00-4 0v3" /> <path d="M21 13c-.662-1.497-1.666-2.753-2.9-3.63C16.825 8.47 15.422 8 14 8s-2.826.47-4.1 1.37C8.668 10.248 7.663 11.504 7 13z" /> <path d="M3 9h4" /> <path d="M7 22V6a5 5 0 00-2-4 5 5 0 00-2 4v14a2 2 0 002 2h14a2 2 0 002-2v-7" />`, opt)
+	return buildSVG(`<path d="M12.268 2a2 2 0 0 0 3.465 2" /> <path d="M14 5v3" /> <path d="M16 22v-3a2 2 0 0 0-4 0v3" /> <path d="M21 13c-.662-1.497-1.666-2.753-2.9-3.63C16.825 8.47 15.422 8 14 8s-2.826.47-4.1 1.37C8.668 10.248 7.663 11.504 7 13z" /> <path d="M3 9h4" /> <path d="M7 22V6a5 5 0 0 0-2-4 5 5 0 0 0-2 4v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" />`, opt)
 }
 
 // Motorbike renders the "motorbike" icon.
@@ -36875,7 +37296,7 @@ func Mountain(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m8 3 4 8 5-5 5 15H2L8 3z" />`, opt)
+	return buildSVG(`<path d="m8 3 4 8 5-5 5 15H2z" />`, opt)
 }
 
 // MountainSnow renders the "mountain-snow" icon.
@@ -36899,7 +37320,7 @@ func MountainSnow(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m8 3 4 8 5-5 5 15H2L8 3z" /> <path d="M4.14 15.08c2.62-1.57 5.24-1.43 7.86.42 2.74 1.94 5.49 2 8.23.19" />`, opt)
+	return buildSVG(`<path d="m8 3 4 8 5-5 5 15H2z" /> <path d="M4.14 15.08q3.93-2.355 7.86.42c2.74 1.94 5.49 2 8.23.19" />`, opt)
 }
 
 // Mouse renders the "mouse" icon.
@@ -36995,7 +37416,7 @@ func MousePointer(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12.586 12.586 19 19" /> <path d="M3.688 3.037a.497.497 0 0 0-.651.651l6.5 15.999a.501.501 0 0 0 .947-.062l1.569-6.083a2 2 0 0 1 1.448-1.479l6.124-1.579a.5.5 0 0 0 .063-.947z" />`, opt)
+	return buildSVG(`<path d="M12.79 14.52a3 3 0 0 1 1.73-1.73l4.98-1.92a1 1 0 0 0-.13-1.8l-15-6a1 1 0 0 0-1.3 1.3l6 15a1 1 0 0 0 1.86-.01z" /> <path d="M13.47 13.47 21 21" />`, opt)
 }
 
 // MousePointer2 renders the "mouse-pointer-2" icon.
@@ -37019,7 +37440,7 @@ func MousePointer2(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M4.037 4.688a.495.495 0 0 1 .651-.651l16 6.5a.5.5 0 0 1-.063.947l-6.124 1.58a2 2 0 0 0-1.438 1.435l-1.579 6.126a.5.5 0 0 1-.947.063z" />`, opt)
+	return buildSVG(`<path d="M13.97 15.76a3 3 0 0 1 1.8-1.8l5.71-2.08a1 1 0 0 0-.1-1.8l-17-7a1 1 0 0 0-1.3 1.3l7 17a1 1 0 0 0 1.86-.04z" />`, opt)
 }
 
 // MousePointer2Off renders the "mouse-pointer-2-off" icon.
@@ -37043,7 +37464,7 @@ func MousePointer2Off(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m15.55 8.45 5.138 2.087a.5.5 0 0 1-.063.947l-6.124 1.58a2 2 0 0 0-1.438 1.435l-1.579 6.126a.5.5 0 0 1-.947.063L8.45 15.551" /> <path d="M22 2 2 22" /> <path d="m6.816 11.528-2.779-6.84a.495.495 0 0 1 .651-.651l6.84 2.779" />`, opt)
+	return buildSVG(`<path d="M12.1 6.25 4.38 3.07a1 1 0 0 0-1.3 1.31l3.17 7.71" /> <path d="M22 2 2 22" /> <path d="m7.9 16.1 2.17 5.28a1 1 0 0 0 1.87-.04l2.03-5.58a3 3 0 0 1 1.8-1.8l5.71-2.08a1 1 0 0 0-.1-1.8L16.1 7.9" />`, opt)
 }
 
 // MousePointerBan renders the "mouse-pointer-ban" icon.
@@ -37139,7 +37560,7 @@ func Mouth(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M2 12a50.5 50.5 0 0020 0 1 1 0 00-1-1" /> <path d="M2.457 11.159a1 1 0 00-.307 1.369 11.59 11.59 0 0019.7 0 1 1 0 00-.308-1.368c-2.426-1.568-3.65-2.284-5.479-3.644a2.6 2.6 0 00-3.373.208 1 1 0 01-1.38 0 2.62 2.62 0 00-3.373-.208c-1.83 1.36-3.053 2.076-5.48 3.643" />`, opt)
+	return buildSVG(`<path d="M2 12a50.5 50.5 0 0 0 20 0 1 1 0 0 0-1-1" /> <path d="M2.457 11.159a1 1 0 0 0-.307 1.369 11.59 11.59 0 0 0 19.7 0 1 1 0 0 0-.308-1.368c-2.426-1.568-3.65-2.284-5.479-3.644a2.6 2.6 0 0 0-3.373.208 1 1 0 0 1-1.38 0 2.62 2.62 0 0 0-3.373-.208c-1.83 1.36-3.053 2.076-5.48 3.643" />`, opt)
 }
 
 // MouthOff renders the "mouth-off" icon.
@@ -37163,7 +37584,7 @@ func MouthOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M13.074 7.417a2.6 2.6 0 012.989.099c1.829 1.36 3.053 2.076 5.479 3.644a1 1 0 01.308 1.368 11.6 11.6 0 01-1.617 2.05" /> <path d="M2 12a50.5 50.5 0 0010.99.99" /> <path d="m2 2 20 20" /> <path d="M21 11a1 1 0 011 1 51 51 0 01-3.734.61" /> <path d="M7.695 7.695c-1.7 1.247-2.92 1.967-5.238 3.464a1 1 0 00-.307 1.369 11.6 11.6 0 0014.766 4.388" />`, opt)
+	return buildSVG(`<path d="M13.074 7.417a2.6 2.6 0 0 1 2.989.099c1.829 1.36 3.053 2.076 5.479 3.644a1 1 0 0 1 .308 1.368 11.6 11.6 0 0 1-1.617 2.05" /> <path d="M2 12a50.5 50.5 0 0 0 10.99.99" /> <path d="m2 2 20 20" /> <path d="M21 11a1 1 0 0 1 1 1 51 51 0 0 1-3.734.61" /> <path d="M7.695 7.695c-1.7 1.247-2.92 1.967-5.238 3.464a1 1 0 0 0-.307 1.369 11.6 11.6 0 0 0 14.766 4.388" />`, opt)
 }
 
 // Move renders the "move" icon.
@@ -37301,7 +37722,7 @@ func MoveDown(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M8 18L12 22L16 18" /> <path d="M12 2V22" />`, opt)
+	return buildSVG(`<path d="m8 18 4 4 4-4" /> <path d="M12 2v20" />`, opt)
 }
 
 // MoveDownLeft renders the "move-down-left" icon.
@@ -37325,7 +37746,7 @@ func MoveDownLeft(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 19H5V13" /> <path d="M19 5L5 19" />`, opt)
+	return buildSVG(`<path d="M11 19H5v-6" /> <path d="M19 5 5 19" />`, opt)
 }
 
 // MoveDownRight renders the "move-down-right" icon.
@@ -37349,7 +37770,7 @@ func MoveDownRight(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M19 13V19H13" /> <path d="M5 5L19 19" />`, opt)
+	return buildSVG(`<path d="M19 13v6h-6" /> <path d="m5 5 14 14" />`, opt)
 }
 
 // MoveHorizontal renders the "move-horizontal" icon.
@@ -37397,7 +37818,7 @@ func MoveLeft(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M6 8L2 12L6 16" /> <path d="M2 12H22" />`, opt)
+	return buildSVG(`<path d="m6 8-4 4 4 4" /> <path d="M2 12h20" />`, opt)
 }
 
 // MoveRight renders the "move-right" icon.
@@ -37421,7 +37842,7 @@ func MoveRight(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M18 8L22 12L18 16" /> <path d="M2 12H22" />`, opt)
+	return buildSVG(`<path d="m18 8 4 4-4 4" /> <path d="M2 12h20" />`, opt)
 }
 
 // MoveUp renders the "move-up" icon.
@@ -37445,7 +37866,7 @@ func MoveUp(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M8 6L12 2L16 6" /> <path d="M12 2V22" />`, opt)
+	return buildSVG(`<path d="m8 6 4-4 4 4" /> <path d="M12 2v20" />`, opt)
 }
 
 // MoveUpLeft renders the "move-up-left" icon.
@@ -37469,7 +37890,7 @@ func MoveUpLeft(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M5 11V5H11" /> <path d="M5 5L19 19" />`, opt)
+	return buildSVG(`<path d="M5 11V5h6" /> <path d="m5 5 14 14" />`, opt)
 }
 
 // MoveUpRight renders the "move-up-right" icon.
@@ -37493,7 +37914,7 @@ func MoveUpRight(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M13 5H19V11" /> <path d="M19 5L5 19" />`, opt)
+	return buildSVG(`<path d="M13 5h6v6" /> <path d="M19 5 5 19" />`, opt)
 }
 
 // MoveVertical renders the "move-vertical" icon.
@@ -37541,55 +37962,7 @@ func Navigation(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<polygon points="3 11 22 2 13 21 11 13 3 11" />`, opt)
-}
-
-// Navigation2 renders the "navigation-2" icon.
-//
-// Usage in templates:
-//
-//	{{ lucide "navigation-2" }}
-//
-// Direct usage in Go:
-//
-//	lucide.Navigation2()
-//	lucide.Navigation2(lucide.Options{Size: 32, Class: "my-icon"})
-func Navigation2(opts ...Options) template.HTML {
-	opt := Options{Size: 24, StrokeWidth: 2}
-	if len(opts) > 0 {
-		opt = opts[0]
-		if opt.Size == 0 {
-			opt.Size = 24
-		}
-		if opt.StrokeWidth == 0 {
-			opt.StrokeWidth = 2
-		}
-	}
-	return buildSVG(`<polygon points="12 2 19 21 12 17 5 21 12 2" />`, opt)
-}
-
-// Navigation2Off renders the "navigation-2-off" icon.
-//
-// Usage in templates:
-//
-//	{{ lucide "navigation-2-off" }}
-//
-// Direct usage in Go:
-//
-//	lucide.Navigation2Off()
-//	lucide.Navigation2Off(lucide.Options{Size: 32, Class: "my-icon"})
-func Navigation2Off(opts ...Options) template.HTML {
-	opt := Options{Size: 24, StrokeWidth: 2}
-	if len(opts) > 0 {
-		opt = opts[0]
-		if opt.Size == 0 {
-			opt.Size = 24
-		}
-		if opt.StrokeWidth == 0 {
-			opt.StrokeWidth = 2
-		}
-	}
-	return buildSVG(`<path d="M9.31 9.31 5 21l7-4 7 4-1.17-3.17" /> <path d="M14.53 8.88 12 2l-1.17 3.17" /> <line x1="2" x2="22" y1="2" y2="22" />`, opt)
+	return buildSVG(`<path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" />`, opt)
 }
 
 // NavigationOff renders the "navigation-off" icon.
@@ -37613,7 +37986,91 @@ func NavigationOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M8.43 8.43 3 11l8 2 2 8 2.57-5.43" /> <path d="M17.39 11.73 22 2l-9.73 4.61" /> <line x1="2" x2="22" y1="2" y2="22" />`, opt)
+	return buildSVG(`<path d="m11.9 6.25 7.72-3.18a1 1 0 0 1 1.3 1.31l-3.17 7.71" /> <path d="m16.1 16.1-2.17 5.28a1 1 0 0 1-1.87-.04l-2.03-5.58a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8L7.9 7.9" /> <path d="m2 2 20 20" />`, opt)
+}
+
+// NavigationVertical renders the "navigation-vertical" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "navigation-vertical" }}
+//
+// Direct usage in Go:
+//
+//	lucide.NavigationVertical()
+//	lucide.NavigationVertical(lucide.Options{Size: 32, Class: "my-icon"})
+func NavigationVertical(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M5.43 20.9a1 1 0 0 1-1.36-1.28l7-17a1 1 0 0 1 1.85 0l7 17a1 1 0 0 1-1.35 1.28l-5.28-2.5a3 3 0 0 0-2.58 0z" />`, opt)
+}
+
+// Navigation2 is an alias for NavigationVertical.
+//
+// Deprecated: This icon name is deprecated and will be removed in a future version.
+// Reason: alias.name
+// Please use NavigationVertical instead.
+//
+// Usage in templates:
+//
+//	{{ lucide "navigation-2" }}
+//
+// Direct usage in Go:
+//
+//	lucide.Navigation2()
+//	lucide.Navigation2(lucide.Options{Size: 32, Class: "my-icon"})
+func Navigation2(opts ...Options) template.HTML {
+	return NavigationVertical(opts...)
+}
+
+// NavigationVerticalOff renders the "navigation-vertical-off" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "navigation-vertical-off" }}
+//
+// Direct usage in Go:
+//
+//	lucide.NavigationVerticalOff()
+//	lucide.NavigationVerticalOff(lucide.Options{Size: 32, Class: "my-icon"})
+func NavigationVerticalOff(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="m10.26 4.6.81-1.98a1 1 0 0 1 1.86 0l3.25 7.9" /> <path d="m2 2 20 20" /> <path d="M20 19.97a1 1 0 0 1-1.43.93l-5.28-2.5a3 3 0 0 0-2.58 0l-5.28 2.5a1 1 0 0 1-1.36-1.28L8.61 8.61" />`, opt)
+}
+
+// Navigation2Off is an alias for NavigationVerticalOff.
+//
+// Deprecated: This icon name is deprecated and will be removed in a future version.
+// Reason: alias.name
+// Please use NavigationVerticalOff instead.
+//
+// Usage in templates:
+//
+//	{{ lucide "navigation-2-off" }}
+//
+// Direct usage in Go:
+//
+//	lucide.Navigation2Off()
+//	lucide.Navigation2Off(lucide.Options{Size: 32, Class: "my-icon"})
+func Navigation2Off(opts ...Options) template.HTML {
+	return NavigationVerticalOff(opts...)
 }
 
 // NepaliRupee renders the "nepali-rupee" icon.
@@ -37733,7 +38190,7 @@ func NigerianNaira(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M4 10h16" /> <path d="M4 14h16" /> <path d="M6 20V4.25a.25.25 0 01.455-.143l11.09 15.786a.25.25 0 00.455-.144V4" />`, opt)
+	return buildSVG(`<path d="M4 10h16" /> <path d="M4 14h16" /> <path d="M6 20V4.25a.25.25 0 0 1 .455-.143l11.09 15.786a.25.25 0 0 0 .455-.144V4" />`, opt)
 }
 
 // NonBinary renders the "non-binary" icon.
@@ -37949,7 +38406,7 @@ func Numbers(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m10 4 2.6-1.95a.25.25 0 01.4.2V10" /> <path d="M16 14.535A4 4 0 0118 14a2 2 0 010 4 2 2 0 010 4 4 4 0 01-2-.535" /> <path d="M8 22H4.5a.5.5 0 01-.5-.5c0-2.68 4-2.932 4-5.5a2 2 0 00-2-2 2.5 2.5 0 00-2 1" />`, opt)
+	return buildSVG(`<path d="m10 4 2.6-1.95a.25.25 0 0 1 .4.2V10" /> <path d="M16 14.535A4 4 0 0 1 18 14a2 2 0 0 1 0 4 2 2 0 0 1 0 4 4 4 0 0 1-2-.535" /> <path d="M8 22H4.5a.5.5 0 0 1-.5-.5c0-2.68 4-2.932 4-5.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1" />`, opt)
 }
 
 // Nut renders the "nut" icon.
@@ -37973,7 +38430,7 @@ func Nut(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M16.847 5.847 20 9a7.23 7.23 0 011.551 7.516C21.241 17.352 21 17.932 21 19v1a1 1 0 01-1 1h-1c-1.069 0-1.648.242-2.485.552A7.2 7.2 0 019.002 20l-3.155-3.153" /> <path d="M18.21 5.43c-1.71.69-5.07 1.07-6.71 1.07.46 1.38.91 2.74.61 4.88a.88.88 0 01-.73.74c-1.78.28-3.54-.17-4.88-.62 0 1.64-.38 5-1.07 6.71-.21.52-.82.55-1.17.12A10 10 0 0118.33 4.26c.43.35.4.97-.12 1.17" /> <path d="M4.93 4.93 3 3a.7.7 0 010-1" />`, opt)
+	return buildSVG(`<path d="M16.847 5.847 20 9a7.23 7.23 0 0 1 1.551 7.516C21.241 17.352 21 17.932 21 19v1a1 1 0 0 1-1 1h-1c-1.069 0-1.648.242-2.485.552A7.2 7.2 0 0 1 9.002 20l-3.155-3.153" /> <path d="M18.21 5.43c-1.71.69-5.07 1.07-6.71 1.07.46 1.38.91 2.74.61 4.88a.88.88 0 0 1-.73.74c-1.78.28-3.54-.17-4.88-.62 0 1.64-.38 5-1.07 6.71-.21.52-.82.55-1.17.12A10 10 0 0 1 18.33 4.26c.43.35.4.97-.12 1.17" /> <path d="M4.93 4.93 3 3a.7.7 0 0 1 0-1" />`, opt)
 }
 
 // NutOff renders the "nut-off" icon.
@@ -37997,7 +38454,7 @@ func NutOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11.868 11.868a.88.88 0 01-.488.252c-1.78.28-3.54-.17-4.88-.62 0 1.272-.229 3.578-.653 5.347a10 10 0 01-.417 1.363c-.21.52-.82.55-1.17.12a10 10 0 01.677-13.393" /> <path d="M12.14 6.485a27.4 27.4 0 004.707-.638L20 9a7.23 7.23 0 011.706 7.05" /> <path d="m2 2 20 20" /> <path d="M20.707 20.707A1 1 0 0120 21h-1c-1.069 0-1.648.242-2.485.552A7.2 7.2 0 019.002 20l-3.155-3.153" /> <path d="M8.356 2.7a10 10 0 019.974 1.56c.43.35.4.97-.12 1.17a10 10 0 01-1.363.417" />`, opt)
+	return buildSVG(`<path d="M11.868 11.868a.88.88 0 0 1-.488.252c-1.78.28-3.54-.17-4.88-.62 0 1.272-.229 3.578-.653 5.347a10 10 0 0 1-.417 1.363c-.21.52-.82.55-1.17.12a10 10 0 0 1 .677-13.393" /> <path d="M12.14 6.485a27.4 27.4 0 0 0 4.707-.638L20 9a7.23 7.23 0 0 1 1.706 7.05" /> <path d="m2 2 20 20" /> <path d="M20.707 20.707A1 1 0 0 1 20 21h-1c-1.069 0-1.648.242-2.485.552A7.2 7.2 0 0 1 9.002 20l-3.155-3.153" /> <path d="M8.356 2.7a10 10 0 0 1 9.974 1.56c.43.35.4.97-.12 1.17a10 10 0 0 1-1.363.417" />`, opt)
 }
 
 // Octagon renders the "octagon" icon.
@@ -38377,7 +38834,7 @@ func PackageArrowBendUpLeft(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 15.343V12l8.71-5" /> <path d="m17 22-3-3 3-3" /> <path d="M21 15V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4" /> <path d="M22 22v-1a2 2 0 00-2-2h-6" /> <path d="M3.29 7 12 12" /> <path d="m7.5 4.27 9 5.15" />`, opt)
+	return buildSVG(`<path d="M12 15.343V12l8.71-5" /> <path d="m17 22-3-3 3-3" /> <path d="M21 15V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4" /> <path d="M22 22v-1a2 2 0 0 0-2-2h-6" /> <path d="M3.29 7 12 12" /> <path d="m7.5 4.27 9 5.15" />`, opt)
 }
 
 // PackageCheck renders the "package-check" icon.
@@ -38449,7 +38906,7 @@ func PackageOpen(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 22v-9" /> <path d="M15.17 2.21a1.67 1.67 0 0 1 1.63 0L21 4.57a1.93 1.93 0 0 1 0 3.36L8.82 14.79a1.655 1.655 0 0 1-1.64 0L3 12.43a1.93 1.93 0 0 1 0-3.36z" /> <path d="M20 13v3.87a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V13" /> <path d="M21 12.43a1.93 1.93 0 0 0 0-3.36L8.83 2.2a1.64 1.64 0 0 0-1.63 0L3 4.57a1.93 1.93 0 0 0 0 3.36l12.18 6.86a1.636 1.636 0 0 0 1.63 0z" />`, opt)
+	return buildSVG(`<path d="M12 22v-9" /> <path d="M15.17 2.21a1.67 1.67 0 0 1 1.63 0L21 4.57a1.93 1.93 0 0 1 0 3.36L8.82 14.79a1.66 1.66 0 0 1-1.64 0L3 12.43a1.93 1.93 0 0 1 0-3.36z" /> <path d="M20 13v3.87a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V13" /> <path d="M21 12.43a1.93 1.93 0 0 0 0-3.36L8.83 2.2a1.64 1.64 0 0 0-1.63 0L3 4.57a1.93 1.93 0 0 0 0 3.36l12.18 6.86a1.64 1.64 0 0 0 1.63 0z" />`, opt)
 }
 
 // PackagePen renders the "package-pen" icon.
@@ -38521,7 +38978,7 @@ func PackageQuestionMark(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 22V12l8.71-5" /> <path d="M21 10.342V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2.33-1.332" /> <path d="M3.29 7 12 12" /> <path d="m7.5 4.27 9 5.15" /> <path d="M19 18.5c.5-1 2-1 2-2.5a2 2 0 00-2-2 2.5 2.5 0 00-2 1" /> <path d="M19 22h.01" />`, opt)
+	return buildSVG(`<path d="M12 22V12l8.71-5" /> <path d="M21 10.342V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2.33-1.332" /> <path d="M3.29 7 12 12" /> <path d="m7.5 4.27 9 5.15" /> <path d="M19 18.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1" /> <path d="M19 22h.01" />`, opt)
 }
 
 // PackageSearch renders the "package-search" icon.
@@ -39427,7 +39884,7 @@ func PaperBag(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M5.364 3.848C4 6 3 9.652 3 12.652V19a2 2 0 002 2h14a2 2 0 002-2v-5c0-2.334-1.816-4.668-2.622-7.002" /> <path d="M7 3h11.379a2 2 0 011.789 1.106l.723 1.447A1 1 0 0119.997 7h-8.525a2 2 0 01-1.789-1.106L8.79 4.105a2 2 0 10-3.579 1.789l2.261 4.522A5 5 0 018 12.652V21" />`, opt)
+	return buildSVG(`<path d="M5.364 3.848C4 6 3 9.652 3 12.652V19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5c0-2.334-1.816-4.668-2.622-7.002" /> <path d="M7 3h11.379a2 2 0 0 1 1.789 1.106l.723 1.447A1 1 0 0 1 19.997 7h-8.525a2 2 0 0 1-1.789-1.106L8.79 4.105a2 2 0 1 0-3.579 1.789l2.261 4.522A5 5 0 0 1 8 12.652V21" />`, opt)
 }
 
 // Paperclip renders the "paperclip" icon.
@@ -39571,7 +40028,7 @@ func PartyPopper(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 2.015a3 3 0 01.836 3.216" /> <path d="M14.53 8.849c0-.798.37-1.596 1.755-1.596 1.126 0 1.855-.515 1.855-1.684C18.153 2.948 20.6 2 22 2" /> <path d="M15 2h.01" /> <path d="M21 16h.01" /> <path d="M22 11.764a3 3 0 00-4.246.247" /> <path d="M22 7h.01" /> <path d="M3.828 15.828 8.13 20.13" /> <path d="m5.46 11.462 7.001 7" /> <path d="M6 3h.01" /> <path d="M6.591 8.465a1 1 0 011.585-.249l7.595 7.454a1 1 0 01-.341 1.646l-12.134 4.68A1 1 0 012 20.713L6.54 8.579z" />`, opt)
+	return buildSVG(`<path d="M10 2.015a3 3 0 0 1 .836 3.216" /> <path d="M14.53 8.849c0-.798.37-1.596 1.755-1.596 1.126 0 1.855-.515 1.855-1.684C18.153 2.948 20.6 2 22 2" /> <path d="M15 2h.01" /> <path d="M21 16h.01" /> <path d="M22 11.764a3 3 0 0 0-4.246.247" /> <path d="M22 7h.01" /> <path d="M3.828 15.828 8.13 20.13" /> <path d="m5.46 11.462 7.001 7" /> <path d="M6 3h.01" /> <path d="M6.591 8.465a1 1 0 0 1 1.585-.249l7.595 7.454a1 1 0 0 1-.341 1.646l-12.134 4.68A1 1 0 0 1 2 20.713L6.54 8.579z" />`, opt)
 }
 
 // Pause renders the "pause" icon.
@@ -39619,7 +40076,7 @@ func PawPrint(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<circle cx="11" cy="4" r="2" /> <circle cx="18" cy="8" r="2" /> <circle cx="20" cy="16" r="2" /> <path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z" />`, opt)
+	return buildSVG(`<circle cx="11" cy="4" r="2" /> <circle cx="18" cy="8" r="2" /> <circle cx="20" cy="16" r="2" /> <path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045q-.64-2.065-2.7-2.705A3.5 3.5 0 0 1 5.5 10Z" />`, opt)
 }
 
 // PcCase renders the "pc-case" icon.
@@ -39775,7 +40232,7 @@ func PenTool(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m18 13-.654-4.736a4 4 0 00-2.756-3.266l-9.163-2.9a2 2 0 00-2.017.493l-.82.819a2 2 0 00-.492 2.017l2.9 9.163a4 4 0 003.266 2.756L13 18" /> <path d="M18.648 12.352a1.205 1.205 0 011.704 0l1.296 1.296a1.205 1.205 0 010 1.704l-6.296 6.296a1.205 1.205 0 01-1.704 0l-1.296-1.296a1.205 1.205 0 010-1.704z" /> <path d="m3 3 6.586 6.586" /> <circle cx="11" cy="11" r="2" />`, opt)
+	return buildSVG(`<path d="m18 13-.654-4.736a4 4 0 0 0-2.756-3.266l-9.163-2.9a2 2 0 0 0-2.017.493l-.82.819a2 2 0 0 0-.492 2.017l2.9 9.163a4 4 0 0 0 3.266 2.756L13 18" /> <path d="M18.648 12.352a1.205 1.205 0 0 1 1.704 0l1.296 1.296a1.205 1.205 0 0 1 0 1.704l-6.296 6.296a1.205 1.205 0 0 1-1.704 0l-1.296-1.296a1.205 1.205 0 0 1 0-1.704z" /> <path d="m3 3 6.586 6.586" /> <circle cx="11" cy="11" r="2" />`, opt)
 }
 
 // Pencil renders the "pencil" icon.
@@ -39967,20 +40424,20 @@ func PerfumeBottle(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M 5 22 H 11.072" /> <path d="M15 5 C 23 4 23.328 12.676 20 14.536" /> <path d="M15.802 10.308 C 14.776 9.465 14 8.496 14 7" /> <path d="M2 2h.01" /> <path d="M2 7h.01" /> <path d="M5 4.5h.01" /> <path d="M8.127 22 A 8 8 0 0 1 4 15 3 3 0 0 1 4.879 12.879C 6.879 10.879 10 10 10 7" /> <circle cx="18" cy="18" r="4" /> <rect x="9" y="2" width="6" height="5" rx="1" />`, opt)
+	return buildSVG(`<path d="M5 22h6.072" /> <path d="M15 5c8-1 8.328 7.676 5 9.536" /> <path d="M15.802 10.308C14.776 9.465 14 8.496 14 7" /> <path d="M2 2h.01" /> <path d="M2 7h.01" /> <path d="M5 4.5h.01" /> <path d="M8.127 22A8 8 0 0 1 4 15a3 3 0 0 1 .879-2.121C6.879 10.879 10 10 10 7" /> <circle cx="18" cy="18" r="4" /> <rect x="9" y="2" width="6" height="5" rx="1" />`, opt)
 }
 
-// PersonStanding renders the "person-standing" icon.
+// Person renders the "person" icon.
 //
 // Usage in templates:
 //
-//	{{ lucide "person-standing" }}
+//	{{ lucide "person" }}
 //
 // Direct usage in Go:
 //
-//	lucide.PersonStanding()
-//	lucide.PersonStanding(lucide.Options{Size: 32, Class: "my-icon"})
-func PersonStanding(opts ...Options) template.HTML {
+//	lucide.Person()
+//	lucide.Person(lucide.Options{Size: 32, Class: "my-icon"})
+func Person(opts ...Options) template.HTML {
 	opt := Options{Size: 24, StrokeWidth: 2}
 	if len(opts) > 0 {
 		opt = opts[0]
@@ -39991,7 +40448,373 @@ func PersonStanding(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<circle cx="12" cy="5" r="1" /> <path d="m9 20 3-6 3 6" /> <path d="m6 8 6 2 6-2" /> <path d="M12 10v4" />`, opt)
+	return buildSVG(`<path d="M12 8v6" /> <path d="m15 21-.578-1.734A26.6 26.6 0 0 0 12 14a26.6 26.6 0 0 0-2.422 5.266L9 21" /> <path d="M7 13s2.415-5 5-5 5 5 5 5" /> <circle cx="12" cy="4" r="1" fill="currentColor" />`, opt)
+}
+
+// PersonArmsSpread renders the "person-arms-spread" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "person-arms-spread" }}
+//
+// Direct usage in Go:
+//
+//	lucide.PersonArmsSpread()
+//	lucide.PersonArmsSpread(lucide.Options{Size: 32, Class: "my-icon"})
+func PersonArmsSpread(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M12 8v6" /> <path d="m16 21-.59-1.27A32.6 32.6 0 0 0 12 14a32.6 32.6 0 0 0-3.41 5.73L8 21" /> <path d="M5 6s3.5 2 7 2 7-2 7-2" /> <circle cx="12" cy="4" r="1" fill="currentColor" />`, opt)
+}
+
+// PersonStanding is an alias for PersonArmsSpread.
+//
+// Deprecated: This icon name is deprecated and will be removed in a future version.
+// Reason: alias.name
+// Please use PersonArmsSpread instead.
+//
+// Usage in templates:
+//
+//	{{ lucide "person-standing" }}
+//
+// Direct usage in Go:
+//
+//	lucide.PersonStanding()
+//	lucide.PersonStanding(lucide.Options{Size: 32, Class: "my-icon"})
+func PersonStanding(opts ...Options) template.HTML {
+	return PersonArmsSpread(opts...)
+}
+
+// PersonCycling renders the "person-cycling" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "person-cycling" }}
+//
+// Direct usage in Go:
+//
+//	lucide.PersonCycling()
+//	lucide.PersonCycling(lucide.Options{Size: 32, Class: "my-icon"})
+func PersonCycling(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M12 17.5v-2.672a2 2 0 0 0-.586-1.414l-2.006-2.006a.5.5 0 0 1 .053-.754l3.116-2.337a.5.5 0 0 1 .716.123l1.113 1.67a2 2 0 0 0 1.664.89H17" /> <circle cx="16" cy="5" r="1" fill="currentColor" /> <circle cx="18.5" cy="17.5" r="3.5" /> <circle cx="5.5" cy="17.5" r="3.5" />`, opt)
+}
+
+// Bike is an alias for PersonCycling.
+//
+// Deprecated: This icon name is deprecated and will be removed in a future version.
+// Reason: alias.name
+// Please use PersonCycling instead.
+//
+// Usage in templates:
+//
+//	{{ lucide "bike" }}
+//
+// Direct usage in Go:
+//
+//	lucide.Bike()
+//	lucide.Bike(lucide.Options{Size: 32, Class: "my-icon"})
+func Bike(opts ...Options) template.HTML {
+	return PersonCycling(opts...)
+}
+
+// PersonEllipse renders the "person-ellipse" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "person-ellipse" }}
+//
+// Direct usage in Go:
+//
+//	lucide.PersonEllipse()
+//	lucide.PersonEllipse(lucide.Options{Size: 32, Class: "my-icon"})
+func PersonEllipse(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M12 7v5.077" /> <path d="m14 18-.097-.679A13.6 13.6 0 0 0 12 12.077a13.6 13.6 0 0 0-1.903 5.244L10 18" /> <path d="M6.43 14.678C3.758 15.396 2 16.616 2 18c0 2.21 4.477 4 10 4s10-1.79 10-4c0-1.384-1.758-2.604-4.43-3.322" /> <path d="M8 11s1.932-4 4-4 4 4 4 4" /> <circle cx="12" cy="3" r="1" fill="currentColor" />`, opt)
+}
+
+// PersonHeight renders the "person-height" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "person-height" }}
+//
+// Direct usage in Go:
+//
+//	lucide.PersonHeight()
+//	lucide.PersonHeight(lucide.Options{Size: 32, Class: "my-icon"})
+func PersonHeight(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="m11 21-.578-1.734A26.6 26.6 0 0 0 8 14a26.6 26.6 0 0 0-2.422 5.266L5 21" /> <path d="M21 12h-4" /> <path d="M21 16h-2" /> <path d="M21 20h-4" /> <path d="M21 4h-4" /> <path d="M21 8h-2" /> <path d="M3 13s2.415-5 5-5 5 5 5 5" /> <path d="M8 8v6" /> <circle cx="8" cy="4" r="1" fill="currentColor" />`, opt)
+}
+
+// PersonRunning renders the "person-running" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "person-running" }}
+//
+// Direct usage in Go:
+//
+//	lucide.PersonRunning()
+//	lucide.PersonRunning(lucide.Options{Size: 32, Class: "my-icon"})
+func PersonRunning(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M14 21v-3.599a2 2 0 0 0-.857-1.64l-1.886-1.314a2 2 0 0 1-.74-2.317L12 8" /> <path d="M19 11h-2.173a1 1 0 0 1-.835-.45L14.904 8.9a2 2 0 0 0-1.67-.9H9.597a2 2 0 0 0-1.485.66L6 11" /> <path d="M4 19h2.354a2 2 0 0 0 1.725-.988l.58-.988" /> <circle cx="13" cy="4" r="1" fill="currentColor" />`, opt)
+}
+
+// PersonSitting renders the "person-sitting" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "person-sitting" }}
+//
+// Direct usage in Go:
+//
+//	lucide.PersonSitting()
+//	lucide.PersonSitting(lucide.Options{Size: 32, Class: "my-icon"})
+func PersonSitting(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M13 18h-2.959a3 3 0 0 1-2.959-2.507L6 9" /> <path d="M17 21v-6a1 1 0 0 0-1-1h-4.153a1 1 0 0 1-.986-.836L10 8" /> <circle cx="10" cy="4" r="1" fill="currentColor" />`, opt)
+}
+
+// PersonSwimming renders the "person-swimming" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "person-swimming" }}
+//
+// Direct usage in Go:
+//
+//	lucide.PersonSwimming()
+//	lucide.PersonSwimming(lucide.Options{Size: 32, Class: "my-icon"})
+func PersonSwimming(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="m11 10-4 5" /> <path d="M2 15q2.5 2 5 0t5 0 5 0 5 0" /> <path d="M2 20q2.5 2 5 0t5 0 5 0 5 0" /> <path d="M6 4s.17 4.706 5 6c.978.262 2.092.617 2.745 1C16.315 12.507 17 15 17 15" /> <circle cx="14.914" cy="6.414" r="1" fill="currentColor" />`, opt)
+}
+
+// PersonWalking renders the "person-walking" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "person-walking" }}
+//
+// Direct usage in Go:
+//
+//	lucide.PersonWalking()
+//	lucide.PersonWalking(lucide.Options{Size: 32, Class: "my-icon"})
+func PersonWalking(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="m17 21-1.774-4.119a2 2 0 0 0-.694-.85l-2.275-1.584a2 2 0 0 1-.74-2.317L13 8" /> <path d="m6 21 2.429-1.62a2 2 0 0 0 .788-1.031l.442-1.325" /> <path d="m7 12 1.16-2.32a2 2 0 0 1 1.046-.962l1.436-.575A2 2 0 0 1 11.385 8h2.174a2 2 0 0 1 1.897 1.367l.282.847a2 2 0 0 0 1.003 1.156L18 12" /> <circle cx="14" cy="4" r="1" fill="currentColor" />`, opt)
+}
+
+// PersonWalkingCane renders the "person-walking-cane" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "person-walking-cane" }}
+//
+// Direct usage in Go:
+//
+//	lucide.PersonWalkingCane()
+//	lucide.PersonWalkingCane(lucide.Options{Size: 32, Class: "my-icon"})
+func PersonWalkingCane(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="m12 21-1.796-5.069a2 2 0 0 0-.693-.937l-1.56-1.16a1 1 0 0 1-.4-.893L8 8" /> <path d="m21 21-6-9h-1.392a2 2 0 0 1-1.696-.94l-1.325-2.12A2 2 0 0 0 8.893 8H7.385a2 2 0 0 0-.743.143l-1.436.575a2 2 0 0 0-1.046.962L3 12" /> <path d="m3 21 2.035-1.645a2 2 0 0 0 .696-1.122l.384-1.733" /> <circle cx="9" cy="4" r="1" fill="currentColor" />`, opt)
+}
+
+// PersonWalkingStick renders the "person-walking-stick" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "person-walking-stick" }}
+//
+// Direct usage in Go:
+//
+//	lucide.PersonWalkingStick()
+//	lucide.PersonWalkingStick(lucide.Options{Size: 32, Class: "my-icon"})
+func PersonWalkingStick(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="m15 21-1.774-4.119a2 2 0 0 0-.694-.85l-2.275-1.584a2 2 0 0 1-.74-2.317L11 8" /> <path d="M19 21v-9" /> <path d="m4 21 2.429-1.62a2 2 0 0 0 .788-1.031l.442-1.325" /> <path d="m5 12 1.16-2.32a2 2 0 0 1 1.046-.962l1.436-.575A2 2 0 0 1 9.385 8h2.379a2 2 0 0 1 1.789 1.106l1.036 2.071a2 2 0 0 0 1.303 1.046L19 13" /> <circle cx="12" cy="4" r="1" fill="currentColor" />`, opt)
+}
+
+// PersonWheelchair renders the "person-wheelchair" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "person-wheelchair" }}
+//
+// Direct usage in Go:
+//
+//	lucide.PersonWheelchair()
+//	lucide.PersonWheelchair(lucide.Options{Size: 32, Class: "my-icon"})
+func PersonWheelchair(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M5 13a5 5 0 0 0 8 6" /> <path d="M9 11h4" /> <path d="M9 8v6a1 1 0 0 0 1 1h5.256a1 1 0 0 1 .958.713l1.072 3.574a1 1 0 0 0 .958.713H19" /> <circle cx="9" cy="4" r="1" fill="currentColor" />`, opt)
+}
+
+// PersonWheelchairMobility renders the "person-wheelchair-mobility" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "person-wheelchair-mobility" }}
+//
+// Direct usage in Go:
+//
+//	lucide.PersonWheelchairMobility()
+//	lucide.PersonWheelchairMobility(lucide.Options{Size: 32, Class: "my-icon"})
+func PersonWheelchairMobility(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M13.76 17.5a5 5 0 0 0-6.88-6" /> <path d="M18 19v-5.78a1 1 0 0 0-1.196-.98L13 13" /> <path d="M4.24 14.5a5 5 0 0 0 6.88 6" /> <path d="m5 8 2.527-2.527a1 1 0 0 1 1.091-.215l4.802 2a.5.5 0 0 1 .215.753L11.14 11.5" /> <circle cx="16" cy="4" r="1" fill="currentColor" />`, opt)
+}
+
+// Accessibility is an alias for PersonWheelchairMobility.
+//
+// Deprecated: This icon name is deprecated and will be removed in a future version.
+// Reason: alias.name
+// Please use PersonWheelchairMobility instead.
+//
+// Usage in templates:
+//
+//	{{ lucide "accessibility" }}
+//
+// Direct usage in Go:
+//
+//	lucide.Accessibility()
+//	lucide.Accessibility(lucide.Options{Size: 32, Class: "my-icon"})
+func Accessibility(opts ...Options) template.HTML {
+	return PersonWheelchairMobility(opts...)
+}
+
+// PersonsHoldingHands renders the "persons-holding-hands" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "persons-holding-hands" }}
+//
+// Direct usage in Go:
+//
+//	lucide.PersonsHoldingHands()
+//	lucide.PersonsHoldingHands(lucide.Options{Size: 32, Class: "my-icon"})
+func PersonsHoldingHands(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="m10 21-.578-1.734A26.6 26.6 0 0 0 7 14a26.6 26.6 0 0 0-2.422 5.266L4 21" /> <path d="M17 8v6" /> <path d="M2 13s2.415-5 5-5 5 5 5 5 2.415-5 5-5 5 5 5 5" /> <path d="m20 21-.578-1.734A26.6 26.6 0 0 0 17 14a26.6 26.6 0 0 0-2.422 5.266L14 21" /> <path d="M7 8v6" /> <circle cx="17" cy="4" r="1" fill="currentColor" /> <circle cx="7" cy="4" r="1" fill="currentColor" />`, opt)
 }
 
 // Phi renders the "phi" icon.
@@ -40039,7 +40862,7 @@ func PhilippinePeso(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M4 12h16" /> <path d="M4 8h16" /> <path d="M6 20V5a1 1 0 011-1h5a6 6 0 010 12H6" />`, opt)
+	return buildSVG(`<path d="M4 12h16" /> <path d="M4 8h16" /> <path d="M6 20V5a1 1 0 0 1 1-1h5a6 6 0 0 1 0 12H6" />`, opt)
 }
 
 // Phone renders the "phone" icon.
@@ -40159,7 +40982,7 @@ func PhoneLog(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M13.832 16.568a1 1 0 001.213-.303l.355-.465A2 2 0 0117 15h3a2 2 0 012 2v3a2 2 0 01-2 2A18 18 0 012 4a2 2 0 012-2h3a2 2 0 012 2v3a2 2 0 01-.8 1.6l-.468.351a1 1 0 00-.292 1.233 14 14 0 006.392 6.384" /> <path d="M14.396 4.171h7.171" /> <path d="M17.343 8.17h4.224" />`, opt)
+	return buildSVG(`<path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /> <path d="M14.396 4.171h7.171" /> <path d="M17.343 8.17h4.224" />`, opt)
 }
 
 // PhoneMissed renders the "phone-missed" icon.
@@ -40279,7 +41102,7 @@ func Piano(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 13v4" /> <path d="M14 13v4" /> <path d="M18 13v4" /> <path d="M2 13h20" /> <path d="M22 11.5A3.5 3.5 0 0018.5 8a3.52 3.52 0 01-3.173-2A7 7 0 002 9v10a2 2 0 002 2h16a2 2 0 002-2z" /> <path d="M6 13v4" />`, opt)
+	return buildSVG(`<path d="M10 13v4" /> <path d="M14 13v4" /> <path d="M18 13v4" /> <path d="M2 13h20" /> <path d="M22 11.5A3.5 3.5 0 0 0 18.5 8a3.52 3.52 0 0 1-3.173-2A7 7 0 0 0 2 9v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2z" /> <path d="M6 13v4" />`, opt)
 }
 
 // Pickaxe renders the "pickaxe" icon.
@@ -40471,7 +41294,7 @@ func Pill(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z" /> <path d="m8.5 8.5 7 7" />`, opt)
+	return buildSVG(`<path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7" /> <path d="m8.5 8.5 7 7" />`, opt)
 }
 
 // PillBottle renders the "pill-bottle" icon.
@@ -40615,7 +41438,7 @@ func Plane(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z" />`, opt)
+	return buildSVG(`<path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2" />`, opt)
 }
 
 // PlaneLanding renders the "plane-landing" icon.
@@ -40639,7 +41462,7 @@ func PlaneLanding(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M2 22h20" /> <path d="M3.77 10.77 2 9l2-4.5 1.1.55c.55.28.9.84.9 1.45s.35 1.17.9 1.45L8 8.5l3-6 1.05.53a2 2 0 0 1 1.09 1.52l.72 5.4a2 2 0 0 0 1.09 1.52l4.4 2.2c.42.22.78.55 1.01.96l.6 1.03c.49.88-.06 1.98-1.06 2.1l-1.18.15c-.47.06-.95-.02-1.37-.24L4.29 11.15a2 2 0 0 1-.52-.38Z" />`, opt)
+	return buildSVG(`<path d="M2 22h20" /> <path d="M3.77 10.77 2 9l2-4.5 1.1.55c.55.28.9.84.9 1.45s.35 1.17.9 1.45L8 8.5l3-6 1.05.53a2 2 0 0 1 1.09 1.52l.72 5.4a2 2 0 0 0 1.09 1.52l4.4 2.2c.42.22.78.55 1.01.96l.6 1.03c.49.88-.06 1.98-1.06 2.1l-1.18.15c-.47.06-.95-.02-1.37-.24L4.29 11.15a2 2 0 0 1-.52-.38" />`, opt)
 }
 
 // PlaneOff renders the "plane-off" icon.
@@ -40687,7 +41510,7 @@ func PlaneTakeoff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M2 22h20" /> <path d="M6.36 17.4 4 17l-2-4 1.1-.55a2 2 0 0 1 1.8 0l.17.1a2 2 0 0 0 1.8 0L8 12 5 6l.9-.45a2 2 0 0 1 2.09.2l4.02 3a2 2 0 0 0 2.1.2l4.19-2.06a2.41 2.41 0 0 1 1.73-.17L21 7a1.4 1.4 0 0 1 .87 1.99l-.38.76c-.23.46-.6.84-1.07 1.08L7.58 17.2a2 2 0 0 1-1.22.18Z" />`, opt)
+	return buildSVG(`<path d="M2 22h20" /> <path d="M6.36 17.4 4 17l-2-4 1.1-.55a2 2 0 0 1 1.8 0l.17.1a2 2 0 0 0 1.8 0L8 12 5 6l.9-.45a2 2 0 0 1 2.09.2l4.02 3a2 2 0 0 0 2.1.2l4.19-2.06a2.4 2.4 0 0 1 1.73-.17L21 7a1.4 1.4 0 0 1 .87 1.99l-.38.76c-.23.46-.6.84-1.07 1.08L7.58 17.2a2 2 0 0 1-1.22.18Z" />`, opt)
 }
 
 // PlantPot renders the "plant-pot" icon.
@@ -40711,7 +41534,7 @@ func PlantPot(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14 8.536V6a4 4 0 014-4h1.5a.5.5 0 01.5.5V4a4 4 0 01-4 4 4 4 0 00-4 4 5 5 0 01-8-4 5 5 0 018 4c0 2 1 3 1 5" /> <path d="m18 17-1.085 3.58A2 2 0 0115 22H9.002a2 2 0 01-1.913-1.418L6 17" /> <path d="M5 17h14" />`, opt)
+	return buildSVG(`<path d="M14 8.536V6a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V4a4 4 0 0 1-4 4 4 4 0 0 0-4 4 5 5 0 0 1-8-4 5 5 0 0 1 8 4c0 2 1 3 1 5" /> <path d="m18 17-1.085 3.58A2 2 0 0 1 15 22H9.002a2 2 0 0 1-1.913-1.418L6 17" /> <path d="M5 17h14" />`, opt)
 }
 
 // Play renders the "play" icon.
@@ -40783,7 +41606,7 @@ func PlayingCard(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12.832 8.445a1 1 0 00-1.589-.098l-2.075 3.098a1 1 0 000 1.11l2 3a1 1 0 001.664 0l2-3a1 1 0 000-1.11z" /> <rect x="5" y="2" width="14" height="20" rx="2" />`, opt)
+	return buildSVG(`<path d="M12.832 8.445a1 1 0 0 0-1.589-.098l-2.075 3.098a1 1 0 0 0 0 1.11l2 3a1 1 0 0 0 1.664 0l2-3a1 1 0 0 0 0-1.11z" /> <rect x="5" y="2" width="14" height="20" rx="2" />`, opt)
 }
 
 // PlayingCards renders the "playing-cards" icon.
@@ -40807,7 +41630,7 @@ func PlayingCards(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14.832 8.445a1 1 0 00-1.589-.098l-2.075 3.098a1 1 0 000 1.11l2 3a1 1 0 001.664 0l2-3a1 1 0 000-1.11z" /> <path d="m7.18 20.827-5-11a2 2 0 01.993-2.647L7 5.44" /> <rect x="7" y="2" width="14" height="20" rx="2" />`, opt)
+	return buildSVG(`<path d="M14.832 8.445a1 1 0 0 0-1.589-.098l-2.075 3.098a1 1 0 0 0 0 1.11l2 3a1 1 0 0 0 1.664 0l2-3a1 1 0 0 0 0-1.11z" /> <path d="m7.18 20.827-5-11a2 2 0 0 1 .993-2.647L7 5.44" /> <rect x="7" y="2" width="14" height="20" rx="2" />`, opt)
 }
 
 // PlayingCardsFan renders the "playing-cards-fan" icon.
@@ -40831,7 +41654,7 @@ func PlayingCardsFan(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12.65 7.65a2 2 0 012.629-1.046l5.51 2.374a2 2 0 011.046 2.628l-3.957 9.184a2 2 0 01-2.628 1.046l-5.51-2.374a2 2 0 01-1.046-2.628z" /> <path d="M18 7.777V4a2 2 0 00-2-2h-6a2 2 0 00-2 2v10a2 2 0 001.137 1.805" /> <path d="m8 4.389-4.364.809a2 2 0 00-1.602 2.33l1.822 9.833a2 2 0 002.331 1.602l2.542-.47" />`, opt)
+	return buildSVG(`<path d="M12.65 7.65a2 2 0 0 1 2.629-1.046l5.51 2.374a2 2 0 0 1 1.046 2.628l-3.957 9.184a2 2 0 0 1-2.628 1.046l-5.51-2.374a2 2 0 0 1-1.046-2.628z" /> <path d="M18 7.777V4a2 2 0 0 0-2-2h-6a2 2 0 0 0-2 2v10a2 2 0 0 0 1.137 1.805" /> <path d="m8 4.389-4.364.809a2 2 0 0 0-1.602 2.33l1.822 9.833a2 2 0 0 0 2.331 1.602l2.542-.47" />`, opt)
 }
 
 // Plug renders the "plug" icon.
@@ -40879,7 +41702,7 @@ func Plug2(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M9 2v6" /> <path d="M15 2v6" /> <path d="M12 17v5" /> <path d="M5 8h14" /> <path d="M6 11V8h12v3a6 6 0 1 1-12 0Z" />`, opt)
+	return buildSVG(`<path d="M9 2v6" /> <path d="M15 2v6" /> <path d="M12 17v5" /> <path d="M5 8h14" /> <path d="M6 11V8h12v3a6 6 0 1 1-12 0" />`, opt)
 }
 
 // PlugZap renders the "plug-zap" icon.
@@ -41017,7 +41840,7 @@ func Pointer(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M22 14a8 8 0 0 1-8 8" /> <path d="M18 11v-1a2 2 0 0 0-2-2a2 2 0 0 0-2 2" /> <path d="M14 10V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1" /> <path d="M10 9.5V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v10" /> <path d="M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" />`, opt)
+	return buildSVG(`<path d="M22 14a8 8 0 0 1-8 8" /> <path d="M18 11v-1a2 2 0 0 0-2-2 2 2 0 0 0-2 2" /> <path d="M14 10V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1" /> <path d="M10 9.5V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v10" /> <path d="M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" />`, opt)
 }
 
 // PointerOff renders the "pointer-off" icon.
@@ -41113,7 +41936,7 @@ func PoundSterling(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M17 18a2 2 0 01-2 2H5a3 3 0 003-3V8a4 4 0 018 0" /> <path d="M6 12h7" />`, opt)
+	return buildSVG(`<path d="M17 18a2 2 0 0 1-2 2H5a3 3 0 0 0 3-3V8a4 4 0 0 1 8 0" /> <path d="M6 12h7" />`, opt)
 }
 
 // Power renders the "power" icon.
@@ -41233,7 +42056,7 @@ func Printer3d(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 11v1" /> <path d="M12 8h8" /> <path d="M15 20v-3a1 1 0 00-1-1H9a1 1 0 00-1 1v3" /> <path d="M4 20h16" /> <path d="M4 22V4a2 2 0 012-2h12a2 2 0 012 2v18" /> <path d="M4 8h4" /> <path d="M8.635 10.093A2 2 0 018 8.631V7a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 01-.293.707l-1 1a1 1 0 01-1.414 0z" />`, opt)
+	return buildSVG(`<path d="M10 11v1" /> <path d="M12 8h8" /> <path d="M15 20v-3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3" /> <path d="M4 20h16" /> <path d="M4 22V4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v18" /> <path d="M4 8h4" /> <path d="M8.635 10.093A2 2 0 0 1 8 8.631V7a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-.293.707l-1 1a1 1 0 0 1-1.414 0z" />`, opt)
 }
 
 // Printer3D is an alias for Printer3d.
@@ -41443,7 +42266,7 @@ func QuestionMark(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 15c0-2.48 5-2.99 5-6.5a5 4.5 0 00-10 0" /> <path d="M12 20h.01" />`, opt)
+	return buildSVG(`<path d="M12 15c0-2.48 5-2.99 5-6.5a5 4.5 0 0 0-10 0" /> <path d="M12 20h.01" />`, opt)
 }
 
 // Quote renders the "quote" icon.
@@ -41515,7 +42338,7 @@ func Radar(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M19.07 4.93A10 10 0 0 0 6.99 3.34" /> <path d="M4 6h.01" /> <path d="M2.29 9.62A10 10 0 1 0 21.31 8.35" /> <path d="M16.24 7.76A6 6 0 1 0 8.23 16.67" /> <path d="M12 18h.01" /> <path d="M17.99 11.66A6 6 0 0 1 15.77 16.67" /> <circle cx="12" cy="12" r="2" /> <path d="m13.41 10.59 5.66-5.66" />`, opt)
+	return buildSVG(`<path d="M19.07 4.93A10 10 0 0 0 6.99 3.34" /> <path d="M4 6h.01" /> <path d="M2.29 9.62a10 10 0 1 0 19.02-1.27" /> <path d="M16.24 7.76a6 6 0 1 0-8.01 8.91" /> <path d="M12 18h.01" /> <path d="M17.99 11.66a6 6 0 0 1-2.22 5.01" /> <circle cx="12" cy="12" r="2" /> <path d="m13.41 10.59 5.66-5.66" />`, opt)
 }
 
 // Radiation renders the "radiation" icon.
@@ -41539,7 +42362,7 @@ func Radiation(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 12h.01" /> <path d="M14 15.4641a4 4 0 0 1-4 0L7.52786 19.74597 A 1 1 0 0 0 7.99303 21.16211 10 10 0 0 0 16.00697 21.16211 1 1 0 0 0 16.47214 19.74597z" /> <path d="M16 12a4 4 0 0 0-2-3.464l2.472-4.282a1 1 0 0 1 1.46-.305 10 10 0 0 1 4.006 6.94A1 1 0 0 1 21 12z" /> <path d="M8 12a4 4 0 0 1 2-3.464L7.528 4.254a1 1 0 0 0-1.46-.305 10 10 0 0 0-4.006 6.94A1 1 0 0 0 3 12z" />`, opt)
+	return buildSVG(`<path d="M12 12h.01" /> <path d="M14 15.464a4 4 0 0 1-4 0l-2.472 4.282a1 1 0 0 0 .465 1.416 10 10 0 0 0 8.014 0 1 1 0 0 0 .465-1.416z" /> <path d="M16 12a4 4 0 0 0-2-3.464l2.472-4.282a1 1 0 0 1 1.46-.305 10 10 0 0 1 4.006 6.94A1 1 0 0 1 21 12z" /> <path d="M8 12a4 4 0 0 1 2-3.464L7.528 4.254a1 1 0 0 0-1.46-.305 10 10 0 0 0-4.006 6.94A1 1 0 0 0 3 12z" />`, opt)
 }
 
 // Radical renders the "radical" icon.
@@ -42133,7 +42956,7 @@ func RectangleHorizontalPlay(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15.033 11.44a.65.65 0 010 1.12l-4.065 2.352a.65.65 0 01-.968-.56V9.648a.65.65 0 01.967-.56z" /> <rect x="2" y="5" width="20" height="14" rx="2" />`, opt)
+	return buildSVG(`<path d="M15.033 11.44a.65.65 0 0 1 0 1.12l-4.065 2.352a.65.65 0 0 1-.968-.56V9.648a.65.65 0 0 1 .967-.56z" /> <rect x="2" y="5" width="20" height="14" rx="2" />`, opt)
 }
 
 // RectangleLandscapePlay is an alias for RectangleHorizontalPlay.
@@ -42175,7 +42998,7 @@ func RectangleHorizontalPlus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M 12 9 L 12 15" /> <path d="M 9 12 L 15 12" /> <rect x="2" y="5" width="20" height="14" rx="2" />`, opt)
+	return buildSVG(`<path d="M12 9v6" /> <path d="M9 12h6" /> <rect x="2" y="5" width="20" height="14" rx="2" />`, opt)
 }
 
 // RectangleVertical renders the "rectangle-vertical" icon.
@@ -42202,6 +43025,30 @@ func RectangleVertical(opts ...Options) template.HTML {
 	return buildSVG(`<rect width="14" height="20" x="5" y="2" rx="2" />`, opt)
 }
 
+// RectangleVerticalArrowDown renders the "rectangle-vertical-arrow-down" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "rectangle-vertical-arrow-down" }}
+//
+// Direct usage in Go:
+//
+//	lucide.RectangleVerticalArrowDown()
+//	lucide.RectangleVerticalArrowDown(lucide.Options{Size: 32, Class: "my-icon"})
+func RectangleVerticalArrowDown(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<rect width="14" height="20" x="5" y="2" rx="2" ry="2" /> <path d="M12 15V9" /> <path d="m15 12-3 3-3-3" />`, opt)
+}
+
 // Recycle renders the "recycle" icon.
 //
 // Usage in templates:
@@ -42223,7 +43070,7 @@ func Recycle(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5" /> <path d="M11 19h8.203a1.83 1.83 0 0 0 1.556-.89 1.784 1.784 0 0 0 0-1.775l-1.226-2.12" /> <path d="m14 16-3 3 3 3" /> <path d="M8.293 13.596 7.196 9.5 3.1 10.598" /> <path d="m9.344 5.811 1.093-1.892A1.83 1.83 0 0 1 11.985 3a1.784 1.784 0 0 1 1.546.888l3.943 6.843" /> <path d="m13.378 9.633 4.096 1.098 1.097-4.096" />`, opt)
+	return buildSVG(`<path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.79 1.79 0 0 1-.004-1.784L7.196 9.5" /> <path d="M11 19h8.203a1.83 1.83 0 0 0 1.556-.89 1.78 1.78 0 0 0 0-1.775l-1.226-2.12" /> <path d="m14 16-3 3 3 3" /> <path d="M8.293 13.596 7.196 9.5 3.1 10.598" /> <path d="m9.344 5.811 1.093-1.892A1.83 1.83 0 0 1 11.985 3a1.78 1.78 0 0 1 1.546.888l3.943 6.843" /> <path d="m13.378 9.633 4.096 1.098 1.097-4.096" />`, opt)
 }
 
 // Redo renders the "redo" icon.
@@ -42271,7 +43118,7 @@ func Redo2(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m15 14 5-5-5-5" /> <path d="M20 9H9.5A5.5 5.5 0 0 0 4 14.5A5.5 5.5 0 0 0 9.5 20H13" />`, opt)
+	return buildSVG(`<path d="m15 14 5-5-5-5" /> <path d="M20 9H9.5A5.5 5.5 0 0 0 4 14.5 5.5 5.5 0 0 0 9.5 20H13" />`, opt)
 }
 
 // RedoDot renders the "redo-dot" icon.
@@ -42391,7 +43238,7 @@ func RefreshCwOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M21 8L18.74 5.74A9.75 9.75 0 0 0 12 3C11 3 10.03 3.16 9.13 3.47" /> <path d="M8 16H3v5" /> <path d="M3 12C3 9.51 4 7.26 5.64 5.64" /> <path d="m3 16 2.26 2.26A9.75 9.75 0 0 0 12 21c2.49 0 4.74-1 6.36-2.64" /> <path d="M21 12c0 1-.16 1.97-.47 2.87" /> <path d="M21 3v5h-5" /> <path d="M22 22 2 2" />`, opt)
+	return buildSVG(`<path d="m21 8-2.26-2.26A9.75 9.75 0 0 0 12 3c-1 0-1.97.16-2.87.47" /> <path d="M8 16H3v5" /> <path d="M3 12c0-2.49 1-4.74 2.64-6.36" /> <path d="m3 16 2.26 2.26A9.75 9.75 0 0 0 12 21c2.49 0 4.74-1 6.36-2.64" /> <path d="M21 12c0 1-.16 1.97-.47 2.87" /> <path d="M21 3v5h-5" /> <path d="M22 22 2 2" />`, opt)
 }
 
 // Refrigerator renders the "refrigerator" icon.
@@ -42415,7 +43262,7 @@ func Refrigerator(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M5 6a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6Z" /> <path d="M5 10h14" /> <path d="M15 7v6" />`, opt)
+	return buildSVG(`<path d="M5 6a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z" /> <path d="M5 10h14" /> <path d="M15 7v6" />`, opt)
 }
 
 // Regex renders the "regex" icon.
@@ -42439,7 +43286,7 @@ func Regex(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M17 3v10" /> <path d="m12.67 5.5 8.66 5" /> <path d="m12.67 10.5 8.66-5" /> <path d="M9 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-2z" />`, opt)
+	return buildSVG(`<path d="M17 3v10" /> <path d="m12.67 5.5 8.66 5" /> <path d="m12.67 10.5 8.66-5" /> <path d="M9 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2z" />`, opt)
 }
 
 // RemoveFormatting renders the "remove-formatting" icon.
@@ -42775,7 +43622,7 @@ func RobotVacuum(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 17h2" /> <path d="M12 12h.01" /> <path d="M17 12a5 5 0 00-10 0" /> <path d="M19 2v2.8" /> <path d="M2 5h2.8" /> <path d="M22 5h-2.8" /> <path d="M5 2v2.8" /> <circle cx="12" cy="12" r="10" />`, opt)
+	return buildSVG(`<path d="M11 17h2" /> <path d="M12 12h.01" /> <path d="M17 12a5 5 0 0 0-10 0" /> <path d="M19 2v2.8" /> <path d="M2 5h2.8" /> <path d="M22 5h-2.8" /> <path d="M5 2v2.8" /> <circle cx="12" cy="12" r="10" />`, opt)
 }
 
 // Rocket renders the "rocket" icon.
@@ -42895,7 +43742,7 @@ func Rotate3d(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m15.194 13.707 3.814 1.86-1.86 3.814" /> <path d="M16.47214 7.52786 A 5 10 0 1 0 13 21.79796" /> <path d="M21.79796 11 A 10 5 0 1 0 19 15.57071" />`, opt)
+	return buildSVG(`<path d="m15.194 13.707 3.814 1.86-1.86 3.814" /> <path d="M16.472 7.528A5 10 0 1 0 13 21.798" /> <path d="M21.798 11A10 5 0 1 0 19 15.57" />`, opt)
 }
 
 // Rotate3D is an alias for Rotate3d.
@@ -43075,7 +43922,7 @@ func RotateCwClock(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 7v5l4 2" /> <path d="M16 8h5V3" /> <path d="m21 8-2.3-2.3A9.7 9.7 0 0012 3a9 9 0 109 9" />`, opt)
+	return buildSVG(`<path d="M12 7v5l4 2" /> <path d="M16 8h5V3" /> <path d="m21 8-2.3-2.3A9.7 9.7 0 0 0 12 3a9 9 0 1 0 9 9" />`, opt)
 }
 
 // RotateCwFadingClock renders the "rotate-cw-fading-clock" icon.
@@ -43147,7 +43994,7 @@ func Route(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M9 5h8.5a1 1 0 010 7h-11a1 1 0 000 7H15" /> <circle cx="18" cy="19" r="3" /> <circle cx="6" cy="5" r="3" />`, opt)
+	return buildSVG(`<path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" /> <circle cx="18" cy="19" r="3" /> <circle cx="6" cy="5" r="3" />`, opt)
 }
 
 // RouteArrowRight renders the "route-arrow-right" icon.
@@ -43171,7 +44018,7 @@ func RouteArrowRight(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m18 22 3-3-3-3" /> <path d="M9 5h8.5a1 1 0 010 7h-11a1 1 0 000 7H21" /> <circle cx="6" cy="5" r="3" />`, opt)
+	return buildSVG(`<path d="m18 22 3-3-3-3" /> <path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H21" /> <circle cx="6" cy="5" r="3" />`, opt)
 }
 
 // RouteOff renders the "route-off" icon.
@@ -43285,7 +44132,7 @@ func Rows2PlusBottom(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 22v-6" /> <path d="M18.464 21H19a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h.535" /> <path d="M21 12H3" /> <path d="M9 19h6" />`, opt)
+	return buildSVG(`<path d="M12 22v-6" /> <path d="M18.464 21H19a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h.535" /> <path d="M21 12H3" /> <path d="M9 19h6" />`, opt)
 }
 
 // Rows2PlusTop renders the "rows-2-plus-top" icon.
@@ -43309,7 +44156,7 @@ func Rows2PlusTop(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 2v6" /> <path d="M18.464 3H19a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h.535" /> <path d="M21 12H3" /> <path d="M9 5h6" />`, opt)
+	return buildSVG(`<path d="M12 2v6" /> <path d="M18.464 3H19a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h.535" /> <path d="M21 12H3" /> <path d="M9 5h6" />`, opt)
 }
 
 // Rows3 renders the "rows-3" icon.
@@ -43423,7 +44270,7 @@ func RugbyBall(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15.34 2.138A15 15 0 002.138 15.34c-.357 2.94.004 4.919.805 5.717.798.8 2.778 1.162 5.718.805A15 15 0 0021.862 8.661c.357-2.94-.004-4.92-.805-5.718-.798-.8-2.778-1.162-5.717-.805" /> <path d="m10 10 4 4" /> <path d="m13 7 4 4" /> <path d="M17 7 7 17" /> <path d="m7 13 4 4" />`, opt)
+	return buildSVG(`<path d="M15.34 2.138A15 15 0 0 0 2.138 15.34c-.357 2.94.004 4.919.805 5.717.798.8 2.778 1.162 5.718.805A15 15 0 0 0 21.862 8.661c.357-2.94-.004-4.92-.805-5.718-.798-.8-2.778-1.162-5.717-.805" /> <path d="m10 10 4 4" /> <path d="m13 7 4 4" /> <path d="M17 7 7 17" /> <path d="m7 13 4 4" />`, opt)
 }
 
 // Ruler renders the "ruler" icon.
@@ -43495,7 +44342,7 @@ func RussianRuble(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M4 16h6" /> <path d="M7 20V5a1 1 0 011-1h6a4 4 0 010 8H4" />`, opt)
+	return buildSVG(`<path d="M4 16h6" /> <path d="M7 20V5a1 1 0 0 1 1-1h6a4 4 0 0 1 0 8H4" />`, opt)
 }
 
 // Sailboat renders the "sailboat" icon.
@@ -43543,7 +44390,7 @@ func Salad(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M19.496 12a2.5 2.5 0 00.399-2.214A2 2 0 0020.32 6.5 2 2 0 0019 3a2 2 0 00-1.5.68 2 2 0 00-3.287.424 2.5 2.5 0 00-3.189 2.06A3 3 0 0012 12l4-4" /> <path d="M4 12a1 1 0 00-.99 1.133A9 9 0 0012 21a9 9 0 008.99-7.867A1 1 0 0020 12z" /> <path d="M7 21h10" /> <path d="M9.85 6.907A3.5 3.5 0 005.05 12" />`, opt)
+	return buildSVG(`<path d="M19.496 12a2.5 2.5 0 0 0 .399-2.214A2 2 0 0 0 20.32 6.5 2 2 0 0 0 19 3a2 2 0 0 0-1.5.68 2 2 0 0 0-3.287.424 2.5 2.5 0 0 0-3.189 2.06A3 3 0 0 0 12 12l4-4" /> <path d="M4 12a1 1 0 0 0-.99 1.133A9 9 0 0 0 12 21a9 9 0 0 0 8.99-7.867A1 1 0 0 0 20 12z" /> <path d="M7 21h10" /> <path d="M9.85 6.907A3.5 3.5 0 0 0 5.05 12" />`, opt)
 }
 
 // Sandwich renders the "sandwich" icon.
@@ -43615,7 +44462,7 @@ func SatelliteDish(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M18 12a6 6 0 00-6-6" /> <path d="M2.824 10.459a8 8 0 0010.717 10.717c.558-.276.623-1.012.183-1.452l-9.448-9.448c-.44-.44-1.176-.375-1.452.183" /> <path d="M22 12A10 10 0 0012 2" /> <path d="m9 15 4-4" />`, opt)
+	return buildSVG(`<path d="M18 12a6 6 0 0 0-6-6" /> <path d="M2.824 10.459a8 8 0 0 0 10.717 10.717c.558-.276.623-1.012.183-1.452l-9.448-9.448c-.44-.44-1.176-.375-1.452.183" /> <path d="M22 12A10 10 0 0 0 12 2" /> <path d="m9 15 4-4" />`, opt)
 }
 
 // SaudiRiyal renders the "saudi-riyal" icon.
@@ -43639,7 +44486,7 @@ func SaudiRiyal(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 2.977v13.19a2 2 0 01-1.23 1.846L4 19.999" /> <path d="M14 4v9.523a1 1 0 001.371.928L19 13" /> <path d="m19 18-5 2" /> <path d="M19 8 4 14" />`, opt)
+	return buildSVG(`<path d="M10 2.977v13.19a2 2 0 0 1-1.23 1.846L4 19.999" /> <path d="M14 4v9.523a1 1 0 0 0 1.371.928L19 13" /> <path d="m19 18-5 2" /> <path d="M19 8 4 14" />`, opt)
 }
 
 // Save renders the "save" icon.
@@ -43759,7 +44606,7 @@ func SavePen(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M13.33 13H8a1 1 0 00-1 1v7" /> <path d="M14.363 17.634a2 2 0 00-.506.854l-.837 2.87a.5.5 0 00.62.62l2.87-.837a2 2 0 00.854-.506l4.013-4.009a1 1 0 10-3.004-3.004z" /> <path d="M7 3v4a1 1 0 001 1h7" /> <path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h10.2a2 2 0 011.4.6l3.8 3.8a2 2 0 01.6 1.4v.3" />`, opt)
+	return buildSVG(`<path d="M13.33 13H8a1 1 0 0 0-1 1v7" /> <path d="M14.363 17.634a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l4.013-4.009a1 1 0 1 0-3.004-3.004z" /> <path d="M7 3v4a1 1 0 0 0 1 1h7" /> <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h10.2a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4v.3" />`, opt)
 }
 
 // SavePlus renders the "save-plus" icon.
@@ -43945,7 +44792,7 @@ func ScanBox(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 12v5.5" /> <path d="M17 3h2a2 2 0 012 2v2" /> <path d="M21 17v2a2 2 0 01-2 2h-2" /> <path d="M3 7V5a2 2 0 012-2h2" /> <path d="M7 21H5a2 2 0 01-2-2v-2" /> <path d="M7.264 9.252 12 12l4.737-2.748" /> <path d="M7.995 8.514A2 2 0 007 10.244v3.516a2 2 0 00.996 1.73l3 1.74a2 2 0 002.008 0l3-1.74A2 2 0 0017 13.76v-3.517a2 2 0 00-.995-1.73l-3-1.742a2 2 0 00-1.892-.064z" />`, opt)
+	return buildSVG(`<path d="M12 12v5.5" /> <path d="M17 3h2a2 2 0 0 1 2 2v2" /> <path d="M21 17v2a2 2 0 0 1-2 2h-2" /> <path d="M3 7V5a2 2 0 0 1 2-2h2" /> <path d="M7 21H5a2 2 0 0 1-2-2v-2" /> <path d="M7.264 9.252 12 12l4.737-2.748" /> <path d="M7.995 8.514A2 2 0 0 0 7 10.244v3.516a2 2 0 0 0 .996 1.73l3 1.74a2 2 0 0 0 2.008 0l3-1.74A2 2 0 0 0 17 13.76v-3.517a2 2 0 0 0-.995-1.73l-3-1.742a2 2 0 0 0-1.892-.064z" />`, opt)
 }
 
 // ScanEye renders the "scan-eye" icon.
@@ -44257,7 +45104,7 @@ func ScratchBlocks(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M19 5a2 2 0 012 2v11a2 2 0 01-2 2h-5.586a1 1 0 00-.707.293l-1.414 1.414a1 1 0 01-.707.293H8.414a1 1 0 01-.707-.293l-1.414-1.414A1 1 0 005.586 20H5a2 2 0 01-2-2V5.286c0-.394.11-.785.36-1.09a6 6 0 019.168-.133C12.996 4.6 13.637 5 14.35 5z" /> <path d="M21 12h-7.586a1 1 0 00-.707.293l-1.414 1.414a1 1 0 01-.707.293H8.414a1 1 0 01-.707-.293l-1.414-1.414A1 1 0 005.586 12H3" />`, opt)
+	return buildSVG(`<path d="M19 5a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-5.586a1 1 0 0 0-.707.293l-1.414 1.414a1 1 0 0 1-.707.293H8.414a1 1 0 0 1-.707-.293l-1.414-1.414A1 1 0 0 0 5.586 20H5a2 2 0 0 1-2-2V5.286c0-.394.11-.785.36-1.09a6 6 0 0 1 9.168-.133C12.996 4.6 13.637 5 14.35 5z" /> <path d="M21 12h-7.586a1 1 0 0 0-.707.293l-1.414 1.414a1 1 0 0 1-.707.293H8.414a1 1 0 0 1-.707-.293l-1.414-1.414A1 1 0 0 0 5.586 12H3" />`, opt)
 }
 
 // ScreenShare renders the "screen-share" icon.
@@ -44329,7 +45176,7 @@ func Screw(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 9v10" /> <path d="M14 13v2" /> <path d="M16.5 10.5 5.706 21.294A2.4 2.4 0 014.002 22H2.5a.5.5 0 01-.5-.5v-1.502a2.4 2.4 0 01.706-1.704L13.5 7.5" /> <path d="M20.819 11.575a6 6 0 00.969-5.162.6.6 0 00-.981-.219l-.455.454a1.2 1.2 0 01-1.704 0l-1.296-1.296a1.2 1.2 0 010-1.704l.454-.453a.595.595 0 00-.219-.98 6 6 0 00-5.162.967 2 2 0 00-.222 3.019l5.596 5.597a2 2 0 003.02-.222" /> <path d="M6 13v8" />`, opt)
+	return buildSVG(`<path d="M10 9v10" /> <path d="M14 13v2" /> <path d="M16.5 10.5 5.706 21.294A2.4 2.4 0 0 1 4.002 22H2.5a.5.5 0 0 1-.5-.5v-1.502a2.4 2.4 0 0 1 .706-1.704L13.5 7.5" /> <path d="M20.819 11.575a6 6 0 0 0 .969-5.162.6.6 0 0 0-.981-.219l-.455.454a1.2 1.2 0 0 1-1.704 0l-1.296-1.296a1.2 1.2 0 0 1 0-1.704l.454-.453a.595.595 0 0 0-.219-.98 6 6 0 0 0-5.162.967 2 2 0 0 0-.222 3.019l5.596 5.597a2 2 0 0 0 3.02-.222" /> <path d="M6 13v8" />`, opt)
 }
 
 // Screwdriver renders the "screwdriver" icon.
@@ -44538,6 +45385,30 @@ func SearchSlash(opts ...Options) template.HTML {
 	return buildSVG(`<path d="m13.5 8.5-5 5" /> <circle cx="11" cy="11" r="8" /> <path d="m21 21-4.3-4.3" />`, opt)
 }
 
+// SearchSparkles renders the "search-sparkles" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "search-sparkles" }}
+//
+// Direct usage in Go:
+//
+//	lucide.SearchSparkles()
+//	lucide.SearchSparkles(lucide.Options{Size: 32, Class: "my-icon"})
+func SearchSparkles(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M14 3h2" /> <path d="M15 2v2" /> <path d="M18.419 14A8 8 0 1 1 10 3.062" /> <path d="M19 6v4" /> <path d="m21 21-4.34-4.34" /> <path d="M21 8h-4" />`, opt)
+}
+
 // SearchX renders the "search-x" icon.
 //
 // Usage in templates:
@@ -44607,7 +45478,7 @@ func Send(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" /> <path d="m21.854 2.147-10.94 10.939" />`, opt)
+	return buildSVG(`<path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /> <path d="M20.7 3.3 9.34 14.66" />`, opt)
 }
 
 // SendHorizontal renders the "send-horizontal" icon.
@@ -44631,7 +45502,7 @@ func SendHorizontal(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3.714 3.048a.498.498 0 0 0-.683.627l2.843 7.627a2 2 0 0 1 0 1.396l-2.842 7.627a.498.498 0 0 0 .682.627l18-8.5a.5.5 0 0 0 0-.904z" /> <path d="M6 12h16" />`, opt)
+	return buildSVG(`<path d="M22 12H6" /> <path d="M3.1 5.43a1 1 0 0 1 1.28-1.35l17 7a1 1 0 0 1 0 1.84l-17 7a1 1 0 0 1-1.28-1.35l2.5-5.28a3 3 0 0 0 0-2.58z" />`, opt)
 }
 
 // SendHorizonal is an alias for SendHorizontal.
@@ -44841,7 +45712,7 @@ func ServerOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M7 2h13a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-5" /> <path d="M10 10 2.5 2.5C2 2 2 2.5 2 5v3a2 2 0 0 0 2 2h6z" /> <path d="M22 17v-1a2 2 0 0 0-2-2h-1" /> <path d="M4 14a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16.5l1-.5.5.5-8-8H4z" /> <path d="M6 18h.01" /> <path d="m2 2 20 20" />`, opt)
+	return buildSVG(`<path d="M7 2h13a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-5" /> <path d="M10 10 2.5 2.5C2 2 2 2.5 2 5v3a2 2 0 0 0 2 2z" /> <path d="M22 17v-1a2 2 0 0 0-2-2h-1" /> <path d="M4 14a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16.5l1-.5.5.5-8-8z" /> <path d="M6 18h.01" /> <path d="m2 2 20 20" />`, opt)
 }
 
 // ServerPlus renders the "server-plus" icon.
@@ -45287,7 +46158,7 @@ func ShieldHouse(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15 22a1 1 0 01-1-1v-4a1 1 0 01.445-.832l3-2a1 1 0 011.11 0l3 2A1 1 0 0122 17v4a1 1 0 01-1 1z" /> <path d="M18 22v-3" /> <path d="M20 10.418V6a1 1 0 00-1-1c-2 0-4.49-1.19-6.24-2.72a1.17 1.17 0 00-1.52 0C9.5 3.8 7 5 5 5a1 1 0 00-1 1v7c0 4.602 2.67 7.1 6.037 8.603" />`, opt)
+	return buildSVG(`<path d="M15 22a1 1 0 0 1-1-1v-4a1 1 0 0 1 .445-.832l3-2a1 1 0 0 1 1.11 0l3 2A1 1 0 0 1 22 17v4a1 1 0 0 1-1 1z" /> <path d="M18 22v-3" /> <path d="M20 10.418V6a1 1 0 0 0-1-1c-2 0-4.49-1.19-6.24-2.72a1.17 1.17 0 0 0-1.52 0C9.5 3.8 7 5 5 5a1 1 0 0 0-1 1v7c0 4.602 2.67 7.1 6.037 8.603" />`, opt)
 }
 
 // ShieldKeyhole renders the "shield-keyhole" icon.
@@ -45311,7 +46182,7 @@ func ShieldKeyhole(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 13v3" /> <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 01-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 011-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 011.52 0C14.51 3.81 17 5 19 5a1 1 0 011 1z" /> <circle cx="12" cy="11" r="2" />`, opt)
+	return buildSVG(`<path d="M12 13v3" /> <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <circle cx="12" cy="11" r="2" />`, opt)
 }
 
 // ShieldLock renders the "shield-lock" icon.
@@ -45335,7 +46206,7 @@ func ShieldLock(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M20 9.807V6a1 1 0 00-1-1c-2 0-4.49-1.19-6.24-2.72a1.17 1.17 0 00-1.52 0C9.5 3.8 7 5 5 5a1 1 0 00-1 1v7c0 3.88 2.107 6.254 5 7.796" /> <path d="M19 17v-2a2 2 0 00-4 0v2" /> <rect x="13" y="17" width="8" height="5" rx="1" />`, opt)
+	return buildSVG(`<path d="M20 9.807V6a1 1 0 0 0-1-1c-2 0-4.49-1.19-6.24-2.72a1.17 1.17 0 0 0-1.52 0C9.5 3.8 7 5 5 5a1 1 0 0 0-1 1v7c0 3.88 2.107 6.254 5 7.796" /> <path d="M19 17v-2a2 2 0 0 0-4 0v2" /> <rect x="13" y="17" width="8" height="5" rx="1" />`, opt)
 }
 
 // ShieldMinus renders the "shield-minus" icon.
@@ -45383,7 +46254,7 @@ func ShieldOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m2 2 20 20" /> <path d="M5 5a1 1 0 0 0-1 1v7c0 5 3.5 7.5 7.67 8.94a1 1 0 0 0 .67.01c2.35-.82 4.48-1.97 5.9-3.71" /> <path d="M9.309 3.652A12.252 12.252 0 0 0 11.24 2.28a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1v7a9.784 9.784 0 0 1-.08 1.264" />`, opt)
+	return buildSVG(`<path d="m2 2 20 20" /> <path d="M5 5a1 1 0 0 0-1 1v7c0 5 3.5 7.5 7.67 8.94a1 1 0 0 0 .67.01c2.35-.82 4.48-1.97 5.9-3.71" /> <path d="M9.309 3.652A12.3 12.3 0 0 0 11.24 2.28a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1v7a10 10 0 0 1-.08 1.264" />`, opt)
 }
 
 // ShieldPlus renders the "shield-plus" icon.
@@ -45431,7 +46302,7 @@ func ShieldQuestionMark(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 01-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 011-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 011.52 0C14.51 3.81 17 5 19 5a1 1 0 011 1z" /> <path d="M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5" /> <path d="M12 17h.01" />`, opt)
+	return buildSVG(`<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" /> <path d="M12 17h.01" />`, opt)
 }
 
 // ShieldQuestion is an alias for ShieldQuestionMark.
@@ -45539,7 +46410,7 @@ func Ship(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 2v2" /> <path d="M12 9.189V13" /> <path d="M19 12V6a2 2 0 00-2-2H7a2 2 0 00-2 2v6" /> <path d="M19.38 19A11.6 11.6 0 0021 13l-8.188-3.639a2 2 0 00-1.624 0L3 13.001a11.6 11.6 0 002.81 7.76" /> <path d="M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />`, opt)
+	return buildSVG(`<path d="M12 2v2" /> <path d="M12 9.189V13" /> <path d="M19 12V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6" /> <path d="M19.38 19A11.6 11.6 0 0 0 21 13l-8.188-3.639a2 2 0 0 0-1.624 0L3 13.001a11.6 11.6 0 0 0 2.81 7.76" /> <path d="M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />`, opt)
 }
 
 // ShipCargo renders the "ship-cargo" icon.
@@ -45563,7 +46434,7 @@ func ShipCargo(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 15v-3" /> <path d="M12 2v2" /> <path d="M16.5 12V9a1 1 0 011-1h1a1 1 0 001-1V5a1 1 0 00-1-1h-13a1 1 0 00-1 1v2a1 1 0 001 1h1a1 1 0 011 1v3" /> <path d="M19.38 19c1.076-1.815 1.636-4.89 1.628-6.008a1 1 0 00-1-.992H3.984a1 1 0 00-1 .984c-.03 1.86.97 5.621 2.826 7.776" /> <path d="M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />`, opt)
+	return buildSVG(`<path d="M12 15v-3" /> <path d="M12 2v2" /> <path d="M16.5 12V9a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1h-13a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h1a1 1 0 0 1 1 1v3" /> <path d="M19.38 19c1.076-1.815 1.636-4.89 1.628-6.008a1 1 0 0 0-1-.992H3.984a1 1 0 0 0-1 .984c-.03 1.86.97 5.621 2.826 7.776" /> <path d="M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />`, opt)
 }
 
 // ShipWheel renders the "ship-wheel" icon.
@@ -45611,7 +46482,7 @@ func Shirt(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z" />`, opt)
+	return buildSVG(`<path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23" />`, opt)
 }
 
 // ShoppingBag renders the "shopping-bag" icon.
@@ -45707,7 +46578,7 @@ func ShoppingCartMinus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M16 5h6" /> <path d="m2.05 2.05 1.099-.028a1 1 0 011.008.815l2.69 14.347A1 1 0 007.83 18H18" /> <path d="M4.564 5H12" /> <path d="M6.25 14h12.712a2 2 0 001.991-1.57l.514-3.113" /> <circle cx="18" cy="20" r="2" /> <circle cx="8" cy="20" r="2" />`, opt)
+	return buildSVG(`<path d="M16 5h6" /> <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" /> <path d="M4.564 5H12" /> <path d="M6.25 14h12.712a2 2 0 0 0 1.991-1.57l.514-3.113" /> <circle cx="18" cy="20" r="2" /> <circle cx="8" cy="20" r="2" />`, opt)
 }
 
 // ShoppingCartPlus renders the "shopping-cart-plus" icon.
@@ -45731,7 +46602,7 @@ func ShoppingCartPlus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M16 5h6" /> <path d="M19 2v6" /> <path d="m2.05 2.05 1.099-.028a1 1 0 011.008.815l2.69 14.347A1 1 0 007.83 18H18" /> <path d="M4.564 5H12" /> <path d="M6.25 14h12.712a2 2 0 001.991-1.57l.172-1.041" /> <circle cx="18" cy="20" r="2" /> <circle cx="8" cy="20" r="2" />`, opt)
+	return buildSVG(`<path d="M16 5h6" /> <path d="M19 2v6" /> <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" /> <path d="M4.564 5H12" /> <path d="M6.25 14h12.712a2 2 0 0 0 1.991-1.57l.172-1.041" /> <circle cx="18" cy="20" r="2" /> <circle cx="8" cy="20" r="2" />`, opt)
 }
 
 // Shovel renders the "shovel" icon.
@@ -45827,7 +46698,7 @@ func Shrimp(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 2a3.28 3.28 0 003.227 1.798l6.17-.561A1 1 0 1119.614 8H8.5a6.44 6.44 0 00-5.63 9.75A6.5 6.5 0 008.5 21c1.38 0 2-.5 2.5-1" /> <path d="M10 8a8.5 8.5 0 000 8" /> <path d="M11 22c-.5-.5-1.12-1-2.5-1a1 1 0 010-5H12a7 7 0 007-7V8" /> <path d="M13 12h.01" /> <path d="M8 16c-2 0-4.5-4-4-6" />`, opt)
+	return buildSVG(`<path d="M10 2a3.28 3.28 0 0 0 3.227 1.798l6.17-.561A1 1 0 1 1 19.614 8H8.5a6.44 6.44 0 0 0-5.63 9.75A6.5 6.5 0 0 0 8.5 21c1.38 0 2-.5 2.5-1" /> <path d="M10 8a8.5 8.5 0 0 0 0 8" /> <path d="M11 22c-.5-.5-1.12-1-2.5-1a1 1 0 0 1 0-5H12a7 7 0 0 0 7-7V8" /> <path d="M13 12h.01" /> <path d="M8 16c-2 0-4.5-4-4-6" />`, opt)
 }
 
 // ShrimpOff renders the "shrimp-off" icon.
@@ -45851,7 +46722,7 @@ func ShrimpOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 2a3.28 3.28 0 003.227 1.798l6.17-.561A1 1 0 1119.614 8H13.5" /> <path d="M11 20c-.5.5-1.12 1-2.5 1a1 1 0 010-5H12a7 7 0 003.283-.817" /> <path d="M11 22c-.5-.5-1.12-1-2.5-1a6.5 6.5 0 01-5.63-3.25 6.44 6.44 0 015.236-9.744" /> <path d="M18.04 12.54A7 7 0 0019 9V8" /> <path d="m2 2 20 20" /> <path d="M8 16c-2 0-4.5-4-4-6" /> <path d="M9.43 9.33A8.5 8.5 0 0010 16" />`, opt)
+	return buildSVG(`<path d="M10 2a3.28 3.28 0 0 0 3.227 1.798l6.17-.561A1 1 0 1 1 19.614 8H13.5" /> <path d="M11 20c-.5.5-1.12 1-2.5 1a1 1 0 0 1 0-5H12a7 7 0 0 0 3.283-.817" /> <path d="M11 22c-.5-.5-1.12-1-2.5-1a6.5 6.5 0 0 1-5.63-3.25 6.44 6.44 0 0 1 5.236-9.744" /> <path d="M18.04 12.54A7 7 0 0 0 19 9V8" /> <path d="m2 2 20 20" /> <path d="M8 16c-2 0-4.5-4-4-6" /> <path d="M9.43 9.33A8.5 8.5 0 0 0 10 16" />`, opt)
 }
 
 // Shrink renders the "shrink" icon.
@@ -45947,7 +46818,7 @@ func Shuttlecock(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m12 18-6-6-2.796 2.796a1 1 0 006 6z" /> <path d="m19 10 2.316.772a1 1 0 01.684.949v2.535a1 1 0 01-.713.958L12 18" /> <path d="m3.204 14.796 6 6" /> <path d="m6 12 2.786-9.287A1 1 0 019.744 2h2.535a1 1 0 01.949.684L14 5" /> <path d="m8 14 6-9h4a1 1 0 011 1v4l-9 6" />`, opt)
+	return buildSVG(`<path d="m12 18-6-6-2.796 2.796a1 1 0 0 0 6 6z" /> <path d="m19 10 2.316.772a1 1 0 0 1 .684.949v2.535a1 1 0 0 1-.713.958L12 18" /> <path d="m3.204 14.796 6 6" /> <path d="m6 12 2.786-9.287A1 1 0 0 1 9.744 2h2.535a1 1 0 0 1 .949.684L14 5" /> <path d="m8 14 6-9h4a1 1 0 0 1 1 1v4l-9 6" />`, opt)
 }
 
 // Sigma renders the "sigma" icon.
@@ -46325,7 +47196,7 @@ func Skull(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m12.5 17-.5-1-.5 1h1z" /> <path d="M15 22a1 1 0 0 0 1-1v-1a2 2 0 0 0 1.56-3.25 8 8 0 1 0-11.12 0A2 2 0 0 0 8 20v1a1 1 0 0 0 1 1z" /> <circle cx="15" cy="12" r="1" /> <circle cx="9" cy="12" r="1" />`, opt)
+	return buildSVG(`<path d="m12.5 17-.5-1-.5 1z" /> <path d="M15 22a1 1 0 0 0 1-1v-1a2 2 0 0 0 1.56-3.25 8 8 0 1 0-11.12 0A2 2 0 0 0 8 20v1a1 1 0 0 0 1 1z" /> <circle cx="15" cy="12" r="1" /> <circle cx="9" cy="12" r="1" />`, opt)
 }
 
 // Slash renders the "slash" icon.
@@ -46535,7 +47406,7 @@ func SmartphoneUserRound(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 18h.01" /> <path d="M21 22a4 4 0 00-8 0" /> <path d="M9 22H6a2 2 0 01-2-2V4a2 2 0 012-2h8a2 2 0 012 2v4" /> <circle cx="17" cy="15" r="3" />`, opt)
+	return buildSVG(`<path d="M10 18h.01" /> <path d="M21 22a4 4 0 0 0-8 0" /> <path d="M9 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4" /> <circle cx="17" cy="15" r="3" />`, opt)
 }
 
 // Snail renders the "snail" icon.
@@ -46559,7 +47430,7 @@ func Snail(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M2 13a6 6 0 1 0 12 0 4 4 0 1 0-8 0 2 2 0 0 0 4 0" /> <circle cx="10" cy="13" r="8" /> <path d="M2 21h12c4.4 0 8-3.6 8-8V7a2 2 0 1 0-4 0v6" /> <path d="M18 3 19.1 5.2" /> <path d="M22 3 20.9 5.2" />`, opt)
+	return buildSVG(`<path d="M2 13a6 6 0 1 0 12 0 4 4 0 1 0-8 0 2 2 0 0 0 4 0" /> <circle cx="10" cy="13" r="8" /> <path d="M2 21h12c4.4 0 8-3.6 8-8V7a2 2 0 1 0-4 0v6" /> <path d="m18 3 1.1 2.2" /> <path d="m22 3-1.1 2.2" />`, opt)
 }
 
 // Snowflake renders the "snowflake" icon.
@@ -46679,7 +47550,7 @@ func Soup(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11.248 3c.273.1.808.53.747 1.36-.05.83-.938 1.2-.989 2.02-.06.78.333 1.24.727 1.62" /> <path d="M16.252 3c.268.1.794.53.745 1.36-.06.83-.923 1.2-.993 2.02-.05.78.338 1.24.725 1.62" /> <path d="M19.5 12 22 6" /> <path d="M4 12a1 1 0 00-.99 1.133A9 9 0 0012 21a9 9 0 008.99-7.867A1 1 0 0020 12z" /> <path d="M6.252 3c.268.1.794.53.745 1.36-.06.83-.923 1.2-.993 2.02-.05.78.338 1.24.735 1.62" /> <path d="M7 21h10" />`, opt)
+	return buildSVG(`<path d="M11.248 3c.273.1.808.53.747 1.36-.05.83-.938 1.2-.989 2.02-.06.78.333 1.24.727 1.62" /> <path d="M16.252 3c.268.1.794.53.745 1.36-.06.83-.923 1.2-.993 2.02-.05.78.338 1.24.725 1.62" /> <path d="M19.5 12 22 6" /> <path d="M4 12a1 1 0 0 0-.99 1.133A9 9 0 0 0 12 21a9 9 0 0 0 8.99-7.867A1 1 0 0 0 20 12z" /> <path d="M6.252 3c.268.1.794.53.745 1.36-.06.83-.923 1.2-.993 2.02-.05.78.338 1.24.735 1.62" /> <path d="M7 21h10" />`, opt)
 }
 
 // Space renders the "space" icon.
@@ -46841,7 +47712,7 @@ func Speech(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M8.8 20v-4.1l1.9.2a2.3 2.3 0 0 0 2.164-2.1V8.3A5.37 5.37 0 0 0 2 8.25c0 2.8.656 3.054 1 4.55a5.77 5.77 0 0 1 .029 2.758L2 20" /> <path d="M19.8 17.8a7.5 7.5 0 0 0 .003-10.603" /> <path d="M17 15a3.5 3.5 0 0 0-.025-4.975" />`, opt)
+	return buildSVG(`<path d="M8.8 20v-4.1l1.9.2a2.3 2.3 0 0 0 2.164-2.1V8.3A5.37 5.37 0 0 0 2 8.25c0 2.8.656 3.054 1 4.55a5.8 5.8 0 0 1 .029 2.758L2 20" /> <path d="M19.8 17.8a7.5 7.5 0 0 0 .003-10.603" /> <path d="M17 15a3.5 3.5 0 0 0-.025-4.975" />`, opt)
 }
 
 // SpellCheck renders the "spell-check" icon.
@@ -47057,7 +47928,7 @@ func SprayCan(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m12 19 8-3" /> <path d="M14 6h-2" /> <path d="M18 8.172V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v3.172" /> <path d="m20 11-8 3" /> <path d="M20 20a2 2 0 01-2 2h-4a2 2 0 01-2-2v-9a3 3 0 013-3h2a3 3 0 013 3z" /> <path d="M4 10h.01" /> <path d="M4 2h.01" /> <path d="M4 6h.01" /> <path d="M8 4h.01" /> <path d="M8 8h.01" />`, opt)
+	return buildSVG(`<path d="m12 19 8-3" /> <path d="M14 6h-2" /> <path d="M18 8.172V5a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3.172" /> <path d="m20 11-8 3" /> <path d="M20 20a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-9a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3z" /> <path d="M4 10h.01" /> <path d="M4 2h.01" /> <path d="M4 6h.01" /> <path d="M8 4h.01" /> <path d="M8 8h.01" />`, opt)
 }
 
 // Sprout renders the "sprout" icon.
@@ -47213,7 +48084,7 @@ func SquareArrowDownEnter(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 3v10" /> <path d="M16 3h3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h3" /> <path d="m8 9 4 4 4-4" />`, opt)
+	return buildSVG(`<path d="M12 3v10" /> <path d="M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3" /> <path d="m8 9 4 4 4-4" />`, opt)
 }
 
 // SquareArrowDownExit renders the "square-arrow-down-exit" icon.
@@ -47237,7 +48108,7 @@ func SquareArrowDownExit(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 11v10" /> <path d="M17.67 21H19a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h1.33" /> <path d="m8 17 4 4 4-4" />`, opt)
+	return buildSVG(`<path d="M12 11v10" /> <path d="M17.67 21H19a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h1.33" /> <path d="m8 17 4 4 4-4" />`, opt)
 }
 
 // SquareArrowDownLeft renders the "square-arrow-down-left" icon.
@@ -47303,7 +48174,7 @@ func SquareArrowDownLeftEnter(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 7v6h6" /> <path d="m20 4-9 9" /> <path d="M21 8.67V19a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h10.33" />`, opt)
+	return buildSVG(`<path d="M11 7v6h6" /> <path d="m20 4-9 9" /> <path d="M21 8.67V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h10.33" />`, opt)
 }
 
 // SquareArrowDownLeftExit renders the "square-arrow-down-left-exit" icon.
@@ -47429,7 +48300,7 @@ func SquareArrowDownRightEnter(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M13 7v6H7" /> <path d="m4 4 9 9" /> <path d="M8.67 3H19a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V8.67" />`, opt)
+	return buildSVG(`<path d="M13 7v6H7" /> <path d="m4 4 9 9" /> <path d="M8.67 3H19a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8.67" />`, opt)
 }
 
 // SquareArrowDownRightExit renders the "square-arrow-down-right-exit" icon.
@@ -47555,7 +48426,7 @@ func SquareArrowLeftEnter(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m15 8-4 4 4 4" /> <path d="M21 12H11" /> <path d="M21 16v3a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v3" />`, opt)
+	return buildSVG(`<path d="m15 8-4 4 4 4" /> <path d="M21 12H11" /> <path d="M21 16v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3" />`, opt)
 }
 
 // SquareArrowLeftExit renders the "square-arrow-left-exit" icon.
@@ -47579,7 +48450,7 @@ func SquareArrowLeftExit(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M13 12H3" /> <path d="M3 17.67V19a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v1.33" /> <path d="m7 8-4 4 4 4" />`, opt)
+	return buildSVG(`<path d="M13 12H3" /> <path d="M3 17.67V19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v1.33" /> <path d="m7 8-4 4 4 4" />`, opt)
 }
 
 // SquareArrowRight renders the "square-arrow-right" icon.
@@ -47645,7 +48516,7 @@ func SquareArrowRightEnter(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3 12h10" /> <path d="M3 8V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2v-3" /> <path d="m9 16 4-4-4-4" />`, opt)
+	return buildSVG(`<path d="M3 12h10" /> <path d="M3 8V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3" /> <path d="m9 16 4-4-4-4" />`, opt)
 }
 
 // SquareArrowRightExit renders the "square-arrow-right-exit" icon.
@@ -47669,7 +48540,7 @@ func SquareArrowRightExit(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 12h10" /> <path d="m17 16 4-4-4-4" /> <path d="M21 6.33V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-1.33" />`, opt)
+	return buildSVG(`<path d="M11 12h10" /> <path d="m17 16 4-4-4-4" /> <path d="M21 6.33V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-1.33" />`, opt)
 }
 
 // SquareArrowUp renders the "square-arrow-up" icon.
@@ -47735,7 +48606,7 @@ func SquareArrowUpEnter(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 21V11" /> <path d="m16 15-4-4-4 4" /> <path d="M8 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2h-3" />`, opt)
+	return buildSVG(`<path d="M12 21V11" /> <path d="m16 15-4-4-4 4" /> <path d="M8 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3" />`, opt)
 }
 
 // SquareArrowUpExit renders the "square-arrow-up-exit" icon.
@@ -47759,7 +48630,7 @@ func SquareArrowUpExit(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 13V3" /> <path d="m16 7-4-4-4 4" /> <path d="M6.33 3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2h-1.33" />`, opt)
+	return buildSVG(`<path d="M12 13V3" /> <path d="m16 7-4-4-4 4" /> <path d="M6.33 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-1.33" />`, opt)
 }
 
 // SquareArrowUpLeft renders the "square-arrow-up-left" icon.
@@ -47825,7 +48696,7 @@ func SquareArrowUpLeftEnter(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15.33 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v10.33" /> <path d="M17 11h-6v6" /> <path d="m20 20-9-9" />`, opt)
+	return buildSVG(`<path d="M15.33 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10.33" /> <path d="M17 11h-6v6" /> <path d="m20 20-9-9" />`, opt)
 }
 
 // SquareArrowUpLeftExit renders the "square-arrow-up-left-exit" icon.
@@ -47951,7 +48822,7 @@ func SquareArrowUpRightEnter(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M13 17v-6H7" /> <path d="M3 15.33V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2H8.67" /> <path d="m4 20 9-9" />`, opt)
+	return buildSVG(`<path d="M13 17v-6H7" /> <path d="M3 15.33V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8.67" /> <path d="m4 20 9-9" />`, opt)
 }
 
 // SquareArrowUpRightExit renders the "square-arrow-up-right-exit" icon.
@@ -48200,6 +49071,42 @@ func SquareAxisHorizontal(opts ...Options) template.HTML {
 	return buildSVG(`<path d="M21 16v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3" /> <path d="M21 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v3" /> <path d="M22 12H2" />`, opt)
 }
 
+// SquareSplitVertical is an alias for SquareAxisHorizontal.
+//
+// Deprecated: This icon name is deprecated and will be removed in a future version.
+// Reason: alias.duplicate
+// Please use SquareAxisHorizontal instead.
+//
+// Usage in templates:
+//
+//	{{ lucide "square-split-vertical" }}
+//
+// Direct usage in Go:
+//
+//	lucide.SquareSplitVertical()
+//	lucide.SquareSplitVertical(lucide.Options{Size: 32, Class: "my-icon"})
+func SquareSplitVertical(opts ...Options) template.HTML {
+	return SquareAxisHorizontal(opts...)
+}
+
+// SplitSquareVertical is an alias for SquareAxisHorizontal.
+//
+// Deprecated: This icon name is deprecated and will be removed in a future version.
+// Reason: alias.name
+// Please use SquareAxisHorizontal instead.
+//
+// Usage in templates:
+//
+//	{{ lucide "split-square-vertical" }}
+//
+// Direct usage in Go:
+//
+//	lucide.SplitSquareVertical()
+//	lucide.SplitSquareVertical(lucide.Options{Size: 32, Class: "my-icon"})
+func SplitSquareVertical(opts ...Options) template.HTML {
+	return SquareAxisHorizontal(opts...)
+}
+
 // SquareAxisVertical renders the "square-axis-vertical" icon.
 //
 // Usage in templates:
@@ -48224,6 +49131,42 @@ func SquareAxisVertical(opts ...Options) template.HTML {
 	return buildSVG(`<path d="M12 2v20" /> <path d="M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3" /> <path d="M8 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3" />`, opt)
 }
 
+// SquareSplitHorizontal is an alias for SquareAxisVertical.
+//
+// Deprecated: This icon name is deprecated and will be removed in a future version.
+// Reason: alias.duplicate
+// Please use SquareAxisVertical instead.
+//
+// Usage in templates:
+//
+//	{{ lucide "square-split-horizontal" }}
+//
+// Direct usage in Go:
+//
+//	lucide.SquareSplitHorizontal()
+//	lucide.SquareSplitHorizontal(lucide.Options{Size: 32, Class: "my-icon"})
+func SquareSplitHorizontal(opts ...Options) template.HTML {
+	return SquareAxisVertical(opts...)
+}
+
+// SplitSquareHorizontal is an alias for SquareAxisVertical.
+//
+// Deprecated: This icon name is deprecated and will be removed in a future version.
+// Reason: alias.name
+// Please use SquareAxisVertical instead.
+//
+// Usage in templates:
+//
+//	{{ lucide "split-square-horizontal" }}
+//
+// Direct usage in Go:
+//
+//	lucide.SplitSquareHorizontal()
+//	lucide.SplitSquareHorizontal(lucide.Options{Size: 32, Class: "my-icon"})
+func SplitSquareHorizontal(opts ...Options) template.HTML {
+	return SquareAxisVertical(opts...)
+}
+
 // SquareBookmark renders the "square-bookmark" icon.
 //
 // Usage in templates:
@@ -48245,7 +49188,7 @@ func SquareBookmark(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 3v7.751a.25.25 0 00.407.195l2.28-1.834a.5.5 0 01.627 0l2.28 1.834a.25.25 0 00.406-.195V3" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
+	return buildSVG(`<path d="M11 3v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834a.25.25 0 0 0 .406-.195V3" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
 }
 
 // Album is an alias for SquareBookmark.
@@ -48287,7 +49230,7 @@ func SquareBottomDashedScissors(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14 21h1" /> <path d="m17 17-2.18-2.18" /> <path d="M5 21a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2" /> <path d="M9 21h1" /> <path d="M9.56 14.44 17 7" /> <path d="M9.56 9.56 12 12" /> <circle cx="8.5" cy="15.5" r="1.5" /> <circle cx="8.5" cy="8.5" r="1.5" />`, opt)
+	return buildSVG(`<path d="M14 21h1" /> <path d="m17 17-2.18-2.18" /> <path d="M5 21a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2" /> <path d="M9 21h1" /> <path d="M9.56 14.44 17 7" /> <path d="M9.56 9.56 12 12" /> <circle cx="8.5" cy="15.5" r="1.5" /> <circle cx="8.5" cy="8.5" r="1.5" />`, opt)
 }
 
 // ScissorsSquareDashedBottom is an alias for SquareBottomDashedScissors.
@@ -48641,7 +49584,7 @@ func SquareChevronsDown(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M9 14L12 17L15 14" /> <path d="M9 8L12 11L15 8" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
+	return buildSVG(`<path d="m9 14 3 3 3-3" /> <path d="m9 8 3 3 3-3" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
 }
 
 // SquareChevronsLeft renders the "square-chevrons-left" icon.
@@ -48665,7 +49608,7 @@ func SquareChevronsLeft(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 9L7 12L10 15" /> <path d="M16 9L13 12L16 15" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
+	return buildSVG(`<path d="m10 9-3 3 3 3" /> <path d="m16 9-3 3 3 3" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
 }
 
 // SquareChevronsRight renders the "square-chevrons-right" icon.
@@ -48689,7 +49632,7 @@ func SquareChevronsRight(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14 15L17 12L14 9" /> <path d="M8 15L11 12L8 9" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
+	return buildSVG(`<path d="m14 15 3-3-3-3" /> <path d="m8 15 3-3-3-3" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
 }
 
 // SquareChevronsUp renders the "square-chevrons-up" icon.
@@ -48713,7 +49656,7 @@ func SquareChevronsUp(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15 10L12 7L9 10" /> <path d="M15 16L12 13L9 16" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
+	return buildSVG(`<path d="m15 10-3-3-3 3" /> <path d="m15 16-3-3-3 3" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
 }
 
 // SquareCode renders the "square-code" icon.
@@ -48977,7 +49920,7 @@ func SquareDashedSearch(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14 3h1" /> <path d="M19 3a2 2 0 012 2" /> <path d="m21 21-1.875-1.875" /> <path d="M21 9v1" /> <path d="M3 14v1" /> <path d="M3 9v1" /> <path d="M5 21a2 2 0 01-2-2" /> <path d="M5 3a2 2 0 00-2 2" /> <path d="M9 21h1" /> <path d="M9 3h1" /> <circle cx="17" cy="17" r="3" />`, opt)
+	return buildSVG(`<path d="M14 3h1" /> <path d="M19 3a2 2 0 0 1 2 2" /> <path d="m21 21-1.875-1.875" /> <path d="M21 9v1" /> <path d="M3 14v1" /> <path d="M3 9v1" /> <path d="M5 21a2 2 0 0 1-2-2" /> <path d="M5 3a2 2 0 0 0-2 2" /> <path d="M9 21h1" /> <path d="M9 3h1" /> <circle cx="17" cy="17" r="3" />`, opt)
 }
 
 // SquareDashedText renders the "square-dashed-text" icon.
@@ -49085,7 +50028,7 @@ func SquareDashedX(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14 21h1" /> <path d="M14 3h1" /> <path d="M19 3a2 2 0 012 2" /> <path d="M21 14v1" /> <path d="M21 19a2 2 0 01-2 2" /> <path d="M21 9v1" /> <path d="M3 14v1" /> <path d="M3 9v1" /> <path d="M5 21a2 2 0 01-2-2" /> <path d="M5 3a2 2 0 00-2 2" /> <path d="m9 15 6-6" /> <path d="M9 21h1" /> <path d="M9 3h1" /> <path d="m9 9 6 6" />`, opt)
+	return buildSVG(`<path d="M14 21h1" /> <path d="M14 3h1" /> <path d="M19 3a2 2 0 0 1 2 2" /> <path d="M21 14v1" /> <path d="M21 19a2 2 0 0 1-2 2" /> <path d="M21 9v1" /> <path d="M3 14v1" /> <path d="M3 9v1" /> <path d="M5 21a2 2 0 0 1-2-2" /> <path d="M5 3a2 2 0 0 0-2 2" /> <path d="m9 15 6-6" /> <path d="M9 21h1" /> <path d="M9 3h1" /> <path d="m9 9 6 6" />`, opt)
 }
 
 // SquareDashedXCorner renders the "square-dashed-x-corner" icon.
@@ -49109,7 +50052,7 @@ func SquareDashedXCorner(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14 3h1" /> <path d="m16 16 5 5" /> <path d="M19 3a2 2 0 012 2" /> <path d="m21 16-5 5" /> <path d="M21 9v1" /> <path d="M3 14v1" /> <path d="M3 9v1" /> <path d="M5 21a2 2 0 01-2-2" /> <path d="M5 3a2 2 0 00-2 2" /> <path d="M9 21h1" /> <path d="M9 3h1" />`, opt)
+	return buildSVG(`<path d="M14 3h1" /> <path d="m16 16 5 5" /> <path d="M19 3a2 2 0 0 1 2 2" /> <path d="m21 16-5 5" /> <path d="M21 9v1" /> <path d="M3 14v1" /> <path d="M3 9v1" /> <path d="M5 21a2 2 0 0 1-2-2" /> <path d="M5 3a2 2 0 0 0-2 2" /> <path d="M9 21h1" /> <path d="M9 3h1" />`, opt)
 }
 
 // SquareDimensions renders the "square-dimensions" icon.
@@ -49391,7 +50334,7 @@ func SquareKanbanPlus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 7v4" /> <path d="M12.354 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v7.354" /> <path d="M15 18h6" /> <path d="M16 7v4.536" /> <path d="M18 21v-6" /> <path d="M8 7v7" />`, opt)
+	return buildSVG(`<path d="M12 7v4" /> <path d="M12.354 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7.354" /> <path d="M15 18h6" /> <path d="M16 7v4.536" /> <path d="M18 21v-6" /> <path d="M8 7v7" />`, opt)
 }
 
 // SquareLetterA renders the "square-letter-a" icon.
@@ -49439,7 +50382,7 @@ func SquareLetterB(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M9 12h4.846a2.24 2.24 0 011.523.586 2 2 0 01.001 2.828 2.24 2.24 0 01-1.524.586H9.5a.5.5 0 01-.5-.5v-7a.5.5 0 01.5-.5H13a2 2 0 010 4" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
+	return buildSVG(`<path d="M9 12h4.846a2.24 2.24 0 0 1 1.523.586 2 2 0 0 1 .001 2.828 2.24 2.24 0 0 1-1.524.586H9.5a.5.5 0 0 1-.5-.5v-7a.5.5 0 0 1 .5-.5H13a2 2 0 0 1 0 4" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
 }
 
 // SquareLetterC renders the "square-letter-c" icon.
@@ -49487,7 +50430,7 @@ func SquareLetterD(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 8a4 4 0 010 8H9.412A.41.41 0 019 15.588V8.412A.41.41 0 019.412 8z" /> <rect width="18" height="18" x="3" y="3" rx="2" />`, opt)
+	return buildSVG(`<path d="M12 8a4 4 0 0 1 0 8H9.412A.41.41 0 0 1 9 15.588V8.412A.41.41 0 0 1 9.412 8z" /> <rect width="18" height="18" x="3" y="3" rx="2" />`, opt)
 }
 
 // SquareLetterE renders the "square-letter-e" icon.
@@ -49559,7 +50502,7 @@ func SquareLetterG(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12.5 12H15v2.268a.88.88 0 01-.263.65A4 4 0 1112 8h2.5" /> <rect width="18" height="18" x="3" y="3" rx="2" />`, opt)
+	return buildSVG(`<path d="M12.5 12H15v2.268a.88.88 0 0 1-.263.65A4 4 0 1 1 12 8h2.5" /> <rect width="18" height="18" x="3" y="3" rx="2" />`, opt)
 }
 
 // SquareLetterH renders the "square-letter-h" icon.
@@ -49631,7 +50574,7 @@ func SquareLetterJ(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14 8v5.5a1 1 0 01-5 0V13" /> <rect width="18" height="18" x="3" y="3" rx="2" />`, opt)
+	return buildSVG(`<path d="M14 8v5.5a1 1 0 0 1-5 0V13" /> <rect width="18" height="18" x="3" y="3" rx="2" />`, opt)
 }
 
 // SquareLetterK renders the "square-letter-k" icon.
@@ -49763,7 +50706,7 @@ func SquareLetterN(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M9 16V8.576a.496.496 0 01.937-.243l4.126 7.43A.496.496 0 0015 15.52V8" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
+	return buildSVG(`<path d="M9 16V8.576a.496.496 0 0 1 .937-.243l4.126 7.43A.496.496 0 0 0 15 15.52V8" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
 }
 
 // SquareLetterO renders the "square-letter-o" icon.
@@ -49871,7 +50814,7 @@ func SquareLetterPOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 12h1a2 2 0 000-4H9.5a.5.5 0 00-.5.5V9" /> <path d="M15.343 21H5a2 2 0 01-2-2V8.657" /> <path d="M22 22 2 2" /> <path d="M3.586 3.586A2 2 0 015 3h14a2 2 0 012 2v14a2 2 0 01-.586 1.414" /> <path d="M9 14.657V16" />`, opt)
+	return buildSVG(`<path d="M12 12h1a2 2 0 0 0 0-4H9.5a.5.5 0 0 0-.5.5V9" /> <path d="M15.343 21H5a2 2 0 0 1-2-2V8.657" /> <path d="M22 22 2 2" /> <path d="M3.586 3.586A2 2 0 0 1 5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-.586 1.414" /> <path d="M9 14.657V16" />`, opt)
 }
 
 // ParkingSquareOff is an alias for SquareLetterPOff.
@@ -49979,7 +50922,7 @@ func SquareLetterS(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14.5 8H11a2 2 0 100 4h2a2 2 0 110 4H9" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
+	return buildSVG(`<path d="M14.5 8H11a2 2 0 1 0 0 4h2a2 2 0 1 1 0 4H9" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
 }
 
 // SquareLetterT renders the "square-letter-t" icon.
@@ -50075,7 +51018,7 @@ func SquareLetterW(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m16 8-1.591 7.598a.497.497 0 01-.97.038l-.96-3.276a.5.5 0 00-.959 0l-.96 3.276a.496.496 0 01-.969-.038L8 8" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
+	return buildSVG(`<path d="m16 8-1.591 7.598a.497.497 0 0 1-.97.038l-.96-3.276a.5.5 0 0 0-.959 0l-.96 3.276a.496.496 0 0 1-.969-.038L8 8" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
 }
 
 // SquareLetterX renders the "square-letter-x" icon.
@@ -50190,6 +51133,30 @@ func SquareLibrary(opts ...Options) template.HTML {
 //	lucide.LibrarySquare(lucide.Options{Size: 32, Class: "my-icon"})
 func LibrarySquare(opts ...Options) template.HTML {
 	return SquareLibrary(opts...)
+}
+
+// SquareList renders the "square-list" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "square-list" }}
+//
+// Direct usage in Go:
+//
+//	lucide.SquareList()
+//	lucide.SquareList(lucide.Options{Size: 32, Class: "my-icon"})
+func SquareList(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M12 12h4" /> <path d="M12 16h4" /> <path d="M12 8h4" /> <path d="M8 12h.01" /> <path d="M8 16h.01" /> <path d="M8 8h.01" />`, opt)
 }
 
 // SquareMenu renders the "square-menu" icon.
@@ -50339,7 +51306,7 @@ func SquareOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M20.4 20.4a2 2 0 01-1.4.6H5a2 2 0 01-2-2V5a2 2 0 01.59-1.41" /> <path d="M21 15.3V5a2 2 0 00-2-2H8.7" /> <path d="M22 22 2 2" />`, opt)
+	return buildSVG(`<path d="M20.4 20.4a2 2 0 0 1-1.4.6H5a2 2 0 0 1-2-2V5a2 2 0 0 1 .59-1.41" /> <path d="M21 15.3V5a2 2 0 0 0-2-2H8.7" /> <path d="M22 22 2 2" />`, opt)
 }
 
 // SquarePadding renders the "square-padding" icon.
@@ -50843,7 +51810,7 @@ func SquarePlusCorner(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12.354 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v7.354" /> <path d="M15 18h6" /> <path d="M18 15v6" />`, opt)
+	return buildSVG(`<path d="M12.354 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7.354" /> <path d="M15 18h6" /> <path d="M18 15v6" />`, opt)
 }
 
 // SquarePower renders the "square-power" icon.
@@ -50999,7 +51966,7 @@ func SquareSigma(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M15 9a1 1 0 00-.999-1H9.499a.5.5 0 00-.416.777l1.774 2.67a1 1 0 010 1.107l-1.774 2.67a.5.5 0 00.416.776h4.602a.9.9 0 00.9-.9" />`, opt)
+	return buildSVG(`<rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M15 9a1 1 0 0 0-.999-1H9.499a.5.5 0 0 0-.416.777l1.774 2.67a1 1 0 0 1 0 1.107l-1.774 2.67a.5.5 0 0 0 .416.776h4.602a.9.9 0 0 0 .9-.9" />`, opt)
 }
 
 // SigmaSquare is an alias for SquareSigma.
@@ -51083,91 +52050,7 @@ func SquareSparkles(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 15H7" /> <path d="M15.41 2.49a.6.6 0 011.18 0l.63 3.334a1.2 1.2 0 00.956.955l3.334.631a.6.6 0 010 1.18l-3.334.63a1.2 1.2 0 00-.955.956l-.631 3.334a.6.6 0 01-1.18 0l-.63-3.334a1.2 1.2 0 00-.956-.955L10.49 8.59a.6.6 0 010-1.18l3.334-.63a1.2 1.2 0 00.955-.956z" /> <path d="M21 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h6" /> <path d="M9 13v4" />`, opt)
-}
-
-// SquareSplitHorizontal renders the "square-split-horizontal" icon.
-//
-// Usage in templates:
-//
-//	{{ lucide "square-split-horizontal" }}
-//
-// Direct usage in Go:
-//
-//	lucide.SquareSplitHorizontal()
-//	lucide.SquareSplitHorizontal(lucide.Options{Size: 32, Class: "my-icon"})
-func SquareSplitHorizontal(opts ...Options) template.HTML {
-	opt := Options{Size: 24, StrokeWidth: 2}
-	if len(opts) > 0 {
-		opt = opts[0]
-		if opt.Size == 0 {
-			opt.Size = 24
-		}
-		if opt.StrokeWidth == 0 {
-			opt.StrokeWidth = 2
-		}
-	}
-	return buildSVG(`<path d="M12 2v20" /> <path d="M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3" /> <path d="M8 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3" />`, opt)
-}
-
-// SplitSquareHorizontal is an alias for SquareSplitHorizontal.
-//
-// Deprecated: This icon name is deprecated and will be removed in a future version.
-// Reason: alias.name
-// Please use SquareSplitHorizontal instead.
-//
-// Usage in templates:
-//
-//	{{ lucide "split-square-horizontal" }}
-//
-// Direct usage in Go:
-//
-//	lucide.SplitSquareHorizontal()
-//	lucide.SplitSquareHorizontal(lucide.Options{Size: 32, Class: "my-icon"})
-func SplitSquareHorizontal(opts ...Options) template.HTML {
-	return SquareSplitHorizontal(opts...)
-}
-
-// SquareSplitVertical renders the "square-split-vertical" icon.
-//
-// Usage in templates:
-//
-//	{{ lucide "square-split-vertical" }}
-//
-// Direct usage in Go:
-//
-//	lucide.SquareSplitVertical()
-//	lucide.SquareSplitVertical(lucide.Options{Size: 32, Class: "my-icon"})
-func SquareSplitVertical(opts ...Options) template.HTML {
-	opt := Options{Size: 24, StrokeWidth: 2}
-	if len(opts) > 0 {
-		opt = opts[0]
-		if opt.Size == 0 {
-			opt.Size = 24
-		}
-		if opt.StrokeWidth == 0 {
-			opt.StrokeWidth = 2
-		}
-	}
-	return buildSVG(`<path d="M2 12h20" /> <path d="M21 16v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3" /> <path d="M3 8V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3" />`, opt)
-}
-
-// SplitSquareVertical is an alias for SquareSplitVertical.
-//
-// Deprecated: This icon name is deprecated and will be removed in a future version.
-// Reason: alias.name
-// Please use SquareSplitVertical instead.
-//
-// Usage in templates:
-//
-//	{{ lucide "split-square-vertical" }}
-//
-// Direct usage in Go:
-//
-//	lucide.SplitSquareVertical()
-//	lucide.SplitSquareVertical(lucide.Options{Size: 32, Class: "my-icon"})
-func SplitSquareVertical(opts ...Options) template.HTML {
-	return SquareSplitVertical(opts...)
+	return buildSVG(`<path d="M11 15H7" /> <path d="M15.41 2.49a.6.6 0 0 1 1.18 0l.63 3.334a1.2 1.2 0 0 0 .956.955l3.334.631a.6.6 0 0 1 0 1.18l-3.334.63a1.2 1.2 0 0 0-.955.956l-.631 3.334a.6.6 0 0 1-1.18 0l-.63-3.334a1.2 1.2 0 0 0-.956-.955L10.49 8.59a.6.6 0 0 1 0-1.18l3.334-.63a1.2 1.2 0 0 0 .955-.956z" /> <path d="M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6" /> <path d="M9 13v4" />`, opt)
 }
 
 // SquareSquare renders the "square-square" icon.
@@ -51695,7 +52578,7 @@ func SquaresExclude(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M16 12v2a2 2 0 0 1-2 2H9a1 1 0 0 0-1 1v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2h0" /> <path d="M4 16a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3a1 1 0 0 1-1 1h-5a2 2 0 0 0-2 2v2" />`, opt)
+	return buildSVG(`<path d="M16 12v2a2 2 0 0 1-2 2H9a1 1 0 0 0-1 1v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2" /> <path d="M4 16a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3a1 1 0 0 1-1 1h-5a2 2 0 0 0-2 2v2" />`, opt)
 }
 
 // SquaresIntersect renders the "squares-intersect" icon.
@@ -51935,7 +52818,7 @@ func Star(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />`, opt)
+	return buildSVG(`<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" />`, opt)
 }
 
 // StarCheck renders the "star-check" icon.
@@ -52511,7 +53394,7 @@ func StrokeLineCapButt(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14 12h2" /> <path d="M2 12h2" /> <path d="M2 4h18a2 2 0 012 2v12a2 2 0 01-2 2H2" /> <path d="M20 12h2" /> <path d="M8 12h2" />`, opt)
+	return buildSVG(`<path d="M14 12h2" /> <path d="M2 12h2" /> <path d="M2 4h18a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2" /> <path d="M20 12h2" /> <path d="M8 12h2" />`, opt)
 }
 
 // StrokeLineCapRound renders the "stroke-line-cap-round" icon.
@@ -52535,7 +53418,7 @@ func StrokeLineCapRound(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M13.99 12H14" /> <path d="M2 12h2" /> <path d="M2 4h12a8 8 0 010 16H2" /> <path d="M8 12h2" />`, opt)
+	return buildSVG(`<path d="M13.99 12H14" /> <path d="M2 12h2" /> <path d="M2 4h12a8 8 0 0 1 0 16H2" /> <path d="M8 12h2" />`, opt)
 }
 
 // StrokeLineCapSquare renders the "stroke-line-cap-square" icon.
@@ -52559,7 +53442,7 @@ func StrokeLineCapSquare(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M13.99 12H14" /> <path d="M2 12h2" /> <path d="M2 4h18a2 2 0 012 2v12a2 2 0 01-2 2H2" /> <path d="M8 12h2" />`, opt)
+	return buildSVG(`<path d="M13.99 12H14" /> <path d="M2 12h2" /> <path d="M2 4h18a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2" /> <path d="M8 12h2" />`, opt)
 }
 
 // StrokeLineJoinBevel renders the "stroke-line-join-bevel" icon.
@@ -52583,7 +53466,7 @@ func StrokeLineJoinBevel(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 21v-2.002" /> <path d="M3 3h8.002a2.4 2.4 0 011.704.706l7.588 7.588A2.4 2.4 0 0121 12.998V21" /> <path d="M5 13H3" /> <path d="M9 13h1a1 1 0 011 1v1" />`, opt)
+	return buildSVG(`<path d="M11 21v-2.002" /> <path d="M3 3h8.002a2.4 2.4 0 0 1 1.704.706l7.588 7.588A2.4 2.4 0 0 1 21 12.998V21" /> <path d="M5 13H3" /> <path d="M9 13h1a1 1 0 0 1 1 1v1" />`, opt)
 }
 
 // StrokeLineJoinMiter renders the "stroke-line-join-miter" icon.
@@ -52607,7 +53490,7 @@ func StrokeLineJoinMiter(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 21v-2.002" /> <path d="M3 3h16a2 2 0 012 2v16" /> <path d="M5 13H3" /> <path d="M9 13h1a1 1 0 011 1v1" />`, opt)
+	return buildSVG(`<path d="M11 21v-2.002" /> <path d="M3 3h16a2 2 0 0 1 2 2v16" /> <path d="M5 13H3" /> <path d="M9 13h1a1 1 0 0 1 1 1v1" />`, opt)
 }
 
 // StrokeLineJoinRound renders the "stroke-line-join-round" icon.
@@ -52631,7 +53514,7 @@ func StrokeLineJoinRound(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 21v-2.002" /> <path d="M3 3h8a10 10 0 0110 10v8" /> <path d="M5 13H3" /> <path d="M9 13h1a1 1 0 011 1v1" />`, opt)
+	return buildSVG(`<path d="M11 21v-2.002" /> <path d="M3 3h8a10 10 0 0 1 10 10v8" /> <path d="M5 13H3" /> <path d="M9 13h1a1 1 0 0 1 1 1v1" />`, opt)
 }
 
 // StrokeWidth renders the "stroke-width" icon.
@@ -52847,7 +53730,7 @@ func Sunrise(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 3v6" /> <path d="M16 17a4 4 0 00-8 0" /> <path d="m19.07 9.93-1.41 1.41" /> <path d="M2 17h2" /> <path d="M20 17h2" /> <path d="M22 21H2" /> <path d="m4.93 9.93 1.41 1.41" /> <path d="m9 6 3-3 3 3" />`, opt)
+	return buildSVG(`<path d="M12 3v6" /> <path d="M16 17a4 4 0 0 0-8 0" /> <path d="m19.07 9.93-1.41 1.41" /> <path d="M2 17h2" /> <path d="M20 17h2" /> <path d="M22 21H2" /> <path d="m4.93 9.93 1.41 1.41" /> <path d="m9 6 3-3 3 3" />`, opt)
 }
 
 // Sunset renders the "sunset" icon.
@@ -52871,7 +53754,7 @@ func Sunset(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 9V3" /> <path d="m15 6-3 3-3-3" /> <path d="M16 17a4 4 0 00-8 0" /> <path d="m19.07 9.93-1.41 1.41" /> <path d="M2 17h2" /> <path d="M20 17h2" /> <path d="M22 21H2" /> <path d="m4.93 9.93 1.41 1.41" />`, opt)
+	return buildSVG(`<path d="M12 9V3" /> <path d="m15 6-3 3-3-3" /> <path d="M16 17a4 4 0 0 0-8 0" /> <path d="m19.07 9.93-1.41 1.41" /> <path d="M2 17h2" /> <path d="M20 17h2" /> <path d="M22 21H2" /> <path d="m4.93 9.93 1.41 1.41" />`, opt)
 }
 
 // Superscript renders the "superscript" icon.
@@ -52919,7 +53802,7 @@ func SwatchBook(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 17a4 4 0 0 1-8 0V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2Z" /> <path d="M16.7 13H19a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H7" /> <path d="M 7 17h.01" /> <path d="m11 8 2.3-2.3a2.4 2.4 0 0 1 3.404.004L18.6 7.6a2.4 2.4 0 0 1 .026 3.434L9.9 19.8" />`, opt)
+	return buildSVG(`<path d="M11 17a4 4 0 0 1-8 0V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2Z" /> <path d="M16.7 13H19a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H7" /> <path d="M7 17h.01" /> <path d="m11 8 2.3-2.3a2.4 2.4 0 0 1 3.404.004L18.6 7.6a2.4 2.4 0 0 1 .026 3.434L9.9 19.8" />`, opt)
 }
 
 // SwissFranc renders the "swiss-franc" icon.
@@ -52943,7 +53826,7 @@ func SwissFranc(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 10h7" /> <path d="M10 20V5a1 1 0 011-1h7" /> <path d="M6 16h9" />`, opt)
+	return buildSVG(`<path d="M10 10h7" /> <path d="M10 20V5a1 1 0 0 1 1-1h7" /> <path d="M6 16h9" />`, opt)
 }
 
 // SwitchCamera renders the "switch-camera" icon.
@@ -52991,7 +53874,7 @@ func Sword(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m11 19-6-6" /> <path d="m5 21-2-2" /> <path d="m8 16-4 4" /> <path d="M9.5 17.5 20.414 6.586A2 2 0 0021 5.172V3h-2.172a2 2 0 00-1.414.586L6.5 14.5" />`, opt)
+	return buildSVG(`<path d="m11 19-6-6" /> <path d="m5 21-2-2" /> <path d="m8 16-4 4" /> <path d="M9.5 17.5 20.414 6.586A2 2 0 0 0 21 5.172V3h-2.172a2 2 0 0 0-1.414.586L6.5 14.5" />`, opt)
 }
 
 // Swords renders the "swords" icon.
@@ -53015,7 +53898,7 @@ func Swords(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m13 19 6-6" /> <path d="M14.5 17.5 3.586 6.586A2 2 0 013 5.172V3h2.172a2 2 0 011.414.586L17.5 14.5" /> <path d="m14.828 6.172 2.586-2.586A2 2 0 0118.828 3H21v2.172a2 2 0 01-.586 1.414l-2.586 2.586" /> <path d="m16 16 4 4" /> <path d="m19 21 2-2" /> <path d="m5 14 4 4" /> <path d="m5 21-2-2" /> <path d="M7.5 16.5 4 20" />`, opt)
+	return buildSVG(`<path d="m13 19 6-6" /> <path d="M14.5 17.5 3.586 6.586A2 2 0 0 1 3 5.172V3h2.172a2 2 0 0 1 1.414.586L17.5 14.5" /> <path d="m14.828 6.172 2.586-2.586A2 2 0 0 1 18.828 3H21v2.172a2 2 0 0 1-.586 1.414l-2.586 2.586" /> <path d="m16 16 4 4" /> <path d="m19 21 2-2" /> <path d="m5 14 4 4" /> <path d="m5 21-2-2" /> <path d="M7.5 16.5 4 20" />`, opt)
 }
 
 // Syringe renders the "syringe" icon.
@@ -53255,7 +54138,7 @@ func TableTennis(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M20.925 15.271A9 9 0 006.636 4.636L4.775 6.497a6 6 0 000 8.486l.267.267a.5.5 0 010 .707l-2.416 2.416a1 1 0 103.001 3l2.42-2.422a.5.5 0 01.708 0l.267.267a6 6 0 006.03 1.487" /> <path d="M3.79 7.79 14 18" /> <circle cx="18" cy="18" r="4" />`, opt)
+	return buildSVG(`<path d="M20.925 15.271A9 9 0 0 0 6.636 4.636L4.775 6.497a6 6 0 0 0 0 8.486l.267.267a.5.5 0 0 1 0 .707l-2.416 2.416a1 1 0 1 0 3.001 3l2.42-2.422a.5.5 0 0 1 .708 0l.267.267a6 6 0 0 0 6.03 1.487" /> <path d="M3.79 7.79 14 18" /> <circle cx="18" cy="18" r="4" />`, opt)
 }
 
 // Tablet renders the "tablet" icon.
@@ -53303,7 +54186,7 @@ func TabletSmartphone(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M5 4a2 2 0 012-2h12a2 2 0 012 2v16a2 2 0 01-2 2h-4.4" /> <path d="M7 18h.01" /> <rect x="3" y="8" width="8" height="14" rx="2" />`, opt)
+	return buildSVG(`<path d="M5 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2h-4.4" /> <path d="M7 18h.01" /> <rect x="3" y="8" width="8" height="14" rx="2" />`, opt)
 }
 
 // Tablets renders the "tablets" icon.
@@ -53639,7 +54522,7 @@ func TennisBall(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<circle cx="12" cy="12" r="10" /> <path d="M2 12A10 10 0 0012 2" /> <path d="M22 12a10 10 0 00-10 10" />`, opt)
+	return buildSVG(`<circle cx="12" cy="12" r="10" /> <path d="M2 12A10 10 0 0 0 12 2" /> <path d="M22 12a10 10 0 0 0-10 10" />`, opt)
 }
 
 // Tent renders the "tent" icon.
@@ -53735,7 +54618,7 @@ func TestTube(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14.5 2v17.5c0 1.4-1.1 2.5-2.5 2.5c-1.4 0-2.5-1.1-2.5-2.5V2" /> <path d="M8.5 2h7" /> <path d="M14.5 16h-5" />`, opt)
+	return buildSVG(`<path d="M14.5 2v17.5c0 1.4-1.1 2.5-2.5 2.5s-2.5-1.1-2.5-2.5V2" /> <path d="M8.5 2h7" /> <path d="M14.5 16h-5" />`, opt)
 }
 
 // TestTubeDiagonal renders the "test-tube-diagonal" icon.
@@ -53759,7 +54642,7 @@ func TestTubeDiagonal(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M21 7 6.82 21.18a2.83 2.83 0 0 1-3.99-.01a2.83 2.83 0 0 1 0-4L17 3" /> <path d="m16 2 6 6" /> <path d="M12 16H4" />`, opt)
+	return buildSVG(`<path d="M21 7 6.82 21.18a2.83 2.83 0 0 1-3.99-.01 2.83 2.83 0 0 1 0-4L17 3" /> <path d="m16 2 6 6" /> <path d="M12 16H4" />`, opt)
 }
 
 // TestTube2 is an alias for TestTubeDiagonal.
@@ -53801,7 +54684,7 @@ func TestTubes(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M9 2v17.5A2.5 2.5 0 0 1 6.5 22A2.5 2.5 0 0 1 4 19.5V2" /> <path d="M20 2v17.5a2.5 2.5 0 0 1-2.5 2.5a2.5 2.5 0 0 1-2.5-2.5V2" /> <path d="M3 2h7" /> <path d="M14 2h7" /> <path d="M9 16H4" /> <path d="M20 16h-5" />`, opt)
+	return buildSVG(`<path d="M9 2v17.5A2.5 2.5 0 0 1 6.5 22 2.5 2.5 0 0 1 4 19.5V2" /> <path d="M20 2v17.5a2.5 2.5 0 0 1-2.5 2.5 2.5 2.5 0 0 1-2.5-2.5V2" /> <path d="M3 2h7" /> <path d="M14 2h7" /> <path d="M9 16H4" /> <path d="M20 16h-5" />`, opt)
 }
 
 // TextAlignCenter renders the "text-align-center" icon.
@@ -54173,7 +55056,7 @@ func TextPen(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 12H3" /> <path d="M21 5H3" /> <path d="M21.377 14.626a1 1 0 10-3.004-3.004l-5.01 5.012a2 2 0 00-.506.854l-.837 2.87a.5.5 0 00.62.62l2.87-.837a2 2 0 00.854-.506z" /> <path d="M8 19H3" />`, opt)
+	return buildSVG(`<path d="M12 12H3" /> <path d="M21 5H3" /> <path d="M21.377 14.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" /> <path d="M8 19H3" />`, opt)
 }
 
 // TextQuote renders the "text-quote" icon.
@@ -54311,7 +55194,7 @@ func Thermometer(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z" />`, opt)
+	return buildSVG(`<path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0" />`, opt)
 }
 
 // ThermometerSnowflake renders the "thermometer-snowflake" icon.
@@ -54383,7 +55266,7 @@ func ThumbsDown(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z" /> <path d="M17 14V2" />`, opt)
+	return buildSVG(`<path d="M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88" /> <path d="M17 14V2" />`, opt)
 }
 
 // ThumbsUp renders the "thumbs-up" icon.
@@ -54407,7 +55290,7 @@ func ThumbsUp(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z" /> <path d="M7 10v12" />`, opt)
+	return buildSVG(`<path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88" /> <path d="M7 10v12" />`, opt)
 }
 
 // TicTacToe renders the "tic-tac-toe" icon.
@@ -54839,7 +55722,7 @@ func Tombstone(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 10h2" /> <path d="M19 21V10a7 7 0 00-14 0v11" /> <path d="M2 21h20" /> <path d="M9 14h6" />`, opt)
+	return buildSVG(`<path d="M11 10h2" /> <path d="M19 21V10a7 7 0 0 0-14 0v11" /> <path d="M2 21h20" /> <path d="M9 14h6" />`, opt)
 }
 
 // ToolCase renders the "tool-case" icon.
@@ -54863,7 +55746,7 @@ func ToolCase(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 15h4" /> <path d="m14.5 4.058.571-1.429a1 1 0 011.3-.558l5 2a1 1 0 01.549.534.88.88 0 01.01.765l-2.332 5.83" /> <path d="M15.634 11a2 2 0 00-.186-.34l-1.17-1.757 1.31-1.656a2 2 0 00-2.109-3.165l-2.032.57-1.17-1.758a2 2 0 00-3.664 1.028l-.086 2.11-2.032.568a2 2 0 00-.155 3.8l1.617.6" /> <path d="M4 12.006A1 1 0 014.994 11H19a1 1 0 011 1v7a2 2 0 01-2 2H6a2 2 0 01-2-2z" />`, opt)
+	return buildSVG(`<path d="M10 15h4" /> <path d="m14.5 4.058.571-1.429a1 1 0 0 1 1.3-.558l5 2a1 1 0 0 1 .549.534.88.88 0 0 1 .01.765l-2.332 5.83" /> <path d="M15.634 11a2 2 0 0 0-.186-.34l-1.17-1.757 1.31-1.656a2 2 0 0 0-2.109-3.165l-2.032.57-1.17-1.758a2 2 0 0 0-3.664 1.028l-.086 2.11-2.032.568a2 2 0 0 0-.155 3.8l1.617.6" /> <path d="M4 12.006A1 1 0 0 1 4.994 11H19a1 1 0 0 1 1 1v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z" />`, opt)
 }
 
 // Toolbox renders the "toolbox" icon.
@@ -54887,7 +55770,7 @@ func Toolbox(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M16 12v4" /> <path d="M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2" /> <path d="M17 6a2 2 0 011.414.586l3 3A2 2 0 0122 11v8a2 2 0 01-2 2H4a2 2 0 01-2-2v-8a2 2 0 01.586-1.414l3-3A2 2 0 017 6z" /> <path d="M2 14h20" /> <path d="M8 12v4" />`, opt)
+	return buildSVG(`<path d="M16 12v4" /> <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" /> <path d="M17 6a2 2 0 0 1 1.414.586l3 3A2 2 0 0 1 22 11v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 .586-1.414l3-3A2 2 0 0 1 7 6z" /> <path d="M2 14h20" /> <path d="M8 12v4" />`, opt)
 }
 
 // Toothbrush renders the "toothbrush" icon.
@@ -54911,7 +55794,7 @@ func Toothbrush(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15 11c-2 2-4 2-6 4l-7 7" /> <path d="m22 4-7.414 7.414-2-2A2 2 0 0114 6c0-.512.196-1.024.586-1.414A2 2 0 0116 4a2 2 0 013.262-1.552l2.152 2.138" />`, opt)
+	return buildSVG(`<path d="M15 11c-2 2-4 2-6 4l-7 7" /> <path d="m22 4-7.414 7.414-2-2A2 2 0 0 1 14 6c0-.512.196-1.024.586-1.414A2 2 0 0 1 16 4a2 2 0 0 1 3.262-1.552l2.152 2.138" />`, opt)
 }
 
 // ToothbrushSparkles renders the "toothbrush-sparkles" icon.
@@ -54935,7 +55818,7 @@ func ToothbrushSparkles(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 3H8" /> <path d="M14.586 11.414 22 4" /> <path d="M15 11a8 8 0 01-.429.4" /> <path d="m2 22 7-7c1.857-1.857 3.714-1.99 5.571-3.6l-1.985-1.986A2 2 0 0114 6a2 2 0 012-2 2 2 0 013.262-1.552l2.152 2.138" /> <path d="M20 15v4" /> <path d="M22 17h-4" /> <path d="M4 5v4" /> <path d="M6 7H2" /> <path d="M9 2v2" />`, opt)
+	return buildSVG(`<path d="M10 3H8" /> <path d="M14.586 11.414 22 4" /> <path d="M15 11a8 8 0 0 1-.429.4" /> <path d="m2 22 7-7c1.857-1.857 3.714-1.99 5.571-3.6l-1.985-1.986A2 2 0 0 1 14 6a2 2 0 0 1 2-2 2 2 0 0 1 3.262-1.552l2.152 2.138" /> <path d="M20 15v4" /> <path d="M22 17h-4" /> <path d="M4 5v4" /> <path d="M6 7H2" /> <path d="M9 2v2" />`, opt)
 }
 
 // Tornado renders the "tornado" icon.
@@ -55175,7 +56058,7 @@ func Trailer(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 11.341V10" /> <path d="M14 13v-3" /> <path d="M18 17V8a2 2 0 00-2-2H4a2 2 0 00-2 2v7a2 2 0 002 2h2" /> <path d="M22 15v1a1 1 0 01-1 1H10" /> <path d="M6 11.341V10" /> <circle cx="8" cy="17" r="2" />`, opt)
+	return buildSVG(`<path d="M10 11.341V10" /> <path d="M14 13v-3" /> <path d="M18 17V8a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2" /> <path d="M22 15v1a1 1 0 0 1-1 1H10" /> <path d="M6 11.341V10" /> <circle cx="8" cy="17" r="2" />`, opt)
 }
 
 // TrainFront renders the "train-front" icon.
@@ -55247,7 +56130,7 @@ func TrainHighSpeed(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M2 21h20" /> <path d="M2 3c4 0 11 0 18 7 2 2 4 7 -2 7 H2" /> <path d="M2 9h3a1 1 0 0 1 0 4H2" /> <path d="M9 4c0 4 3 7 11 7" />`, opt)
+	return buildSVG(`<path d="M2 21h20" /> <path d="M2 3c4 0 11 0 18 7 2 2 4 7-2 7H2" /> <path d="M2 9h3a1 1 0 0 1 0 4H2" /> <path d="M9 4c0 4 3 7 11 7" />`, opt)
 }
 
 // TrainTrack renders the "train-track" icon.
@@ -55427,7 +56310,7 @@ func TrashOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 11v6" /> <path d="M14 17v-3" /> <path d="M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-1.576.768" /> <path d="M19 6v7.344" /> <path d="m2 2 20 20" /> <path d="M21 6h-9.344" /> <path d="M3 6h3" /> <path d="M5 6v14a2 2 0 002 2h10a2 2 0 002-2v-1" />`, opt)
+	return buildSVG(`<path d="M10 11v6" /> <path d="M14 17v-3" /> <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-1.576.768" /> <path d="M19 6v7.344" /> <path d="m2 2 20 20" /> <path d="M21 6h-9.344" /> <path d="M3 6h3" /> <path d="M5 6v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-1" />`, opt)
 }
 
 // TreeDeciduous renders the "tree-deciduous" icon.
@@ -55517,7 +56400,7 @@ func TreePine(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m17 14 3 3.3a1 1 0 0 1-.7 1.7H4.7a1 1 0 0 1-.7-1.7L7 14h-.3a1 1 0 0 1-.7-1.7L9 9h-.2A1 1 0 0 1 8 7.3L12 3l4 4.3a1 1 0 0 1-.8 1.7H15l3 3.3a1 1 0 0 1-.7 1.7H17Z" /> <path d="M12 22v-3" />`, opt)
+	return buildSVG(`<path d="m17 14 3 3.3a1 1 0 0 1-.7 1.7H4.7a1 1 0 0 1-.7-1.7L7 14h-.3a1 1 0 0 1-.7-1.7L9 9h-.2A1 1 0 0 1 8 7.3L12 3l4 4.3a1 1 0 0 1-.8 1.7H15l3 3.3a1 1 0 0 1-.7 1.7z" /> <path d="M12 22v-3" />`, opt)
 }
 
 // Trees renders the "trees" icon.
@@ -55541,7 +56424,7 @@ func Trees(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0Z" /> <path d="M7 16v6" /> <path d="M13 19v3" /> <path d="M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5" />`, opt)
+	return buildSVG(`<path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0" /> <path d="M7 16v6" /> <path d="M13 19v3" /> <path d="M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5" />`, opt)
 }
 
 // TrendingDown renders the "trending-down" icon.
@@ -55861,7 +56744,7 @@ func TurkishLira(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m14 10-8 4" /> <path d="M14 5 6 9" /> <path d="M18 12a8 8 0 01-7.003 7.937c-.547.07-.997-.385-.997-.937V4" />`, opt)
+	return buildSVG(`<path d="m14 10-8 4" /> <path d="M14 5 6 9" /> <path d="M18 12a8 8 0 0 1-7.003 7.937c-.547.07-.997-.385-.997-.937V4" />`, opt)
 }
 
 // Turntable renders the "turntable" icon.
@@ -55909,7 +56792,7 @@ func Turtle(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m12 10 2 4v3a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-3a8 8 0 1 0-16 0v3a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-3l2-4h4Z" /> <path d="M4.82 7.9 8 10" /> <path d="M15.18 7.9 12 10" /> <path d="M16.93 10H20a2 2 0 0 1 0 4H2" />`, opt)
+	return buildSVG(`<path d="m12 10 2 4v3a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-3a8 8 0 1 0-16 0v3a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-3l2-4z" /> <path d="M4.82 7.9 8 10" /> <path d="M15.18 7.9 12 10" /> <path d="M16.93 10H20a2 2 0 0 1 0 4H2" />`, opt)
 }
 
 // Tv renders the "tv" icon.
@@ -56167,7 +57050,7 @@ func Undo2(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M9 14 4 9l5-5" /> <path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11" />`, opt)
+	return buildSVG(`<path d="M9 14 4 9l5-5" /> <path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5 5.5 5.5 0 0 1-5.5 5.5H11" />`, opt)
 }
 
 // UndoDot renders the "undo-dot" icon.
@@ -56258,54 +57141,6 @@ func University(opts ...Options) template.HTML {
 //	lucide.School2(lucide.Options{Size: 32, Class: "my-icon"})
 func School2(opts ...Options) template.HTML {
 	return University(opts...)
-}
-
-// Unlink renders the "unlink" icon.
-//
-// Usage in templates:
-//
-//	{{ lucide "unlink" }}
-//
-// Direct usage in Go:
-//
-//	lucide.Unlink()
-//	lucide.Unlink(lucide.Options{Size: 32, Class: "my-icon"})
-func Unlink(opts ...Options) template.HTML {
-	opt := Options{Size: 24, StrokeWidth: 2}
-	if len(opts) > 0 {
-		opt = opts[0]
-		if opt.Size == 0 {
-			opt.Size = 24
-		}
-		if opt.StrokeWidth == 0 {
-			opt.StrokeWidth = 2
-		}
-	}
-	return buildSVG(`<path d="m18.84 12.25 1.72-1.71h-.02a5.004 5.004 0 0 0-.12-7.07 5.006 5.006 0 0 0-6.95 0l-1.72 1.71" /> <path d="m5.17 11.75-1.71 1.71a5.004 5.004 0 0 0 .12 7.07 5.006 5.006 0 0 0 6.95 0l1.71-1.71" /> <line x1="8" x2="8" y1="2" y2="5" /> <line x1="2" x2="5" y1="8" y2="8" /> <line x1="16" x2="16" y1="19" y2="22" /> <line x1="19" x2="22" y1="16" y2="16" />`, opt)
-}
-
-// Unlink2 renders the "unlink-2" icon.
-//
-// Usage in templates:
-//
-//	{{ lucide "unlink-2" }}
-//
-// Direct usage in Go:
-//
-//	lucide.Unlink2()
-//	lucide.Unlink2(lucide.Options{Size: 32, Class: "my-icon"})
-func Unlink2(opts ...Options) template.HTML {
-	opt := Options{Size: 24, StrokeWidth: 2}
-	if len(opts) > 0 {
-		opt = opts[0]
-		if opt.Size == 0 {
-			opt.Size = 24
-		}
-		if opt.StrokeWidth == 0 {
-			opt.StrokeWidth = 2
-		}
-	}
-	return buildSVG(`<path d="M15 7h2a5 5 0 0 1 0 10h-2m-6 0H7A5 5 0 0 1 7 7h2" />`, opt)
 }
 
 // Unplug renders the "unplug" icon.
@@ -56497,7 +57332,7 @@ func UserExclamationPoint(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15 15H9a4 4 0 00-4 4v2" /> <path d="M18.988 13v4" /> <path d="M18.988 21h.01" /> <circle cx="12" cy="7" r="4" />`, opt)
+	return buildSVG(`<path d="M15 15H9a4 4 0 0 0-4 4v2" /> <path d="M18.988 13v4" /> <path d="M18.988 21h.01" /> <circle cx="12" cy="7" r="4" />`, opt)
 }
 
 // UserGroup renders the "user-group" icon.
@@ -56521,7 +57356,7 @@ func UserGroup(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M17 21v-1a2 2 0 00-2-2H9a2 2 0 00-2 2v1" /> <path d="M19 10h1a2 2 0 012 2v1" /> <path d="M5 10H4a2 2 0 00-2 2v1" /> <circle cx="12" cy="11" r="3" /> <circle cx="18" cy="4" r="2" /> <circle cx="6" cy="4" r="2" />`, opt)
+	return buildSVG(`<path d="M17 21v-1a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2v1" /> <path d="M19 10h1a2 2 0 0 1 2 2v1" /> <path d="M5 10H4a2 2 0 0 0-2 2v1" /> <circle cx="12" cy="11" r="3" /> <circle cx="18" cy="4" r="2" /> <circle cx="6" cy="4" r="2" />`, opt)
 }
 
 // UserKey renders the "user-key" icon.
@@ -56773,7 +57608,7 @@ func UserRoundClock(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M17 15.5v1.7l1 .625" /> <path d="M2 21a8 8 0 016.898-7.924" /> <path d="M8.987 12.897a5 5 0 116.008-4.673" /> <circle cx="17" cy="17" r="5" />`, opt)
+	return buildSVG(`<path d="M17 15.5v1.7l1 .625" /> <path d="M2 21a8 8 0 0 1 6.898-7.924" /> <path d="M8.987 12.897a5 5 0 1 1 6.008-4.673" /> <circle cx="17" cy="17" r="5" />`, opt)
 }
 
 // UserRoundCog renders the "user-round-cog" icon.
@@ -56839,7 +57674,7 @@ func UserRoundExclamationPoint(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M19.99 13v4" /> <path d="M19.99 21H20" /> <path d="M4 21a8 8 0 0111.99-6.934" /> <circle cx="12" cy="8" r="5" />`, opt)
+	return buildSVG(`<path d="M19.99 13v4" /> <path d="M19.99 21H20" /> <path d="M4 21a8 8 0 0 1 11.99-6.934" /> <circle cx="12" cy="8" r="5" />`, opt)
 }
 
 // UserRoundGroup renders the "user-round-group" icon.
@@ -56863,7 +57698,7 @@ func UserRoundGroup(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M17 21a5 5 0 00-10 0" /> <path d="M22 10.5a3.5 3.5 0 00-5.507-2.868" /> <path d="M7.507 7.632A3.5 3.5 0 002 10.5" /> <circle cx="12" cy="13" r="3" /> <circle cx="18.5" cy="4.5" r="2.5" /> <circle cx="5.5" cy="4.5" r="2.5" />`, opt)
+	return buildSVG(`<path d="M17 21a5 5 0 0 0-10 0" /> <path d="M22 10.5a3.5 3.5 0 0 0-5.507-2.868" /> <path d="M7.507 7.632A3.5 3.5 0 0 0 2 10.5" /> <circle cx="12" cy="13" r="3" /> <circle cx="18.5" cy="4.5" r="2.5" /> <circle cx="5.5" cy="4.5" r="2.5" />`, opt)
 }
 
 // UserRoundKey renders the "user-round-key" icon.
@@ -57070,6 +57905,30 @@ func UserRoundStar(opts ...Options) template.HTML {
 	return buildSVG(`<path d="M16.051 12.616a1 1 0 0 1 1.909.024l.737 1.452a1 1 0 0 0 .737.535l1.634.256a1 1 0 0 1 .588 1.806l-1.172 1.168a1 1 0 0 0-.282.866l.259 1.613a1 1 0 0 1-1.541 1.134l-1.465-.75a1 1 0 0 0-.912 0l-1.465.75a1 1 0 0 1-1.539-1.133l.258-1.613a1 1 0 0 0-.282-.867l-1.156-1.152a1 1 0 0 1 .572-1.822l1.633-.256a1 1 0 0 0 .737-.535z" /> <path d="M2 21a8 8 0 0 1 6.778-7.905" /> <path d="M8.927 12.885a5 5 0 1 1 6.061-4.535" />`, opt)
 }
 
+// UserRoundStethoscope renders the "user-round-stethoscope" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "user-round-stethoscope" }}
+//
+// Direct usage in Go:
+//
+//	lucide.UserRoundStethoscope()
+//	lucide.UserRoundStethoscope(lucide.Options{Size: 32, Class: "my-icon"})
+func UserRoundStethoscope(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M12 21a2 2.5 0 0 1 4 0" /> <path d="M14 13.258V18.5" /> <path d="M20 21a8 8 0 0 0-16 0" /> <path d="M8 14.08V19" /> <circle cx="12" cy="8" r="5" />`, opt)
+}
+
 // UserRoundX renders the "user-round-x" icon.
 //
 // Usage in templates:
@@ -57253,7 +58112,7 @@ func UsersCollaboration(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12.925 3.047a9 9 0 017.616 6.11" /> <path d="M13 22a2 2 0 012-2h4a2 2 0 012 2" /> <path d="M3 12a2 2 0 012-2h4a2 2 0 012 2" /> <path d="M3.889 15.9a9 9 0 005.247 4.632" /> <circle cx="17" cy="14" r="2" /> <circle cx="7" cy="4" r="2" />`, opt)
+	return buildSVG(`<path d="M12.925 3.047a9 9 0 0 1 7.616 6.11" /> <path d="M13 22a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2" /> <path d="M3 12a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2" /> <path d="M3.889 15.9a9 9 0 0 0 5.247 4.632" /> <circle cx="17" cy="14" r="2" /> <circle cx="7" cy="4" r="2" />`, opt)
 }
 
 // UsersRound renders the "users-round" icon.
@@ -57319,7 +58178,7 @@ func UsersRoundCollaboration(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M20.453 8.911a9 9 0 00-6.696-5.738" /> <path d="M21 22a4 4 0 00-8 0" /> <path d="M3 12a4 4 0 017.963-.543" /> <path d="M3.889 15.9a9 9 0 005.247 4.632" /> <circle cx="17" cy="15" r="3" /> <circle cx="7" cy="5" r="3" />`, opt)
+	return buildSVG(`<path d="M20.453 8.911a9 9 0 0 0-6.696-5.738" /> <path d="M21 22a4 4 0 0 0-8 0" /> <path d="M3 12a4 4 0 0 1 7.963-.543" /> <path d="M3.889 15.9a9 9 0 0 0 5.247 4.632" /> <circle cx="17" cy="15" r="3" /> <circle cx="7" cy="5" r="3" />`, opt)
 }
 
 // Utensils renders the "utensils" icon.
@@ -57343,7 +58202,7 @@ func Utensils(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" /> <path d="M7 2v20" /> <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7" />`, opt)
+	return buildSVG(`<path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" /> <path d="M7 2v20" /> <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7" />`, opt)
 }
 
 // ForkKnife is an alias for Utensils.
@@ -57385,7 +58244,7 @@ func UtensilsCrossed(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8" /> <path d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7" /> <path d="m2.1 21.8 6.4-6.3" /> <path d="m19 5-7 7" />`, opt)
+	return buildSVG(`<path d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8" /> <path d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0zm0 0 7 7" /> <path d="m2.1 21.8 6.4-6.3" /> <path d="m19 5-7 7" />`, opt)
 }
 
 // ForkKnifeCrossed is an alias for UtensilsCrossed.
@@ -57547,7 +58406,7 @@ func VectorSquare(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M17.055 4.533a24 24 0 00-10.11 0" /> <path d="M19.467 17.055a24 24 0 000-10.11" /> <path d="M4.533 6.945a24 24 0 000 10.11" /> <path d="M6.945 19.467a24 24 0 0010.11 0" /> <circle cx="19" cy="19" r="2" /> <circle cx="19" cy="5" r="2" /> <circle cx="5" cy="19" r="2" /> <circle cx="5" cy="5" r="2" />`, opt)
+	return buildSVG(`<path d="M17.055 4.533a24 24 0 0 0-10.11 0" /> <path d="M19.467 17.055a24 24 0 0 0 0-10.11" /> <path d="M4.533 6.945a24 24 0 0 0 0 10.11" /> <path d="M6.945 19.467a24 24 0 0 0 10.11 0" /> <circle cx="19" cy="19" r="2" /> <circle cx="19" cy="5" r="2" /> <circle cx="5" cy="19" r="2" /> <circle cx="5" cy="5" r="2" />`, opt)
 }
 
 // Vegan renders the "vegan" icon.
@@ -57691,7 +58550,7 @@ func VibrateOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10.657 5H14a2 2 0 012 2v3.343" /> <path d="M16 16v1a2 2 0 01-2 2h-4a2 2 0 01-2-2V8" /> <path d="m2 2 20 20" /> <path d="m2 8 2 2-2 2 2 2-2 2" /> <path d="m22 8-2 2 2 2-2 2 2 2" />`, opt)
+	return buildSVG(`<path d="M10.657 5H14a2 2 0 0 1 2 2v3.343" /> <path d="M16 16v1a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8" /> <path d="m2 2 20 20" /> <path d="m2 8 2 2-2 2 2 2-2 2" /> <path d="m22 8-2 2 2 2-2 2 2 2" />`, opt)
 }
 
 // Video renders the "video" icon.
@@ -57835,7 +58694,7 @@ func VirusOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10.01 10h.01" /> <path d="M12 14.991h.01" /> <path d="M12 22v-3" /> <path d="M12 2v3" /> <path d="M13 22h-2" /> <path d="M13 2h-2" /> <path d="m16.5 19.794-1-1.733" /> <path d="m16.5 4.205-1 1.732" /> <path d="M18.891 13.235a7 7 0 00-8.126-8.126" /> <path d="m19.794 7.5-1.732 1" /> <path d="M2 12h3" /> <path d="M2 13v-2" /> <path d="m2 2 20 20" /> <path d="M22 12h-3" /> <path d="M22 13v-2" /> <path d="m4.206 16.5 1.732-1" /> <path d="m4.206 7.5 1.732 1" /> <path d="M7.05 7.05a7 7 0 009.9 9.9" /> <path d="m7.5 19.794 1-1.733" /> <path d="M9 12h.01" />`, opt)
+	return buildSVG(`<path d="M10.01 10h.01" /> <path d="M12 14.991h.01" /> <path d="M12 22v-3" /> <path d="M12 2v3" /> <path d="M13 22h-2" /> <path d="M13 2h-2" /> <path d="m16.5 19.794-1-1.733" /> <path d="m16.5 4.205-1 1.732" /> <path d="M18.891 13.235a7 7 0 0 0-8.126-8.126" /> <path d="m19.794 7.5-1.732 1" /> <path d="M2 12h3" /> <path d="M2 13v-2" /> <path d="m2 2 20 20" /> <path d="M22 12h-3" /> <path d="M22 13v-2" /> <path d="m4.206 16.5 1.732-1" /> <path d="m4.206 7.5 1.732 1" /> <path d="M7.05 7.05a7 7 0 0 0 9.9 9.9" /> <path d="m7.5 19.794 1-1.733" /> <path d="M9 12h.01" />`, opt)
 }
 
 // Voicemail renders the "voicemail" icon.
@@ -58027,7 +58886,7 @@ func Vote(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m9 12 2 2 4-4" /> <path d="M5 7c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2v12H5V7Z" /> <path d="M22 19H2" />`, opt)
+	return buildSVG(`<path d="m9 12 2 2 4-4" /> <path d="M5 7c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2v12H5z" /> <path d="M22 19H2" />`, opt)
 }
 
 // Wallet renders the "wallet" icon.
@@ -58633,7 +59492,7 @@ func Wheat(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M2 22 16 8" /> <path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z" /> <path d="M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z" /> <path d="M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z" /> <path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z" /> <path d="M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z" /> <path d="M15.47 13.47 17 15l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z" /> <path d="M19.47 9.47 21 11l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L13 11l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z" />`, opt)
+	return buildSVG(`<path d="M2 22 16 8" /> <path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94" /> <path d="M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94" /> <path d="M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94" /> <path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4" /> <path d="M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0" /> <path d="M15.47 13.47 17 15l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 4.94 0" /> <path d="M19.47 9.47 21 11l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L13 11l1.53-1.53a3.5 3.5 0 0 1 4.94 0" />`, opt)
 }
 
 // WheatOff renders the "wheat-off" icon.
@@ -58657,7 +59516,7 @@ func WheatOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m2 22 10-10" /> <path d="m16 8-1.17 1.17" /> <path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z" /> <path d="m8 8-.53.53a3.5 3.5 0 0 0 0 4.94L9 15l1.53-1.53c.55-.55.88-1.25.98-1.97" /> <path d="M10.91 5.26c.15-.26.34-.51.56-.73L13 3l1.53 1.53a3.5 3.5 0 0 1 .28 4.62" /> <path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z" /> <path d="M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z" /> <path d="m16 16-.53.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.49 3.49 0 0 1 1.97-.98" /> <path d="M18.74 13.09c.26-.15.51-.34.73-.56L21 11l-1.53-1.53a3.5 3.5 0 0 0-4.62-.28" /> <line x1="2" x2="22" y1="2" y2="22" />`, opt)
+	return buildSVG(`<path d="m2 22 10-10" /> <path d="m16 8-1.17 1.17" /> <path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94" /> <path d="m8 8-.53.53a3.5 3.5 0 0 0 0 4.94L9 15l1.53-1.53c.55-.55.88-1.25.98-1.97" /> <path d="M10.91 5.26c.15-.26.34-.51.56-.73L13 3l1.53 1.53a3.5 3.5 0 0 1 .28 4.62" /> <path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4" /> <path d="M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0" /> <path d="m16 16-.53.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 1.97-.98" /> <path d="M18.74 13.09c.26-.15.51-.34.73-.56L21 11l-1.53-1.53a3.5 3.5 0 0 0-4.62-.28" /> <line x1="2" x2="22" y1="2" y2="22" />`, opt)
 }
 
 // Whistle renders the "whistle" icon.
@@ -58753,7 +59612,7 @@ func WifiCog(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m14.305 19.53.923-.382" /> <path d="m15.228 16.852-.923-.383" /> <path d="m16.852 15.228-.383-.923" /> <path d="m16.852 20.772-.383.924" /> <path d="m19.148 15.228.383-.923" /> <path d="m19.53 21.696-.382-.924" /> <path d="M2 8.82a15 15 0 0120 0" /> <path d="m20.772 16.852.924-.383" /> <path d="m20.772 19.148.924.383" /> <path d="M5 12.859a10 10 0 0110.18-2.342" /> <path d="M8.5 16.429a5 5 0 011.998-1.2" /> <circle cx="18" cy="18" r="3" />`, opt)
+	return buildSVG(`<path d="m14.305 19.53.923-.382" /> <path d="m15.228 16.852-.923-.383" /> <path d="m16.852 15.228-.383-.923" /> <path d="m16.852 20.772-.383.924" /> <path d="m19.148 15.228.383-.923" /> <path d="m19.53 21.696-.382-.924" /> <path d="M2 8.82a15 15 0 0 1 20 0" /> <path d="m20.772 16.852.924-.383" /> <path d="m20.772 19.148.924.383" /> <path d="M5 12.859a10 10 0 0 1 10.18-2.342" /> <path d="M8.5 16.429a5 5 0 0 1 1.998-1.2" /> <circle cx="18" cy="18" r="3" />`, opt)
 }
 
 // WifiHigh renders the "wifi-high" icon.
@@ -58801,7 +59660,7 @@ func WifiLock(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M2 8.82a15 15 0 0120 0" /> <path d="M20 16v-2a2 2 0 00-4 0v2" /> <path d="M5 12.859a10 10 0 018.436-2.756" /> <path d="M8.5 16.429a5 5 0 011.794-1.13" /> <rect x="14" y="16" width="8" height="5" rx="1" />`, opt)
+	return buildSVG(`<path d="M2 8.82a15 15 0 0 1 20 0" /> <path d="M20 16v-2a2 2 0 0 0-4 0v2" /> <path d="M5 12.859a10 10 0 0 1 8.436-2.756" /> <path d="M8.5 16.429a5 5 0 0 1 1.794-1.13" /> <rect x="14" y="16" width="8" height="5" rx="1" />`, opt)
 }
 
 // WifiLow renders the "wifi-low" icon.
@@ -58969,7 +59828,7 @@ func WindArrowDown(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 3v6" /> <path d="M12.8 20.6A2 2 0 1014 17H2" /> <path d="M17.5 9a2.5 2.5 0 112 4H2" /> <path d="m8 6 3 3 3-3" />`, opt)
+	return buildSVG(`<path d="M11 3v6" /> <path d="M12.8 20.6A2 2 0 1 0 14 17H2" /> <path d="M17.5 9a2.5 2.5 0 1 1 2 4H2" /> <path d="m8 6 3 3 3-3" />`, opt)
 }
 
 // WindArrowUp renders the "wind-arrow-up" icon.
@@ -58993,7 +59852,7 @@ func WindArrowUp(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 3v6" /> <path d="M12.8 20.6A2 2 0 1014 17H2" /> <path d="M17.5 9a2.5 2.5 0 112 4H2" /> <path d="m8 6 3-3 3 3" />`, opt)
+	return buildSVG(`<path d="M11 3v6" /> <path d="M12.8 20.6A2 2 0 1 0 14 17H2" /> <path d="M17.5 9a2.5 2.5 0 1 1 2 4H2" /> <path d="m8 6 3-3 3 3" />`, opt)
 }
 
 // Wine renders the "wine" icon.
@@ -59017,7 +59876,7 @@ func Wine(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M8 22h8" /> <path d="M7 10h10" /> <path d="M12 15v7" /> <path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z" />`, opt)
+	return buildSVG(`<path d="M8 22h8" /> <path d="M7 10h10" /> <path d="M12 15v7" /> <path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5" />`, opt)
 }
 
 // WineOff renders the "wine-off" icon.
@@ -59041,7 +59900,7 @@ func WineOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M8 22h8" /> <path d="M7 10h3m7 0h-1.343" /> <path d="M12 15v7" /> <path d="M7.307 7.307A12.33 12.33 0 0 0 7 10a5 5 0 0 0 7.391 4.391M8.638 2.981C8.75 2.668 8.872 2.34 9 2h6c1.5 4 2 6 2 8 0 .407-.05.809-.145 1.198" /> <line x1="2" x2="22" y1="2" y2="22" />`, opt)
+	return buildSVG(`<path d="M8 22h8" /> <path d="M7 10h3m7 0h-1.343" /> <path d="M12 15v7" /> <path d="M7.307 7.307A12.3 12.3 0 0 0 7 10a5 5 0 0 0 7.391 4.391M8.638 2.981Q8.807 2.511 9 2h6c1.5 4 2 6 2 8q-.001.613-.145 1.198" /> <line x1="2" x2="22" y1="2" y2="22" />`, opt)
 }
 
 // Workflow renders the "workflow" icon.
@@ -59209,7 +60068,7 @@ func Zap(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z" />`, opt)
+	return buildSVG(`<path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" />`, opt)
 }
 
 // ZapOff renders the "zap-off" icon.
@@ -59233,7 +60092,7 @@ func ZapOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10.768 5.111 13.44 2.44a1.5 1.5 0 012.474 1.561l-1.633 4.625" /> <path d="m18.889 13.232.672-.672A1.5 1.5 0 0018.5 10h-2.844" /> <path d="m2 2 20 20" /> <path d="m7.94 7.94-3.5 3.499A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l5.5-5.5" />`, opt)
+	return buildSVG(`<path d="M10.768 5.111 13.44 2.44a1.5 1.5 0 0 1 2.474 1.561l-1.633 4.625" /> <path d="m18.889 13.232.672-.672A1.5 1.5 0 0 0 18.5 10h-2.844" /> <path d="m2 2 20 20" /> <path d="m7.94 7.94-3.5 3.499A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l5.5-5.5" />`, opt)
 }
 
 // ZodiacAquarius renders the "zodiac-aquarius" icon.
@@ -59329,7 +60188,7 @@ func ZodiacCapricorn(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 21a3 3 0 0 0 3-3V6.5a1 1 0 0 0-7 0" /> <path d="M7 19V6a3 3 0 0 0-3-3h0" /> <circle cx="17" cy="17" r="3" />`, opt)
+	return buildSVG(`<path d="M11 21a3 3 0 0 0 3-3V6.5a1 1 0 0 0-7 0" /> <path d="M7 19V6a3 3 0 0 0-3-3" /> <circle cx="17" cy="17" r="3" />`, opt)
 }
 
 // ZodiacGemini renders the "zodiac-gemini" icon.
@@ -59425,7 +60284,7 @@ func ZodiacOphiuchus(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M3 10A6.06 6.06 0 0 1 12 10 A6.06 6.06 0 0 0 21 10" /> <path d="M6 3v12a6 6 0 0 0 12 0V3" />`, opt)
+	return buildSVG(`<path d="M3 10a6.06 6.06 0 0 1 9 0 6.06 6.06 0 0 0 9 0" /> <path d="M6 3v12a6 6 0 0 0 12 0V3" />`, opt)
 }
 
 // ZodiacPisces renders the "zodiac-pisces" icon.
@@ -59545,7 +60404,7 @@ func ZodiacVirgo(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M11 5.5a1 1 0 0 1 5 0V16a5 5 0 0 0 5 5" /> <path d="M16 11.5a1 1 0 0 1 5 0V16a5 5 0 0 1-5 5" /> <path d="M6 19V6a3 3 0 0 0-3-3h0" /> <path d="M6 5.5a1 1 0 0 1 5 0V19" />`, opt)
+	return buildSVG(`<path d="M11 5.5a1 1 0 0 1 5 0V16a5 5 0 0 0 5 5" /> <path d="M16 11.5a1 1 0 0 1 5 0V16a5 5 0 0 1-5 5" /> <path d="M6 19V6a3 3 0 0 0-3-3" /> <path d="M6 5.5a1 1 0 0 1 5 0V19" />`, opt)
 }
 
 // ZoomIn renders the "zoom-in" icon.
