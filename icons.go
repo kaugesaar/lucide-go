@@ -10858,7 +10858,7 @@ func Camcorder(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 14.472V18a2 2 0 01-2 2H5.914a2 2 0 01-2-2v-3.606" /> <path d="M12 16h8a2 2 0 002-2v-4a2 2 0 00-2-2h-6.341" /> <circle cx="8" cy="10" r="2" /> <circle cx="8" cy="10" r="6" />`, opt)
+	return buildSVG(`<path d="M12 14.472V18a2 2 0 0 1-2 2H5.914a2 2 0 0 1-2-2v-3.606" /> <path d="M12 16h8a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-6.341" /> <circle cx="8" cy="10" r="2" /> <circle cx="8" cy="10" r="6" />`, opt)
 }
 
 // CamcorderOff renders the "camcorder-off" icon.
@@ -10882,7 +10882,7 @@ func CamcorderOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 10a2 2 0 11-2-2" /> <path d="M10.002 4.344A6 6 0 0113.659 8H20a2 2 0 012 2v4a2 2 0 01-.767 1.575" /> <path d="M12 14.472V18a2 2 0 01-2 2H5.914a2 2 0 01-2-2v-3.606" /> <path d="M12 16h4" /> <path d="M13.123 13.123a6 6 0 11-8.246-8.246" /> <path d="m2 2 20 20" />`, opt)
+	return buildSVG(`<path d="M10 10a2 2 0 1 1-2-2" /> <path d="M10.002 4.344A6 6 0 0 1 13.659 8H20a2 2 0 0 1 2 2v4a2 2 0 0 1-.767 1.575" /> <path d="M12 14.472V18a2 2 0 0 1-2 2H5.914a2 2 0 0 1-2-2v-3.606" /> <path d="M12 16h4" /> <path d="M13.123 13.123a6 6 0 1 1-8.246-8.246" /> <path d="m2 2 20 20" />`, opt)
 }
 
 // Camera renders the "camera" icon.
@@ -37396,7 +37396,7 @@ func Mountain(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m8 3 4 8 5-5 5 15H2z" />`, opt)
+	return buildSVG(`<path d="M9.895 2.553a1 1 0 0 0-1.777-.021l-.061.135-6 17A1 1 0 0 0 3 21h18a1 1 0 0 0 .942-1.336l-5-14a1 1 0 0 0-1.717-.296l-1.208 1.993a1 1 0 0 1-1.752-.067z" />`, opt)
 }
 
 // MountainSnow renders the "mountain-snow" icon.
@@ -37420,7 +37420,7 @@ func MountainSnow(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m8 3 4 8 5-5 5 15H2z" /> <path d="M4.14 15.08q3.93-2.355 7.86.42c2.74 1.94 5.49 2 8.23.19" />`, opt)
+	return buildSVG(`<path d="m4.557 12.585 3.161 3.1a1 1 0 0 0 1.475-.082l1.835-2.248a1 1 0 0 1 1.49-.068l1.407 1.438a1 1 0 0 0 1.347.076l3.821-3.114" /> <path d="M9.895 2.553a1 1 0 0 0-1.777-.021l-.06.135-6 17A1 1 0 0 0 3.001 21h18a1 1 0 0 0 .941-1.336l-5-14a1 1 0 0 0-1.717-.296l-1.208 1.993a1 1 0 0 1-1.752-.067z" />`, opt)
 }
 
 // Mouse renders the "mouse" icon.
