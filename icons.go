@@ -222,6 +222,7 @@ func init() {
 	registerIcon("between-vertical-end", BetweenVerticalEnd)
 	registerIcon("between-vertical-start", BetweenVerticalStart)
 	registerIcon("biceps-flexed", BicepsFlexed)
+	registerIcon("big-wave", BigWave)
 	registerIcon("binary", Binary)
 	registerIcon("binoculars", Binoculars)
 	registerIcon("biohazard", Biohazard)
@@ -529,6 +530,7 @@ func init() {
 	registerIcon("circle-divide", CircleDivide)
 	registerIcon("divide-circle", DivideCircle)
 	registerIcon("circle-dollar-sign", CircleDollarSign)
+	registerIcon("circle-dollar-sign-off", CircleDollarSignOff)
 	registerIcon("circle-dot", CircleDot)
 	registerIcon("circle-dot-dashed", CircleDotDashed)
 	registerIcon("circle-ellipsis", CircleEllipsis)
@@ -599,6 +601,7 @@ func init() {
 	registerIcon("circle-slash-2", CircleSlash2)
 	registerIcon("circle-slashed", CircleSlashed)
 	registerIcon("circle-small", CircleSmall)
+	registerIcon("circle-small-off", CircleSmallOff)
 	registerIcon("circle-speed-lines", CircleSpeedLines)
 	registerIcon("circle-star", CircleStar)
 	registerIcon("circle-stop", CircleStop)
@@ -609,6 +612,7 @@ func init() {
 	registerIcon("user-circle-2", UserCircle2)
 	registerIcon("circle-x", CircleX)
 	registerIcon("x-circle", XCircle)
+	registerIcon("circles-small", CirclesSmall)
 	registerIcon("circuit-board", CircuitBoard)
 	registerIcon("citrus", Citrus)
 	registerIcon("clapperboard", Clapperboard)
@@ -651,6 +655,7 @@ func init() {
 	registerIcon("clock-alert", ClockAlert)
 	registerIcon("clock-fading", ClockFading)
 	registerIcon("clock-plus", ClockPlus)
+	registerIcon("clock-x", ClockX)
 	registerIcon("closed-caption", ClosedCaption)
 	registerIcon("cloud", Cloud)
 	registerIcon("cloud-backup", CloudBackup)
@@ -807,6 +812,7 @@ func init() {
 	registerIcon("droplets", Droplets)
 	registerIcon("drum", Drum)
 	registerIcon("drumstick", Drumstick)
+	registerIcon("duck", Duck)
 	registerIcon("dumbbell", Dumbbell)
 	registerIcon("ear", Ear)
 	registerIcon("ear-off", EarOff)
@@ -817,6 +823,7 @@ func init() {
 	registerIcon("earth-lock", EarthLock)
 	registerIcon("eclipse", Eclipse)
 	registerIcon("egg", Egg)
+	registerIcon("egg-crack", EggCrack)
 	registerIcon("egg-fried", EggFried)
 	registerIcon("egg-off", EggOff)
 	registerIcon("eighth-note", EighthNote)
@@ -979,6 +986,7 @@ func init() {
 	registerIcon("folder", Folder)
 	registerIcon("folder-archive", FolderArchive)
 	registerIcon("folder-bookmark", FolderBookmark)
+	registerIcon("folder-box", FolderBox)
 	registerIcon("folder-check", FolderCheck)
 	registerIcon("folder-clock", FolderClock)
 	registerIcon("folder-closed", FolderClosed)
@@ -1115,6 +1123,7 @@ func init() {
 	registerIcon("ham", Ham)
 	registerIcon("hamburger", Hamburger)
 	registerIcon("hammer", Hammer)
+	registerIcon("hammer-ball-peen", HammerBallPeen)
 	registerIcon("hand", Hand)
 	registerIcon("hand-coins", HandCoins)
 	registerIcon("hand-fist", HandFist)
@@ -1176,6 +1185,7 @@ func init() {
 	registerIcon("house-arrow-left", HouseArrowLeft)
 	registerIcon("house-arrow-right", HouseArrowRight)
 	registerIcon("house-cog", HouseCog)
+	registerIcon("house-crack-ground", HouseCrackGround)
 	registerIcon("house-heart", HouseHeart)
 	registerIcon("house-plug", HousePlug)
 	registerIcon("house-plus", HousePlus)
@@ -1261,6 +1271,7 @@ func init() {
 	registerIcon("layout-template", LayoutTemplate)
 	registerIcon("leaf", Leaf)
 	registerIcon("leafy-green", LeafyGreen)
+	registerIcon("leather", Leather)
 	registerIcon("lectern", Lectern)
 	registerIcon("lens", Lens)
 	registerIcon("lens-concave", LensConcave)
@@ -1876,6 +1887,7 @@ func init() {
 	registerIcon("shell", Shell)
 	registerIcon("shelving-unit", ShelvingUnit)
 	registerIcon("shield", Shield)
+	registerIcon("shield-arrow-right-enter", ShieldArrowRightEnter)
 	registerIcon("shield-ban", ShieldBan)
 	registerIcon("shield-check", ShieldCheck)
 	registerIcon("shield-cog", ShieldCog)
@@ -2233,6 +2245,7 @@ func init() {
 	registerIcon("table-cells-merge", TableCellsMerge)
 	registerIcon("table-cells-split", TableCellsSplit)
 	registerIcon("table-columns-split", TableColumnsSplit)
+	registerIcon("table-dictionary", TableDictionary)
 	registerIcon("table-of-contents", TableOfContents)
 	registerIcon("table-properties", TableProperties)
 	registerIcon("table-rows-split", TableRowsSplit)
@@ -2345,6 +2358,7 @@ func init() {
 	registerIcon("triangle-alert", TriangleAlert)
 	registerIcon("triangle-right", TriangleRight)
 	registerIcon("trophy", Trophy)
+	registerIcon("trowel", Trowel)
 	registerIcon("truck", Truck)
 	registerIcon("truck-electric", TruckElectric)
 	registerIcon("tube-lotion", TubeLotion)
@@ -2380,6 +2394,7 @@ func init() {
 	registerIcon("user-minus", UserMinus)
 	registerIcon("user-pen", UserPen)
 	registerIcon("user-plus", UserPlus)
+	registerIcon("user-question-mark", UserQuestionMark)
 	registerIcon("user-round", UserRound)
 	registerIcon("user-2", User2)
 	registerIcon("user-round-arrow-left", UserRoundArrowLeft)
@@ -2396,6 +2411,7 @@ func init() {
 	registerIcon("user-round-pen", UserRoundPen)
 	registerIcon("user-round-plus", UserRoundPlus)
 	registerIcon("user-plus-2", UserPlus2)
+	registerIcon("user-round-question-mark", UserRoundQuestionMark)
 	registerIcon("user-round-search", UserRoundSearch)
 	registerIcon("user-round-shield", UserRoundShield)
 	registerIcon("user-round-star", UserRoundStar)
@@ -2434,6 +2450,7 @@ func init() {
 	registerIcon("virus", Virus)
 	registerIcon("virus-off", VirusOff)
 	registerIcon("voicemail", Voicemail)
+	registerIcon("volcano", Volcano)
 	registerIcon("volleyball", Volleyball)
 	registerIcon("volume", Volume)
 	registerIcon("volume-1", Volume1)
@@ -2449,6 +2466,7 @@ func init() {
 	registerIcon("wand", Wand)
 	registerIcon("wand-sparkles", WandSparkles)
 	registerIcon("wand-2", Wand2)
+	registerIcon("wardrobe", Wardrobe)
 	registerIcon("warehouse", Warehouse)
 	registerIcon("warehouse-waves", WarehouseWaves)
 	registerIcon("washing-machine", WashingMachine)
@@ -7583,6 +7601,30 @@ func BicepsFlexed(opts ...Options) template.HTML {
 	return buildSVG(`<path d="M12.409 13.017A5 5 0 0 1 22 15c0 3.866-4 7-9 7-4.077 0-8.153-.82-10.371-2.462-.426-.316-.631-.832-.62-1.362C2.118 12.723 2.627 2 10 2a3 3 0 0 1 3 3 2 2 0 0 1-2 2c-1.105 0-1.64-.444-2-1" /> <path d="M15 14a5 5 0 0 0-7.584 2" /> <path d="M9.964 6.825C8.019 7.977 9.5 13 8 15" />`, opt)
 }
 
+// BigWave renders the "big-wave" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "big-wave" }}
+//
+// Direct usage in Go:
+//
+//	lucide.BigWave()
+//	lucide.BigWave(lucide.Options{Size: 32, Class: "my-icon"})
+func BigWave(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M2 14c.6.5 1.2 1 2.5 1 .633 0 1.106-.128 1.5-.32" /> <path d="M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" /> <path d="M2 7.383C4.583 5.313 6.397 3 10 3c1.984 0 3.63 1.083 3.946 2.504.06.27-.17.496-.446.496a1 1 0 1 0 0 9c3 0 3-2 6-2 1.3 0 1.9.5 2.5 1" />`, opt)
+}
+
 // Binary renders the "binary" icon.
 //
 // Usage in templates:
@@ -10858,7 +10900,7 @@ func Camcorder(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M12 14.472V18a2 2 0 01-2 2H5.914a2 2 0 01-2-2v-3.606" /> <path d="M12 16h8a2 2 0 002-2v-4a2 2 0 00-2-2h-6.341" /> <circle cx="8" cy="10" r="2" /> <circle cx="8" cy="10" r="6" />`, opt)
+	return buildSVG(`<path d="M12 14.472V18a2 2 0 0 1-2 2H5.914a2 2 0 0 1-2-2v-3.606" /> <path d="M12 16h8a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-6.341" /> <circle cx="8" cy="10" r="2" /> <circle cx="8" cy="10" r="6" />`, opt)
 }
 
 // CamcorderOff renders the "camcorder-off" icon.
@@ -10882,7 +10924,7 @@ func CamcorderOff(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="M10 10a2 2 0 11-2-2" /> <path d="M10.002 4.344A6 6 0 0113.659 8H20a2 2 0 012 2v4a2 2 0 01-.767 1.575" /> <path d="M12 14.472V18a2 2 0 01-2 2H5.914a2 2 0 01-2-2v-3.606" /> <path d="M12 16h4" /> <path d="M13.123 13.123a6 6 0 11-8.246-8.246" /> <path d="m2 2 20 20" />`, opt)
+	return buildSVG(`<path d="M10 10a2 2 0 1 1-2-2" /> <path d="M10.002 4.344A6 6 0 0 1 13.659 8H20a2 2 0 0 1 2 2v4a2 2 0 0 1-.767 1.575" /> <path d="M12 14.472V18a2 2 0 0 1-2 2H5.914a2 2 0 0 1-2-2v-3.606" /> <path d="M12 16h4" /> <path d="M13.123 13.123a6 6 0 1 1-8.246-8.246" /> <path d="m2 2 20 20" />`, opt)
 }
 
 // Camera renders the "camera" icon.
@@ -14695,6 +14737,30 @@ func CircleDollarSign(opts ...Options) template.HTML {
 	return buildSVG(`<circle cx="12" cy="12" r="10" /> <path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" /> <path d="M12 18V6" />`, opt)
 }
 
+// CircleDollarSignOff renders the "circle-dollar-sign-off" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "circle-dollar-sign-off" }}
+//
+// Direct usage in Go:
+//
+//	lucide.CircleDollarSignOff()
+//	lucide.CircleDollarSignOff(lucide.Options{Size: 32, Class: "my-icon"})
+func CircleDollarSignOff(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M12 18v-2" /> <path d="M12 6.344V6" /> <path d="M15.414 15.414A2 2 0 0 1 14 16H8" /> <path d="M16 8h-2.344" /> <path d="M19.071 19.071A1 1 0 0 1 4.93 4.93" /> <path d="m2 2 20 20" /> <path d="M8.357 2.687a10 10 0 0 1 12.956 12.956" /> <path d="M8.586 8.586A2 2 0 0 0 10 12h2" />`, opt)
+}
+
 // CircleDot renders the "circle-dot" icon.
 //
 // Usage in templates:
@@ -16265,6 +16331,30 @@ func CircleSmall(opts ...Options) template.HTML {
 	return buildSVG(`<circle cx="12" cy="12" r="6" />`, opt)
 }
 
+// CircleSmallOff renders the "circle-small-off" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "circle-small-off" }}
+//
+// Direct usage in Go:
+//
+//	lucide.CircleSmallOff()
+//	lucide.CircleSmallOff(lucide.Options{Size: 32, Class: "my-icon"})
+func CircleSmallOff(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M11.666 6.01A6 6 0 0 1 18 12" /> <path d="M16.243 16.243a6 6 0 0 1-8.486-8.486" /> <path d="m2 2 20 20" />`, opt)
+}
+
 // CircleSpeedLines renders the "circle-speed-lines" icon.
 //
 // Usage in templates:
@@ -16479,6 +16569,30 @@ func CircleX(opts ...Options) template.HTML {
 //	lucide.XCircle(lucide.Options{Size: 32, Class: "my-icon"})
 func XCircle(opts ...Options) template.HTML {
 	return CircleX(opts...)
+}
+
+// CirclesSmall renders the "circles-small" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "circles-small" }}
+//
+// Direct usage in Go:
+//
+//	lucide.CirclesSmall()
+//	lucide.CirclesSmall(lucide.Options{Size: 32, Class: "my-icon"})
+func CirclesSmall(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M13.563 18.896a6 6 0 1 1-8.459-8.459" /> <circle cx="15" cy="9" r="6" />`, opt)
 }
 
 // CircuitBoard renders the "circuit-board" icon.
@@ -17465,6 +17579,30 @@ func ClockPlus(opts ...Options) template.HTML {
 		}
 	}
 	return buildSVG(`<path d="M12 6v6l3.644 1.822" /> <path d="M16 19h6" /> <path d="M19 16v6" /> <path d="M21.92 13.267a10 10 0 1 0-8.653 8.653" />`, opt)
+}
+
+// ClockX renders the "clock-x" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "clock-x" }}
+//
+// Direct usage in Go:
+//
+//	lucide.ClockX()
+//	lucide.ClockX(lucide.Options{Size: 32, Class: "my-icon"})
+func ClockX(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M12 6v6l3.034 1.517" /> <path d="M13 21.95A10 10 0 1 1 21.95 13" /> <path d="m17 17 5 5" /> <path d="m22 17-5 5" />`, opt)
 }
 
 // ClosedCaption renders the "closed-caption" icon.
@@ -21147,6 +21285,30 @@ func Drumstick(opts ...Options) template.HTML {
 	return buildSVG(`<path d="M15.4 15.63a7.875 6 135 1 1 6.23-6.23 4.5 3.43 135 0 0-6.23 6.23" /> <path d="m8.29 12.71-2.6 2.6a2.5 2.5 0 1 0-1.65 4.65A2.5 2.5 0 1 0 8.7 18.3l2.59-2.59" />`, opt)
 }
 
+// Duck renders the "duck" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "duck" }}
+//
+// Direct usage in Go:
+//
+//	lucide.Duck()
+//	lucide.Duck(lucide.Options{Size: 32, Class: "my-icon"})
+func Duck(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M14 7.5h.01" /> <path d="M17.744 6H20a2 2 0 0 1 0 4h-2.758" /> <path d="M9 18H7a5 5 0 0 1-5-5 1 1 0 0 1 1-1h7.5a.5.5 0 0 0 .3-.9 4.5 4.5 0 1 1 5.117.197A4.75 4.75 0 0 1 20 16a8 6 0 0 1-15.87 1.1" />`, opt)
+}
+
 // Dumbbell renders the "dumbbell" icon.
 //
 // Usage in templates:
@@ -21379,6 +21541,30 @@ func Egg(opts ...Options) template.HTML {
 		}
 	}
 	return buildSVG(`<path d="M12 2C8 2 4 8 4 14a8 8 0 0 0 16 0c0-6-4-12-8-12" />`, opt)
+}
+
+// EggCrack renders the "egg-crack" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "egg-crack" }}
+//
+// Direct usage in Go:
+//
+//	lucide.EggCrack()
+//	lucide.EggCrack(lucide.Options{Size: 32, Class: "my-icon"})
+func EggCrack(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="m12 2-.902 2.707a.5.5 0 0 0 .121.512l1.928 1.927a.5.5 0 0 1 0 .707l-2.293 2.293a.5.5 0 0 0 0 .707L12 12" /> <path d="M12 2C8 2 4 8 4 14a8 8 0 0 0 16 0c0-6-4-12-8-12" />`, opt)
 }
 
 // EggFried renders the "egg-fried" icon.
@@ -25035,6 +25221,30 @@ func FolderBookmark(opts ...Options) template.HTML {
 	return buildSVG(`<path d="M12 6v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834a.25.25 0 0 0 .406-.195V6" /> <path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z" />`, opt)
 }
 
+// FolderBox renders the "folder-box" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "folder-box" }}
+//
+// Direct usage in Go:
+//
+//	lucide.FolderBox()
+//	lucide.FolderBox(lucide.Options{Size: 32, Class: "my-icon"})
+func FolderBox(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M8.25 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v.95" /> <path d="M12.264 13.752 17 16.5l4.737-2.748" /> <path d="M12.995 13.014a2 2 0 0 0-.995 1.73v3.516a2 2 0 0 0 .996 1.73l3 1.74a2 2 0 0 0 2.008 0l3-1.74A2 2 0 0 0 22 18.26v-3.517a2 2 0 0 0-.995-1.73l-3-1.742a2 2 0 0 0-1.892-.064z" /> <path d="M17 16.5V22" />`, opt)
+}
+
 // FolderCheck renders the "folder-check" icon.
 //
 // Usage in templates:
@@ -28215,6 +28425,30 @@ func Hammer(opts ...Options) template.HTML {
 	return buildSVG(`<path d="m15 12-9.373 9.373a1 1 0 0 1-3.001-3L12 9" /> <path d="m18 15 4-4" /> <path d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172v-.344a2 2 0 0 0-.586-1.414l-1.657-1.657A6 6 0 0 0 12.516 3H9l1.243 1.243A6 6 0 0 1 12 8.485V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5" />`, opt)
 }
 
+// HammerBallPeen renders the "hammer-ball-peen" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "hammer-ball-peen" }}
+//
+// Direct usage in Go:
+//
+//	lucide.HammerBallPeen()
+//	lucide.HammerBallPeen(lucide.Options{Size: 32, Class: "my-icon"})
+func HammerBallPeen(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="m13 14-3-3" /> <path d="m18 15 4-4" /> <path d="m21.5 11.5-2.207-2.207A1 1 0 0 1 19 8.586V8a4 4 0 0 0-4-4h-.586a1 1 0 0 1-.707-.293l-1.086-1.086a1 1 0 1 0-3 3l1.086 1.086a1 1 0 0 1 .293.707v2.172a1 1 0 0 1-.293.707l-8.086 8.086a1 1 0 0 0 3 3.002l9.027-9.028a1.205 1.205 0 0 1 1.704 0L18.5 14.5" />`, opt)
+}
+
 // Hand renders the "hand" icon.
 //
 // Usage in templates:
@@ -29653,6 +29887,30 @@ func HouseCog(opts ...Options) template.HTML {
 		}
 	}
 	return buildSVG(`<path d="M10.584 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.527l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10.001v.583" /> <path d="M14 12h-4a1 1 0 0 0-1 1v8" /> <path d="m14.305 19.53.923-.382" /> <path d="m15.229 16.852-.924-.383" /> <path d="m16.852 15.228-.383-.923" /> <path d="m16.852 20.773-.383.924" /> <path d="m19.148 15.228.383-.923" /> <path d="m19.53 21.697-.382-.924" /> <path d="m20.773 16.852.922-.383" /> <path d="m20.773 19.148.922.383" /> <circle cx="18" cy="18" r="3" />`, opt)
+}
+
+// HouseCrackGround renders the "house-crack-ground" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "house-crack-ground" }}
+//
+// Direct usage in Go:
+//
+//	lucide.HouseCrackGround()
+//	lucide.HouseCrackGround(lucide.Options{Size: 32, Class: "my-icon"})
+func HouseCrackGround(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="m12 16-2.766 1.76a.5.5 0 0 0-.067.793l1.625 1.464a.5.5 0 0 1-.051.784L9 22" /> <path d="m12.961 16.32 1.215-4.534a1 1 0 0 0-.709-1.228l-1.936-.52a1 1 0 0 0-1.227.71l-1.15 4.303" /> <path d="M17.084 17.34a2 2 0 0 1-1.158-.032" /> <path d="m18.213 17.033 1.851-6.914a1.6 1.6 0 0 0-.232-1.331L15.657 2.68a1.6 1.6 0 0 0-2.002-.538l-6.667 3.2a1.6 1.6 0 0 0-.865 1.036L3.816 15" /> <path d="M2 15h6.838a1 1 0 0 1 .316.051l6.772 2.257a2 2 0 0 0 1.158.033L22 16" />`, opt)
 }
 
 // HouseHeart renders the "house-heart" icon.
@@ -31669,6 +31927,30 @@ func LeafyGreen(opts ...Options) template.HTML {
 		}
 	}
 	return buildSVG(`<path d="M2 22c1.25-.987 2.27-1.975 3.9-2.2a5.56 5.56 0 0 1 3.8 1.5 4 4 0 0 0 6.187-2.353 3.5 3.5 0 0 0 3.69-5.116A3.5 3.5 0 0 0 20.95 8 3.5 3.5 0 1 0 16 3.05a3.5 3.5 0 0 0-5.831 1.373 3.5 3.5 0 0 0-5.116 3.69 4 4 0 0 0-2.348 6.155C3.499 15.42 4.409 16.712 4.2 18.1 3.926 19.743 3.014 20.732 2 22" /> <path d="M2 22 17 7" />`, opt)
+}
+
+// Leather renders the "leather" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "leather" }}
+//
+// Direct usage in Go:
+//
+//	lucide.Leather()
+//	lucide.Leather(lucide.Options{Size: 32, Class: "my-icon"})
+func Leather(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M17.924 4.852a3 3 0 0 1-3.756-1.87C13.987 2.46 13.554 2 13.002 2h-2.004c-.552 0-.985.46-1.166.982a3 3 0 0 1-3.755 1.871c-.642-.21-1.463-.082-1.764.522l-.63 1.26c-.246.494-.038 1.087.396 1.427a5 5 0 0 1 0 7.875c-.434.34-.642.934-.396 1.427l.799 1.598c.309.618 1.152.74 1.774.438a4 4 0 0 1 5.584 2.479.17.17 0 0 0 .319 0 4 4 0 0 1 5.586-2.479c.621.303 1.464.181 1.773-.437l.8-1.598c.246-.493.038-1.087-.397-1.427a5 5 0 0 1 0-7.877c.435-.34.643-.934.396-1.428l-.63-1.259c-.301-.603-1.122-.731-1.763-.522" />`, opt)
 }
 
 // Lectern renders the "lectern" icon.
@@ -37396,7 +37678,7 @@ func Mountain(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m8 3 4 8 5-5 5 15H2z" />`, opt)
+	return buildSVG(`<path d="M9.895 2.553a1 1 0 0 0-1.777-.021l-.061.135-6 17A1 1 0 0 0 3 21h18a1 1 0 0 0 .942-1.336l-5-14a1 1 0 0 0-1.717-.296l-1.208 1.993a1 1 0 0 1-1.752-.067z" />`, opt)
 }
 
 // MountainSnow renders the "mountain-snow" icon.
@@ -37420,7 +37702,7 @@ func MountainSnow(opts ...Options) template.HTML {
 			opt.StrokeWidth = 2
 		}
 	}
-	return buildSVG(`<path d="m8 3 4 8 5-5 5 15H2z" /> <path d="M4.14 15.08q3.93-2.355 7.86.42c2.74 1.94 5.49 2 8.23.19" />`, opt)
+	return buildSVG(`<path d="m4.557 12.585 3.161 3.1a1 1 0 0 0 1.475-.082l1.835-2.248a1 1 0 0 1 1.49-.068l1.407 1.438a1 1 0 0 0 1.347.076l3.821-3.114" /> <path d="M9.895 2.553a1 1 0 0 0-1.777-.021l-.06.135-6 17A1 1 0 0 0 3.001 21h18a1 1 0 0 0 .941-1.336l-5-14a1 1 0 0 0-1.717-.296l-1.208 1.993a1 1 0 0 1-1.752-.067z" />`, opt)
 }
 
 // Mouse renders the "mouse" icon.
@@ -46055,6 +46337,30 @@ func Shield(opts ...Options) template.HTML {
 	return buildSVG(`<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />`, opt)
 }
 
+// ShieldArrowRightEnter renders the "shield-arrow-right-enter" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "shield-arrow-right-enter" }}
+//
+// Direct usage in Go:
+//
+//	lucide.ShieldArrowRightEnter()
+//	lucide.ShieldArrowRightEnter(lucide.Options{Size: 32, Class: "my-icon"})
+func ShieldArrowRightEnter(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M4 12h8" /> <path d="M4 8V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1v7c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01c-3.231-1.116-6.06-2.868-7.17-5.927" /> <path d="m9 15 3-3-3-3" />`, opt)
+}
+
 // ShieldBan renders the "shield-ban" icon.
 //
 // Usage in templates:
@@ -54145,6 +54451,30 @@ func TableColumnsSplit(opts ...Options) template.HTML {
 	return buildSVG(`<path d="M14 14v2" /> <path d="M14 20v2" /> <path d="M14 2v2" /> <path d="M14 8v2" /> <path d="M2 15h8" /> <path d="M2 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H2" /> <path d="M2 9h8" /> <path d="M22 15h-4" /> <path d="M22 3h-2a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h2" /> <path d="M22 9h-4" /> <path d="M5 3v18" />`, opt)
 }
 
+// TableDictionary renders the "table-dictionary" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "table-dictionary" }}
+//
+// Direct usage in Go:
+//
+//	lucide.TableDictionary()
+//	lucide.TableDictionary(lucide.Options{Size: 32, Class: "my-icon"})
+func TableDictionary(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M3 15h18" /> <path d="M3 9h18" /> <path d="M9 3v18" /> <rect x="3" y="3" width="18" height="18" rx="2" />`, opt)
+}
+
 // TableOfContents renders the "table-of-contents" icon.
 //
 // Usage in templates:
@@ -56751,6 +57081,30 @@ func Trophy(opts ...Options) template.HTML {
 	return buildSVG(`<path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" /> <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" /> <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" /> <path d="M4 22h16" /> <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" /> <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" />`, opt)
 }
 
+// Trowel renders the "trowel" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "trowel" }}
+//
+// Direct usage in Go:
+//
+//	lucide.Trowel()
+//	lucide.Trowel(lucide.Options{Size: 32, Class: "my-icon"})
+func Trowel(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M11.612 6.64A1.414 1.414 0 0 0 11 9l6 6a1.414 1.414 0 0 0 2.36-.612l2.602-9.113a1 1 0 0 0-1.237-1.237z" /> <path d="M5.627 19.373a1 1 0 0 1-3-3l2.746-2.746a1 1 0 0 1 3 3z" /> <path d="M8.379 13.621 9 13a1.414 1.414 0 0 1 2 0 1.414 1.414 0 0 0 2 0l3-3" />`, opt)
+}
+
 // Truck renders the "truck" icon.
 //
 // Usage in templates:
@@ -57579,6 +57933,30 @@ func UserPlus(opts ...Options) template.HTML {
 	return buildSVG(`<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <line x1="19" x2="19" y1="8" y2="14" /> <line x1="22" x2="16" y1="11" y2="11" />`, opt)
 }
 
+// UserQuestionMark renders the "user-question-mark" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "user-question-mark" }}
+//
+// Direct usage in Go:
+//
+//	lucide.UserQuestionMark()
+//	lucide.UserQuestionMark(lucide.Options{Size: 32, Class: "my-icon"})
+func UserQuestionMark(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M13.15 15H8a4 4 0 0 0-4 4v2" /> <path d="M18.988 21h.01" /> <path d="M19 17.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1" /> <circle cx="11" cy="7" r="4" />`, opt)
+}
+
 // UserRound renders the "user-round" icon.
 //
 // Usage in templates:
@@ -57931,6 +58309,30 @@ func UserRoundPlus(opts ...Options) template.HTML {
 //	lucide.UserPlus2(lucide.Options{Size: 32, Class: "my-icon"})
 func UserPlus2(opts ...Options) template.HTML {
 	return UserRoundPlus(opts...)
+}
+
+// UserRoundQuestionMark renders the "user-round-question-mark" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "user-round-question-mark" }}
+//
+// Direct usage in Go:
+//
+//	lucide.UserRoundQuestionMark()
+//	lucide.UserRoundQuestionMark(lucide.Options{Size: 32, Class: "my-icon"})
+func UserRoundQuestionMark(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M19.99 21H20" /> <path d="M20 17.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1" /> <path d="M3 21a8 8 0 0 1 11.021-7.408" /> <circle cx="11" cy="8" r="5" />`, opt)
 }
 
 // UserRoundSearch renders the "user-round-search" icon.
@@ -58821,6 +59223,30 @@ func Voicemail(opts ...Options) template.HTML {
 	return buildSVG(`<circle cx="6" cy="12" r="4" /> <circle cx="18" cy="12" r="4" /> <line x1="6" x2="18" y1="16" y2="16" />`, opt)
 }
 
+// Volcano renders the "volcano" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "volcano" }}
+//
+// Direct usage in Go:
+//
+//	lucide.Volcano()
+//	lucide.Volcano(lucide.Options{Size: 32, Class: "my-icon"})
+func Volcano(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M12 5V2" /> <path d="M19 3a3 3 0 0 0-2.83 2" /> <path d="M2 22c1.817-2.18 3.378-4.49 4.551-7a24.6 24.6 0 0 0 1.794-5.316.856.856 0 0 1 1.26-.566l.88.472a3 3 0 0 0 3.03 0l.878-.47a.856.856 0 0 1 1.261.565A25 25 0 0 0 17.942 16c1.104 2.127 2.485 4.112 4.058 6" /> <path d="M5 3a3 3 0 0 1 2.83 2" /> <path d="M6.551 15H9a2 2 0 0 1 2 2v1a2 2 0 0 0 4 0v-1a1 1 0 0 1 1-1h1.942" />`, opt)
+}
+
 // Volleyball renders the "volleyball" icon.
 //
 // Usage in templates:
@@ -59167,6 +59593,30 @@ func WandSparkles(opts ...Options) template.HTML {
 //	lucide.Wand2(lucide.Options{Size: 32, Class: "my-icon"})
 func Wand2(opts ...Options) template.HTML {
 	return WandSparkles(opts...)
+}
+
+// Wardrobe renders the "wardrobe" icon.
+//
+// Usage in templates:
+//
+//	{{ lucide "wardrobe" }}
+//
+// Direct usage in Go:
+//
+//	lucide.Wardrobe()
+//	lucide.Wardrobe(lucide.Options{Size: 32, Class: "my-icon"})
+func Wardrobe(opts ...Options) template.HTML {
+	opt := Options{Size: 24, StrokeWidth: 2}
+	if len(opts) > 0 {
+		opt = opts[0]
+		if opt.Size == 0 {
+			opt.Size = 24
+		}
+		if opt.StrokeWidth == 0 {
+			opt.StrokeWidth = 2
+		}
+	}
+	return buildSVG(`<path d="M12 2v14" /> <path d="M16 9h.01" /> <path d="M20 16H4" /> <path d="M20 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18" /> <path d="M4 20h16" /> <path d="M8 9h.01" />`, opt)
 }
 
 // Warehouse renders the "warehouse" icon.
